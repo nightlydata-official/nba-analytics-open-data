@@ -1,0 +1,13 @@
+id,slug,name,last,jersey,team.slug,team.tricode,team.name,stat,mark,date,line,slug_game,opp,is_home
+1630217,desmond-bane,Desmond Bane,Bane,3,magic,ORL,Magic,pts,7500,2026-11-22,17,2026-11-22-orl-at-was,WAS,false
+201950,jrue-holiday,Jrue Holiday,Holiday,5,trail-blazers,POR,Trail Blazers,pts,17500,2026-11-21,13,2026-11-21-por-at-nyk,NYK,false
+1629636,darius-garland,Darius Garland,Garland,10,clippers,LAC,Clippers,stl,500,2026-11-19,2,2026-11-19-lac-at-sas,SAS,false
+1630581,josh-giddey,Josh Giddey,Giddey,3,bulls,CHI,Bulls,pts,5000,2026-11-18,18,2026-11-18-chi-at-bkn,BKN,false
+1630552,jalen-johnson,Jalen Johnson,Johnson,1,hawks,ATL,Hawks,reb,2000,2026-11-18,12,2026-11-18-atl-at-okc,OKC,false
+1630180,saddiq-bey,Saddiq Bey,Bey,41,pelicans,NOP,Pelicans,reb,2000,2026-11-18,8,2026-11-18-det-at-nop,DET,true
+1629027,trae-young,Trae Young,Young,3,wizards,WAS,Wizards,ast,5000,2026-11-16,12,2026-11-16-mem-at-was,MEM,true
+1626164,devin-booker,Devin Booker,Booker,15,suns,PHX,Suns,reb,3000,2026-11-16,4,2026-11-16-phx-at-den,DEN,false
+1627759,jaylen-brown,Jaylen Brown,Brown,7,76ers,PHI,76ers,ast,2000,2026-11-16,4,2026-11-16-phi-at-bkn,BKN,false
+1630573,sam-hauser,Sam Hauser,Hauser,30,celtics,BOS,Celtics,fg3m,750,2026-11-16,4,2026-11-16-orl-at-bos,ORL,true
+1629028,deandre-ayton,Deandre Ayton,Ayton,8,wizards,WAS,Wizards,pts,7500,2026-11-15,2,2026-11-15-hou-at-was,HOU,true
+1628392,isaiah-hartenstein,Isaiah Hartenstein,Hartenstein,55,thunder,OKC,Thunder,reb,3000,2026-11-13,16,2026-11-13-okc-at-lac,LAC,false
