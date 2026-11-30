@@ -3,22 +3,22 @@
 
 Weekly NBA on/off, injury impact, rest, travel and season simulation metrics. Updated every week from the live data on [hoopsnightly.com](https://hoopsnightly.com/data-license?utm_source=github).
 
-Last update: **2026-11-23** · 13 tables · License: **CC BY 4.0**
+Last update: **2026-11-30** · 13 tables · License: **CC BY 4.0**
 
 ## Tables
 
 ### on-off
 On/off: team net rating with each player on and off the floor this season.
 
-- `data/on-off-players.csv` (241 rows, 13 columns)
+- `data/on-off-players.csv` (240 rows, 14 columns)
 
 Live JSON: https://hoopsnightly.com/api/open?part=on-off
 
 ### injury-impact
 Injury impact: expected wins with and without each injured or key player.
 
-- `data/injury-impact-injured.csv` (86 rows, 20 columns)
-- `data/injury-impact-mostValuable.csv` (60 rows, 20 columns)
+- `data/injury-impact-injured.csv` (87 rows, 21 columns)
+- `data/injury-impact-mostValuable.csv` (60 rows, 21 columns)
 
 Live JSON: https://hoopsnightly.com/api/open?part=injury-impact
 
@@ -33,7 +33,7 @@ Live JSON: https://hoopsnightly.com/api/open?part=injury-wave
 Defense vs position: what each team allows by position, and tonight's edges.
 
 - `data/defense-vs-position-teams.csv` (30 rows, 70 columns)
-- `data/defense-vs-position-tonight-edges.csv` (60 rows, 18 columns)
+- `data/defense-vs-position-tonight-edges.csv` (42 rows, 18 columns)
 
 Live JSON: https://hoopsnightly.com/api/open?part=defense-vs-position
 
@@ -54,7 +54,7 @@ Live JSON: https://hoopsnightly.com/api/open?part=simulator
 ### milestones
 Milestones: career marks players are close to, and the ones reached.
 
-- `data/milestones-near.csv` (100 rows, 33 columns)
+- `data/milestones-near.csv` (103 rows, 33 columns)
 - `data/milestones-reached.csv` (12 rows, 15 columns)
 
 Live JSON: https://hoopsnightly.com/api/open?part=milestones
@@ -62,14 +62,14 @@ Live JSON: https://hoopsnightly.com/api/open?part=milestones
 ### margin
 Margin notes: the unusual statistical facts found each day.
 
-- `data/margin.csv` (300 rows, 54 columns)
+- `data/margin.csv` (300 rows, 58 columns)
 
 Live JSON: https://hoopsnightly.com/api/open?part=margin
 
 ### ledger
 Ledger: graded NBA reporting claims (our verdict only).
 
-- `data/ledger-claims.csv` (11 rows, 16 columns)
+- `data/ledger-claims.csv` (12 rows, 16 columns)
 - `data/ledger-tracked.csv` (3 rows, 3 columns)
 
 Live JSON: https://hoopsnightly.com/api/open?part=ledger

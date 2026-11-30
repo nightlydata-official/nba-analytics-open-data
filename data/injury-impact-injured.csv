@@ -1,87 +1,88 @@
-date,team_id,player_id,player_name,injured,status,min_share,on_net,off_net,delta,exp_wins_without,top6_pct_without,computed_at,slug,jersey,position,team_slug,team_name,exp_wins,top6_pct
-2026-11-22,1610612761,202695,Kawhi Leonard,true,Out,0.527,7.5,-6.3,-7.27,27.2,0,2026-11-22T06:20:34.277Z,kawhi-leonard,2,F,raptors,Raptors,40,11.4
-2026-11-22,1610612760,1628983,Shai Gilgeous-Alexander,true,Day-To-Day,0.569,16.3,3.6,-7.22,34.5,0,2026-11-22T06:20:34.209Z,shai-gilgeous-alexander,2,G,thunder,Thunder,48,53
-2026-11-22,1610612737,203468,CJ McCollum,true,Out,0.571,10.5,-1.4,-6.80,35.5,2.3,2026-11-22T06:20:33.250Z,cj-mccollum,3,G,hawks,Hawks,47.4,80.3
-2026-11-22,1610612738,1628401,Derrick White,true,Out,0.665,11.3,1.7,-6.39,48.2,83.7,2026-11-22T06:20:33.268Z,derrick-white,9,G,celtics,Celtics,59.1,100
-2026-11-22,1610612750,1628978,Donte DiVincenzo,true,Out,0.630,6.2,-2,-5.17,46.6,40.5,2026-11-22T06:20:33.783Z,donte-divincenzo,0,G,timberwolves,Timberwolves,47.6,48.9
-2026-11-22,1610612760,1631096,Chet Holmgren,true,Out,0.503,16.1,6.2,-4.98,40.8,5.5,2026-11-22T06:20:34.217Z,chet-holmgren,7,C-F,thunder,Thunder,48,53
-2026-11-22,1610612748,203507,Giannis Antetokounmpo,true,Day-To-Day,0.263,4.4,-9.7,-3.71,37.2,3.9,2026-11-22T06:20:33.730Z,giannis-antetokounmpo,7,F,heat,Heat,44.3,48.1
-2026-11-22,1610612762,1628374,Lauri Markkanen,true,Out,0.364,-1.5,-11.5,-3.64,17.2,0,2026-11-22T06:20:34.326Z,lauri-markkanen,23,F-C,jazz,Jazz,21.4,0
-2026-11-22,1610612765,1630595,Cade Cunningham,true,Day-To-Day,0.548,11.4,5,-3.51,47.1,78.8,2026-11-22T06:20:34.421Z,cade-cunningham,2,G,pistons,Pistons,53.5,99
-2026-11-22,1610612752,1628384,OG Anunoby,true,Day-To-Day,0.563,9.2,3,-3.49,45.3,64.5,2026-11-22T06:20:33.891Z,og-anunoby,8,F-G,knicks,Knicks,51.7,97.5
-2026-11-22,1610612765,1631105,Jalen Duren,true,Out,0.499,11.8,5,-3.39,47.3,79.2,2026-11-22T06:20:34.429Z,jalen-duren,0,C,pistons,Pistons,53.5,99
-2026-11-22,1610612744,202710,Jimmy Butler III,true,Out,0.298,7.3,-4,-3.37,31.1,0,2026-11-22T06:20:33.573Z,jimmy-butler-iii,10,F,warriors,Warriors,35.8,0.1
-2026-11-22,1610612741,1630188,Jalen Smith,true,Day-To-Day,0.277,3.4,-8.5,-3.30,20.6,0,2026-11-22T06:20:33.468Z,jalen-smith,25,F-C,bulls,Bulls,26.1,0
-2026-11-22,1610612765,1629130,Duncan Robinson,true,Out,0.533,11.3,5.3,-3.20,47.7,84,2026-11-22T06:20:34.426Z,duncan-robinson,55,F,pistons,Pistons,53.5,99
-2026-11-22,1610612747,1630559,Austin Reaves,true,Out,0.447,5,-1.5,-2.91,47.6,52.2,2026-11-22T06:20:33.675Z,austin-reaves,15,G,lakers,Lakers,53.1,92.3
-2026-11-22,1610612754,1627783,Pascal Siakam,true,Day-To-Day,0.521,-5.6,-10.5,-2.55,26.2,0,2026-11-22T06:20:33.963Z,pascal-siakam,43,F,pacers,Pacers,30.8,0
-2026-11-22,1610612760,1627936,Alex Caruso,true,Out,0.257,17.6,8.3,-2.39,43.7,16.7,2026-11-22T06:20:34.248Z,alex-caruso,9,G,thunder,Thunder,48,53
-2026-11-22,1610612740,1629627,Zion Williamson,true,Out,0.465,-1.9,-6,-1.91,20.6,0,2026-11-22T06:20:33.400Z,zion-williamson,1,F,pelicans,Pelicans,23.5,0
-2026-11-22,1610612744,1630541,Moses Moody,true,Out,0.389,2.2,-2.5,-1.83,32.6,0,2026-11-22T06:20:33.552Z,moses-moody,4,G,warriors,Warriors,35.8,0.1
-2026-11-22,1610612744,201939,Stephen Curry,true,Out,0.336,2.8,-2.6,-1.81,32.9,0,2026-11-22T06:20:33.569Z,stephen-curry,30,G,warriors,Warriors,35.8,0.1
-2026-11-22,1610612764,1642364,Jamir Watkins,true,Out,0.261,-6.4,-13.2,-1.78,21.9,0,2026-11-22T06:20:34.413Z,jamir-watkins,5,F,wizards,Wizards,22.1,0
-2026-11-22,1610612766,1629684,Grant Williams,true,Day-To-Day,0.180,12.9,3.1,-1.76,23.5,0,2026-11-22T06:20:34.492Z,grant-williams,2,F,hornets,Hornets,26.6,0
-2026-11-22,1610612766,1642851,Kon Knueppel,true,Out,0.646,6.2,3.6,-1.68,24,0,2026-11-22T06:20:34.457Z,kon-knueppel,7,G-F,hornets,Hornets,26.6,0
-2026-11-22,1610612739,1630596,Evan Mobley,true,Out,0.525,5.7,2.6,-1.63,42.9,38.9,2026-11-22T06:20:33.332Z,evan-mobley,4,C,cavaliers,Cavaliers,45.7,64.2
-2026-11-22,1610612761,1629628,RJ Barrett,true,Out,0.436,4.9,1.4,-1.53,37.2,3,2026-11-22T06:20:34.285Z,rj-barrett,9,F-G,raptors,Raptors,40,11.4
-2026-11-22,1610612760,1641717,Cason Wallace,true,Out,0.515,12.4,9.5,-1.49,47.1,44,2026-11-22T06:20:34.212Z,cason-wallace,22,G,thunder,Thunder,48,53
-2026-11-22,1610612744,204001,Kristaps Porzingis,true,Out,0.165,5.8,-2,-1.29,34.2,0.1,2026-11-22T06:20:33.577Z,kristaps-porzingis,7,F-C,warriors,Warriors,35.8,0.1
-2026-11-22,1610612740,1630530,Trey Murphy III,true,Out,0.591,-3.6,-5.7,-1.24,21.5,0,2026-11-22T06:20:33.384Z,trey-murphy-iii,25,F,pelicans,Pelicans,23.5,0
-2026-11-22,1610612759,202699,Tobias Harris,true,Out,0.441,10,7.3,-1.19,60.2,99.9,2026-11-22T06:20:34.201Z,tobias-harris,23,F,spurs,Spurs,61.8,100
-2026-11-22,1610612752,1626157,Karl-Anthony Towns,true,Day-To-Day,0.588,7,5,-1.18,49.6,93.3,2026-11-22T06:20:33.884Z,karl-anthony-towns,32,C-F,knicks,Knicks,51.7,97.5
-2026-11-22,1610612755,1629731,Dean Wade,true,Out,0.334,6.2,3,-1.07,48.2,85.6,2026-11-22T06:20:34.024Z,dean-wade,45,F-C,76ers,76ers,50.1,93.9
-2026-11-22,1610612763,1641713,GG Jackson,true,Out,0.299,-3.5,-7,-1.04,49.3,66.6,2026-11-22T06:20:34.368Z,gg-jackson,45,F,grizzlies,Grizzlies,50.3,75.5
-2026-11-22,1610612764,1630551,Justin Champagnie,true,Out,0.349,-9.4,-12.3,-1.01,21.6,0,2026-11-22T06:20:34.406Z,justin-champagnie,9,G-F,wizards,Wizards,22.1,0
-2026-11-22,1610612745,203991,Clint Capela,true,Out,0.233,8,4.4,-0.84,54.5,96.4,2026-11-22T06:20:33.612Z,clint-capela,30,C,rockets,Rockets,55.8,98.4
-2026-11-22,1610612759,1642844,Dylan Harper,true,Out,0.395,9.5,7.6,-0.75,60.8,100,2026-11-22T06:20:34.205Z,dylan-harper,2,G,spurs,Spurs,61.8,100
-2026-11-22,1610612748,1642066,Myron Gardner,true,Day-To-Day,0.104,8.4,1.3,-0.74,43.1,37.7,2026-11-22T06:20:33.737Z,myron-gardner,15,F,heat,Heat,44.3,48.1
-2026-11-22,1610612754,1642277,Johnny Furphy,true,Out,0.163,-4.6,-8.6,-0.65,29.8,0,2026-11-22T06:20:34.000Z,johnny-furphy,12,G,pacers,Pacers,30.8,0
-2026-11-22,1610612740,1627749,Dejounte Murray,true,Out,0.098,1.3,-5.1,-0.63,22.6,0,2026-11-22T06:20:33.434Z,dejounte-murray,5,G,pelicans,Pelicans,23.5,0
-2026-11-22,1610612738,1629011,Mitchell Robinson,true,Out,0.297,7.8,5.9,-0.57,58.4,100,2026-11-22T06:20:33.299Z,mitchell-robinson,4,C-F,celtics,Celtics,59.1,100
-2026-11-22,1610612744,1630314,Brandon Williams,true,Out,0.368,-4.4,-5.9,-0.55,34.8,0.1,2026-11-22T06:20:33.556Z,brandon-williams,12,G,warriors,Warriors,35.8,0.1
-2026-11-22,1610612765,1627752,Taurean Prince,true,Out,0.155,-3.8,-6.4,-0.40,52.9,99.1,2026-11-22T06:20:34.453Z,taurean-prince,12,F,pistons,Pistons,53.5,99
-2026-11-22,1610612738,1628369,Jayson Tatum,true,Out,0.132,10.5,7.8,-0.36,58.5,100,2026-11-22T06:20:33.310Z,jayson-tatum,0,F-G,celtics,Celtics,59.1,100
-2026-11-22,1610612750,1641740,Jaylen Clark,true,Out,0.224,4.1,2.8,-0.29,47.1,44.2,2026-11-22T06:20:33.836Z,jaylen-clark,7,G,timberwolves,Timberwolves,47.6,48.9
-2026-11-22,1610612755,1641737,Adem Bona,true,Out,0.310,0.3,-0.6,-0.28,49.6,92.4,2026-11-22T06:20:34.028Z,adem-bona,30,F,76ers,76ers,50.1,93.9
-2026-11-22,1610612757,1629630,Ja Morant,true,Out,0.144,-4.4,-6.3,-0.27,50.5,77.2,2026-11-22T06:20:34.117Z,ja-morant,1,G,trail-blazers,Trail Blazers,50.9,82.4
-2026-11-22,1610612760,1631119,Jaylin Williams,true,Out,0.322,11.5,10.8,-0.23,47.5,49.3,2026-11-22T06:20:34.231Z,jaylin-williams,6,F,thunder,Thunder,48,53
-2026-11-22,1610612750,1630162,Anthony Edwards,true,Out,0.540,3.5,3.1,-0.22,47.3,46.5,2026-11-22T06:20:33.797Z,anthony-edwards,5,G,timberwolves,Timberwolves,47.6,48.9
-2026-11-22,1610612760,1631114,Jalen Williams,true,Out,0.236,11.7,10.9,-0.19,47.9,52.7,2026-11-22T06:20:34.259Z,jalen-williams,8,G-F,thunder,Thunder,48,53
-2026-11-22,1610612740,1631121,Bryce McGowens,true,Out,0.222,-3.6,-4.4,-0.18,23.3,0,2026-11-22T06:20:33.424Z,bryce-mcgowens,11,G,pelicans,Pelicans,23.5,0
-2026-11-22,1610612756,1642346,Ryan Dunn,true,Day-To-Day,0.343,1.7,1.3,-0.14,42.5,6.6,2026-11-22T06:20:34.074Z,ryan-dunn,0,F,suns,Suns,42.7,8.1
-2026-11-22,1610612737,1631243,Mouhamed Gueye,true,Out,0.298,2.3,1.9,-0.12,47,76,2026-11-22T06:20:33.254Z,mouhamed-gueye,18,F,hawks,Hawks,47.4,80.3
-2026-11-22,1610612754,204456,T.J. McConnell,true,Out,0.244,-7.6,-8.1,-0.12,30.5,0,2026-11-22T06:20:33.996Z,tj-mcconnell,9,G,pacers,Pacers,30.8,0
-2026-11-22,1610612762,203994,Jusuf Nurkic,true,Out,0.273,-7.9,-8.3,-0.11,21.2,0,2026-11-22T06:20:34.339Z,jusuf-nurkic,30,C,jazz,Jazz,21.4,0
-2026-11-22,1610612763,1642914,Javon Small,true,Out,0.210,-5.7,-5.8,-0.02,50.4,75.5,2026-11-22T06:20:34.376Z,javon-small,10,G,grizzlies,Grizzlies,50.3,75.5
-2026-11-22,1610612763,203924,Jerami Grant,true,Out,0.429,-0.3,-0.3,0.00,50.5,76,2026-11-22T06:20:34.352Z,jerami-grant,3,F,grizzlies,Grizzlies,50.3,75.5
-2026-11-22,1610612761,1642867,Collin Murray-Boyles,true,Day-To-Day,0.315,2.6,3.1,0.16,40,11.3,2026-11-22T06:20:34.295Z,collin-murray-boyles,30,F,raptors,Raptors,40,11.4
-2026-11-22,1610612739,1641772,Nae'Qwan Tomlin,true,Out,0.254,3.6,4.4,0.20,46.1,67.8,2026-11-22T06:20:33.380Z,naeqwan-tomlin,35,F,cavaliers,Cavaliers,45.7,64.2
-2026-11-22,1610612751,1642849,Nolan Traore,true,Day-To-Day,0.315,-10.5,-9.6,0.28,22.6,0,2026-11-22T06:20:33.867Z,nolan-traore,10,G,nets,Nets,22.1,0
-2026-11-22,1610612753,1628371,Jonathan Isaac,true,Out,0.131,-1.3,1.3,0.34,39,7.3,2026-11-22T06:20:33.959Z,jonathan-isaac,1,F,magic,Magic,38.4,5.6
-2026-11-22,1610612739,1642281,Jaylon Tyson,true,Out,0.450,3.6,4.7,0.49,46.6,72.4,2026-11-22T06:20:33.336Z,jaylon-tyson,20,G-F,cavaliers,Cavaliers,45.7,64.2
-2026-11-22,1610612755,1630574,Ariel Hukporti,true,Out,0.126,3.1,7.1,0.50,50.2,93.8,2026-11-22T06:20:34.036Z,ariel-hukporti,55,C,76ers,76ers,50.1,93.9
-2026-11-22,1610612754,1641767,Ben Sheppard,true,Out,0.352,-8.8,-7.2,0.56,31.5,0.1,2026-11-22T06:20:33.984Z,ben-sheppard,26,G,pacers,Pacers,30.8,0
-2026-11-22,1610612757,1630249,Vit Krejci,true,Out,0.418,-1.6,0,0.67,51.7,87.1,2026-11-22T06:20:34.106Z,vit-krejci,27,G,trail-blazers,Trail Blazers,50.9,82.4
-2026-11-22,1610612757,1631101,Shaedon Sharpe,true,Out,0.372,-1.3,0.5,0.67,51.4,85,2026-11-22T06:20:34.096Z,shaedon-sharpe,17,G,trail-blazers,Trail Blazers,50.9,82.4
-2026-11-22,1610612764,1641774,Tristan Vukcevic,true,Out,0.170,-15.1,-10.9,0.71,22.9,0,2026-11-22T06:20:34.417Z,tristan-vukcevic,00,F,wizards,Wizards,22.1,0
-2026-11-22,1610612746,1641757,Jordan Miller,true,Out,0.335,-0.4,1.8,0.74,30.7,0,2026-11-22T06:20:33.651Z,jordan-miller,22,G,clippers,Clippers,30.3,0
-2026-11-22,1610612766,1628960,Grayson Allen,true,Day-To-Day,0.371,0.1,2.3,0.82,28,0,2026-11-22T06:20:34.484Z,grayson-allen,8,G,hornets,Hornets,26.6,0
-2026-11-22,1610612753,1642869,Noah Penda,true,Out,0.191,-3,1.4,0.84,40,10.7,2026-11-22T06:20:33.955Z,noah-penda,93,G-F,magic,Magic,38.4,5.6
-2026-11-22,1610612737,1642854,Asa Newell,true,Out,0.127,-3.8,3.1,0.87,47.7,81.6,2026-11-22T06:20:33.263Z,asa-newell,14,F,hawks,Hawks,47.4,80.3
-2026-11-22,1610612766,203471,Dennis Schroder,true,Out,0.437,-11.1,-9.1,0.87,28.1,0,2026-11-22T06:20:34.488Z,dennis-schroder,17,G,hornets,Hornets,26.6,0
-2026-11-22,1610612753,1631094,Paolo Banchero,true,Out,0.631,-0.2,1.2,0.88,39.9,10.2,2026-11-22T06:20:33.920Z,paolo-banchero,5,F,magic,Magic,38.4,5.6
-2026-11-22,1610612743,1631124,Julian Strawther,true,Out,0.216,1.5,6.2,1.02,49,58.8,2026-11-22T06:20:33.537Z,julian-strawther,1,G,nuggets,Nuggets,47,40.8
-2026-11-22,1610612741,1626181,Norman Powell,true,Day-To-Day,0.436,0.6,3.2,1.13,28.2,0,2026-11-22T06:20:33.457Z,norman-powell,24,G,bulls,Bulls,26.1,0
-2026-11-22,1610612752,203903,Jordan Clarkson,true,Day-To-Day,0.324,3.7,7.4,1.20,53.8,99.7,2026-11-22T06:20:33.900Z,jordan-clarkson,00,G,knicks,Knicks,51.7,97.5
-2026-11-22,1610612758,1642875,Maxime Raynaud,true,Out,0.497,-10.9,-7.9,1.49,19.7,0,2026-11-22T06:20:34.122Z,maxime-raynaud,42,C,kings,Kings,17.4,0
-2026-11-22,1610612740,1631097,Bennedict Mathurin,true,Out,0.362,-10.2,-5.7,1.63,26.2,0,2026-11-22T06:20:33.418Z,bennedict-mathurin,24,G-F,pelicans,Pelicans,23.5,0
-2026-11-22,1610612742,1629023,P.J. Washington,true,Out,0.437,-7.3,-3.5,1.66,41,4.3,2026-11-22T06:20:33.484Z,pj-washington,25,F,mavericks,Mavericks,37.8,0.5
-2026-11-22,1610612756,1631109,Mark Williams,true,Out,0.358,-2,3,1.79,44.5,17.4,2026-11-22T06:20:34.069Z,mark-williams,25,C,suns,Suns,42.7,8.1
-2026-11-22,1610612765,1641842,Ronald Holland II,true,Out,0.391,5.7,10.8,2.00,56.8,99.9,2026-11-22T06:20:34.440Z,ronald-holland-ii,5,F,pistons,Pistons,53.5,99
-2026-11-22,1610612737,1629111,Jock Landale,true,Out,0.458,-4.5,0,2.06,51,96.2,2026-11-22T06:20:33.260Z,jock-landale,31,C,hawks,Hawks,47.4,80.3
-2026-11-22,1610612740,1630570,Trendon Watford,true,Out,0.217,-9.1,2.2,2.46,27.5,0,2026-11-22T06:20:33.429Z,trendon-watford,9,G-F,pelicans,Pelicans,23.5,0
-2026-11-22,1610612755,1627759,Jaylen Brown,true,Out,0.619,6.5,10.6,2.54,54.6,99.5,2026-11-22T06:20:34.012Z,jaylen-brown,7,G-F,76ers,76ers,50.1,93.9
-2026-11-22,1610612762,1628991,Jaren Jackson Jr.,true,Out,0.597,-3.7,1,2.81,25.7,0,2026-11-22T06:20:34.330Z,jaren-jackson-jr,20,F-C,jazz,Jazz,21.4,0
-2026-11-22,1610612744,203110,Draymond Green,true,Day-To-Day,0.472,-4.3,1.9,2.93,41.3,4.5,2026-11-22T06:20:33.548Z,draymond-green,23,F-C,warriors,Warriors,35.8,0.1
-2026-11-22,1610612746,1627742,Brandon Ingram,true,Out,0.658,1,5.9,3.23,36.5,0.6,2026-11-22T06:20:33.616Z,brandon-ingram,7,F,clippers,Clippers,30.3,0
-2026-11-22,1610612749,1631172,Ousmane Dieng,true,Out,0.508,-14,-4.7,4.72,25.5,0,2026-11-22T06:20:33.777Z,ousmane-dieng,21,F,bucks,Bucks,18.4,0
+date,team_id,player_id,player_name,injured,status,min_share,on_net,off_net,delta,exp_wins_without,top6_pct_without,computed_at,slug,jersey,position,team_slug,team_name,team_city,exp_wins,top6_pct
+2026-11-29,1610612761,202695,Kawhi Leonard,true,Out,0.527,7.5,-6.3,-7.27,29.5,0,2026-11-29T06:20:35.365Z,kawhi-leonard,2,F,raptors,Raptors,Toronto,42.6,27
+2026-11-29,1610612737,203468,CJ McCollum,true,Out,0.571,10.5,-1.4,-6.80,37.7,6.3,2026-11-29T06:20:34.195Z,cj-mccollum,3,G,hawks,Hawks,Atlanta,49.2,89.5
+2026-11-29,1610612750,1628978,Donte DiVincenzo,true,Out,0.630,6.2,-2,-5.17,49.7,63.7,2026-11-29T06:20:34.811Z,donte-divincenzo,0,G,timberwolves,Timberwolves,Minnesota,56.3,97
+2026-11-29,1610612760,1631096,Chet Holmgren,true,Out,0.503,16.1,6.2,-4.98,35.6,0,2026-11-29T06:20:35.318Z,chet-holmgren,7,C-F,thunder,Thunder,Oklahoma City,42.5,1.8
+2026-11-29,1610612766,1631217,Moussa Diabate,true,Day-To-Day,0.481,10.5,0.6,-4.76,17,0,2026-11-29T06:20:35.633Z,moussa-diabate,14,F,hornets,Hornets,Charlotte,24.2,0
+2026-11-29,1610612750,1630163,LaMelo Ball,true,Out,0.511,9.1,1.5,-3.88,49.7,61.8,2026-11-29T06:20:34.832Z,lamelo-ball,1,G,timberwolves,Timberwolves,Minnesota,56.3,97
+2026-11-29,1610612762,1628374,Lauri Markkanen,true,Out,0.364,-1.5,-11.5,-3.64,16.5,0,2026-11-29T06:20:35.442Z,lauri-markkanen,23,F-C,jazz,Jazz,Utah,20.5,0
+2026-11-29,1610612765,1630595,Cade Cunningham,true,Out,0.548,11.4,5,-3.51,48.1,84.2,2026-11-29T06:20:35.569Z,cade-cunningham,2,G,pistons,Pistons,Detroit,54.2,99.4
+2026-11-29,1610612752,1628384,OG Anunoby,true,Out,0.563,9.2,3,-3.49,47.9,83.5,2026-11-29T06:20:34.940Z,og-anunoby,8,F-G,knicks,Knicks,New York,54.1,99.5
+2026-11-29,1610612765,1631105,Jalen Duren,true,Out,0.499,11.8,5,-3.39,48.2,82.7,2026-11-29T06:20:35.583Z,jalen-duren,0,C,pistons,Pistons,Detroit,54.2,99.4
+2026-11-29,1610612744,202710,Jimmy Butler III,true,Out,0.298,7.3,-4,-3.37,33,0,2026-11-29T06:20:34.530Z,jimmy-butler-iii,10,F,warriors,Warriors,Golden State,37.5,0
+2026-11-29,1610612765,1629130,Duncan Robinson,true,Out,0.533,11.3,5.3,-3.20,48.5,84.4,2026-11-29T06:20:35.578Z,duncan-robinson,55,F,pistons,Pistons,Detroit,54.2,99.4
+2026-11-29,1610612750,203497,Rudy Gobert,true,Day-To-Day,0.602,5,0,-3.01,51.1,74.4,2026-11-29T06:20:34.815Z,rudy-gobert,27,C,timberwolves,Timberwolves,Minnesota,56.3,97
+2026-11-29,1610612755,203954,Joel Embiid,true,Day-To-Day,0.302,5.8,-2.8,-2.60,44.3,53.1,2026-11-29T06:20:35.114Z,joel-embiid,21,C-F,76ers,76ers,Philadelphia,48.6,87.6
+2026-11-29,1610612762,1629004,Svi Mykhailiuk,true,Day-To-Day,0.291,-3,-10.1,-2.07,17.7,0,2026-11-29T06:20:35.459Z,svi-mykhailiuk,10,G-F,jazz,Jazz,Utah,20.5,0
+2026-11-29,1610612744,1630541,Moses Moody,true,Out,0.389,2.2,-2.5,-1.83,34.2,0,2026-11-29T06:20:34.505Z,moses-moody,4,G,warriors,Warriors,Golden State,37.5,0
+2026-11-29,1610612744,201939,Stephen Curry,true,Out,0.336,2.8,-2.6,-1.81,34.5,0,2026-11-29T06:20:34.524Z,stephen-curry,30,G,warriors,Warriors,Golden State,37.5,0
+2026-11-29,1610612764,1642364,Jamir Watkins,true,Out,0.261,-6.4,-13.2,-1.78,22.5,0,2026-11-29T06:20:35.554Z,jamir-watkins,5,F,wizards,Wizards,Washington,22.7,0
+2026-11-29,1610612766,1642851,Kon Knueppel,true,Out,0.646,6.2,3.6,-1.68,21.7,0,2026-11-29T06:20:35.615Z,kon-knueppel,7,G-F,hornets,Hornets,Charlotte,24.2,0
+2026-11-29,1610612739,1630596,Evan Mobley,true,Out,0.525,5.7,2.6,-1.63,40,10.8,2026-11-29T06:20:34.272Z,evan-mobley,4,C,cavaliers,Cavaliers,Cleveland,43.1,29.7
+2026-11-29,1610612761,1629628,RJ Barrett,true,Out,0.436,4.9,1.4,-1.53,39.9,9.3,2026-11-29T06:20:35.378Z,rj-barrett,9,F-G,raptors,Raptors,Toronto,42.6,27
+2026-11-29,1610612760,1641717,Cason Wallace,true,Out,0.515,12.4,9.5,-1.49,41.5,1.2,2026-11-29T06:20:35.314Z,cason-wallace,22,G,thunder,Thunder,Oklahoma City,42.5,1.8
+2026-11-29,1610612745,203500,Steven Adams,true,Day-To-Day,0.183,11.8,4,-1.43,58.6,99.3,2026-11-29T06:20:34.591Z,steven-adams,12,C,rockets,Rockets,Houston,60.8,99.9
+2026-11-29,1610612744,204001,Kristaps Porzingis,true,Out,0.165,5.8,-2,-1.29,35.8,0,2026-11-29T06:20:34.534Z,kristaps-porzingis,7,F-C,warriors,Warriors,Golden State,37.5,0
+2026-11-29,1610612752,1630540,Miles McBride,true,Out,0.273,9.5,4.8,-1.28,51.8,97.5,2026-11-29T06:20:34.974Z,miles-mcbride,2,G,knicks,Knicks,New York,54.1,99.5
+2026-11-29,1610612759,202699,Tobias Harris,true,Out,0.441,10,7.3,-1.19,60.5,99.9,2026-11-29T06:20:35.304Z,tobias-harris,23,F,spurs,Spurs,San Antonio,62.1,100
+2026-11-29,1610612755,2544,LeBron James,true,Day-To-Day,0.505,2.6,0.3,-1.16,46.6,73.8,2026-11-29T06:20:35.092Z,lebron-james,23,F,76ers,76ers,Philadelphia,48.6,87.6
+2026-11-29,1610612740,1642882,Julian Reese,true,Day-To-Day,0.362,-11.8,-15,-1.16,23.1,0,2026-11-29T06:20:34.360Z,julian-reese,13,F,pelicans,Pelicans,New Orleans,24.9,0
+2026-11-29,1610612754,1631245,Quenton Jackson,true,Day-To-Day,0.227,-3.8,-8.7,-1.11,29,0,2026-11-29T06:20:35.069Z,quenton-jackson,29,G,pacers,Pacers,Indiana,31,0
+2026-11-29,1610612755,1629731,Dean Wade,true,Day-To-Day,0.334,6.2,3,-1.07,46.8,76.9,2026-11-29T06:20:35.100Z,dean-wade,45,F-C,76ers,76ers,Philadelphia,48.6,87.6
+2026-11-29,1610612763,1641713,GG Jackson,true,Out,0.299,-3.5,-7,-1.04,53.3,87.5,2026-11-29T06:20:35.500Z,gg-jackson,45,F,grizzlies,Grizzlies,Memphis,54.4,91.5
+2026-11-29,1610612764,1630551,Justin Champagnie,true,Out,0.349,-9.4,-12.3,-1.01,22.1,0,2026-11-29T06:20:35.543Z,justin-champagnie,9,G-F,wizards,Wizards,Washington,22.7,0
+2026-11-29,1610612744,1630611,Gui Santos,true,Day-To-Day,0.352,1,-1.2,-0.77,36.2,0,2026-11-29T06:20:34.515Z,gui-santos,15,F,warriors,Warriors,Golden State,37.5,0
+2026-11-29,1610612753,1629645,Kevin Porter Jr.,true,Day-To-Day,0.319,-4.7,-7,-0.73,36.1,1,2026-11-29T06:20:35.012Z,kevin-porter-jr,7,G-F,magic,Magic,Orlando,37.6,3.3
+2026-11-29,1610612749,1631170,Jaime Jaquez Jr.,true,Day-To-Day,0.538,2.9,1.6,-0.70,18.2,0,2026-11-29T06:20:34.750Z,jaime-jaquez-jr,24,G,bucks,Bucks,Milwaukee,19.3,0
+2026-11-29,1610612755,1631230,Dominick Barlow,true,Day-To-Day,0.425,0.8,-0.8,-0.68,47.5,81.7,2026-11-29T06:20:35.096Z,dominick-barlow,25,F,76ers,76ers,Philadelphia,48.6,87.6
+2026-11-29,1610612754,1642277,Johnny Furphy,true,Out,0.163,-4.6,-8.6,-0.65,29.9,0,2026-11-29T06:20:35.075Z,johnny-furphy,12,G,pacers,Pacers,Indiana,31,0
+2026-11-29,1610612740,1627749,Dejounte Murray,true,Out,0.098,1.3,-5.1,-0.63,23.9,0,2026-11-29T06:20:34.364Z,dejounte-murray,5,G,pelicans,Pelicans,New Orleans,24.9,0
+2026-11-29,1610612738,1629011,Mitchell Robinson,true,Out,0.297,7.8,5.9,-0.57,57,100,2026-11-29T06:20:34.254Z,mitchell-robinson,4,C-F,celtics,Celtics,Boston,57.8,100
+2026-11-29,1610612746,1642949,Yanic Konan Niederhauser,true,Day-To-Day,0.107,4.5,0.7,-0.41,26.2,0,2026-11-29T06:20:34.635Z,yanic-konan-niederhauser,14,C,clippers,Clippers,LA,26.9,0
+2026-11-29,1610612765,1627752,Taurean Prince,true,Out,0.155,-3.8,-6.4,-0.40,53.7,99.3,2026-11-29T06:20:35.611Z,taurean-prince,12,F,pistons,Pistons,Detroit,54.2,99.4
+2026-11-29,1610612749,1642857,Kasparas Jakucionis,true,Day-To-Day,0.240,3,1.6,-0.34,18.8,0,2026-11-29T06:20:34.797Z,kasparas-jakucionis,25,G,bucks,Bucks,Milwaukee,19.3,0
+2026-11-29,1610612750,1641740,Jaylen Clark,true,Out,0.224,4.1,2.8,-0.29,55.8,96.9,2026-11-29T06:20:34.858Z,jaylen-clark,7,G,timberwolves,Timberwolves,Minnesota,56.3,97
+2026-11-29,1610612757,1629630,Ja Morant,true,Out,0.144,-4.4,-6.3,-0.27,54.9,94.3,2026-11-29T06:20:35.207Z,ja-morant,1,G,trail-blazers,Trail Blazers,Portland,55.3,95.6
+2026-11-29,1610612760,1631119,Jaylin Williams,true,Out,0.322,11.5,10.8,-0.23,42.1,1.9,2026-11-29T06:20:35.334Z,jaylin-williams,6,F,thunder,Thunder,Oklahoma City,42.5,1.8
+2026-11-29,1610612750,1630162,Anthony Edwards,true,Out,0.540,3.5,3.1,-0.22,56,96.8,2026-11-29T06:20:34.826Z,anthony-edwards,5,G,timberwolves,Timberwolves,Minnesota,56.3,97
+2026-11-29,1610612760,1631114,Jalen Williams,true,Out,0.236,11.7,10.9,-0.19,42.2,2.1,2026-11-29T06:20:35.348Z,jalen-williams,8,G-F,thunder,Thunder,Oklahoma City,42.5,1.8
+2026-11-29,1610612737,1631243,Mouhamed Gueye,true,Out,0.298,2.3,1.9,-0.12,49.2,90.2,2026-11-29T06:20:34.201Z,mouhamed-gueye,18,F,hawks,Hawks,Atlanta,49.2,89.5
+2026-11-29,1610612741,1630581,Josh Giddey,true,Day-To-Day,0.438,-5,-5.2,-0.09,30,0,2026-11-29T06:20:34.383Z,josh-giddey,3,G,bulls,Bulls,Chicago,30,0
+2026-11-29,1610612749,1626167,Myles Turner,true,Day-To-Day,0.484,-6.2,-6.3,-0.05,19.2,0,2026-11-29T06:20:34.757Z,myles-turner,3,C-F,bucks,Bucks,Milwaukee,19.3,0
+2026-11-29,1610612763,203924,Jerami Grant,true,Out,0.429,-0.3,-0.3,0.00,54.3,91.8,2026-11-29T06:20:35.475Z,jerami-grant,3,F,grizzlies,Grizzlies,Memphis,54.4,91.5
+2026-11-29,1610612759,1629640,Keldon Johnson,true,Day-To-Day,0.484,7.8,8,0.10,62.3,99.9,2026-11-29T06:20:35.291Z,keldon-johnson,3,F-G,spurs,Spurs,San Antonio,62.1,100
+2026-11-29,1610612761,1642867,Collin Murray-Boyles,true,Day-To-Day,0.315,2.6,3.1,0.16,42.8,28.5,2026-11-29T06:20:35.391Z,collin-murray-boyles,30,F,raptors,Raptors,Toronto,42.6,27
+2026-11-29,1610612739,1641772,Nae'Qwan Tomlin,true,Out,0.254,3.6,4.4,0.20,43.6,33.2,2026-11-29T06:20:34.302Z,naeqwan-tomlin,35,F,cavaliers,Cavaliers,Cleveland,43.1,29.7
+2026-11-29,1610612761,1630193,Immanuel Quickley,true,Day-To-Day,0.564,2.9,3.4,0.28,43.2,31.4,2026-11-29T06:20:35.360Z,immanuel-quickley,5,G,raptors,Raptors,Toronto,42.6,27
+2026-11-29,1610612751,1642849,Nolan Traore,true,Out,0.315,-10.5,-9.6,0.28,22.9,0,2026-11-29T06:20:34.905Z,nolan-traore,10,G,nets,Nets,Brooklyn,22.8,0
+2026-11-29,1610612753,1628371,Jonathan Isaac,true,Out,0.131,-1.3,1.3,0.34,38.1,4.3,2026-11-29T06:20:35.026Z,jonathan-isaac,1,F,magic,Magic,Orlando,37.6,3.3
+2026-11-29,1610612753,1641710,Anthony Black,true,Day-To-Day,0.482,0.2,1.1,0.43,38.4,5.2,2026-11-29T06:20:34.995Z,anthony-black,0,G,magic,Magic,Orlando,37.6,3.3
+2026-11-29,1610612755,1630574,Ariel Hukporti,true,Out,0.126,3.1,7.1,0.50,48.7,87.2,2026-11-29T06:20:35.118Z,ariel-hukporti,55,C,76ers,76ers,Philadelphia,48.6,87.6
+2026-11-29,1610612749,1628398,Kyle Kuzma,true,Day-To-Day,0.457,-6.6,-5.4,0.55,20.1,0,2026-11-29T06:20:34.763Z,kyle-kuzma,18,F,bucks,Bucks,Milwaukee,19.3,0
+2026-11-29,1610612754,1641767,Ben Sheppard,true,Out,0.352,-8.8,-7.2,0.56,31.7,0.1,2026-11-29T06:20:35.053Z,ben-sheppard,26,G,pacers,Pacers,Indiana,31,0
+2026-11-29,1610612764,203076,Anthony Davis,true,Day-To-Day,0.253,-4.6,-2.1,0.63,23.8,0,2026-11-29T06:20:35.565Z,anthony-davis,23,F-C,wizards,Wizards,Washington,22.7,0
+2026-11-29,1610612757,1630249,Vit Krejci,true,Out,0.418,-1.6,0,0.67,56.1,97.2,2026-11-29T06:20:35.196Z,vit-krejci,27,G,trail-blazers,Trail Blazers,Portland,55.3,95.6
+2026-11-29,1610612757,1631101,Shaedon Sharpe,true,Out,0.372,-1.3,0.5,0.67,55.7,96,2026-11-29T06:20:35.187Z,shaedon-sharpe,17,G,trail-blazers,Trail Blazers,Portland,55.3,95.6
+2026-11-29,1610612764,1641774,Tristan Vukcevic,true,Out,0.170,-15.1,-10.9,0.71,23.8,0,2026-11-29T06:20:35.558Z,tristan-vukcevic,00,F,wizards,Wizards,Washington,22.7,0
+2026-11-29,1610612746,1641757,Jordan Miller,true,Out,0.335,-0.4,1.8,0.74,27.4,0,2026-11-29T06:20:34.625Z,jordan-miller,22,G,clippers,Clippers,LA,26.9,0
+2026-11-29,1610612753,1642869,Noah Penda,true,Out,0.191,-3,1.4,0.84,39,6,2026-11-29T06:20:35.019Z,noah-penda,93,G-F,magic,Magic,Orlando,37.6,3.3
+2026-11-29,1610612766,203471,Dennis Schroder,true,Out,0.437,-11.1,-9.1,0.87,25.3,0,2026-11-29T06:20:35.649Z,dennis-schroder,17,G,hornets,Hornets,Charlotte,24.2,0
+2026-11-29,1610612737,1642854,Asa Newell,true,Out,0.127,-3.8,3.1,0.87,49.6,91,2026-11-29T06:20:34.216Z,asa-newell,14,F,hawks,Hawks,Atlanta,49.2,89.5
+2026-11-29,1610612753,1631094,Paolo Banchero,true,Out,0.631,-0.2,1.2,0.88,39.1,6.3,2026-11-29T06:20:34.987Z,paolo-banchero,5,F,magic,Magic,Orlando,37.6,3.3
+2026-11-29,1610612742,1628997,Caleb Martin,true,Day-To-Day,0.216,-9.2,-4,1.12,43.9,4.5,2026-11-29T06:20:34.446Z,caleb-martin,16,F,mavericks,Mavericks,Dallas,41.9,1.2
+2026-11-29,1610612741,1626181,Norman Powell,true,Out,0.436,0.6,3.2,1.13,32.1,0.1,2026-11-29T06:20:34.387Z,norman-powell,24,G,bulls,Bulls,Chicago,30,0
+2026-11-29,1610612761,1642266,Ja'Kobe Walter,true,Day-To-Day,0.373,0.9,4,1.16,44.7,43.6,2026-11-29T06:20:35.385Z,jakobe-walter,14,G,raptors,Raptors,Toronto,42.6,27
+2026-11-29,1610612752,203903,Jordan Clarkson,true,Out,0.324,3.7,7.4,1.20,56.1,100,2026-11-29T06:20:34.950Z,jordan-clarkson,00,G,knicks,Knicks,New York,54.1,99.5
+2026-11-29,1610612757,1642905,Yang Hansen,true,Out,0.076,-15.1,0.8,1.21,57.2,99.1,2026-11-29T06:20:35.213Z,hansen-yang,16,C,trail-blazers,Trail Blazers,Portland,55.3,95.6
+2026-11-29,1610612758,203897,Zach LaVine,true,Day-To-Day,0.310,-12.6,-8.7,1.21,17.8,0,2026-11-29T06:20:35.236Z,zach-lavine,8,G,kings,Kings,Sacramento,16.2,0
+2026-11-29,1610612752,1628404,Josh Hart,true,Day-To-Day,0.505,5.5,8,1.26,56.1,99.9,2026-11-29T06:20:34.944Z,josh-hart,3,G,knicks,Knicks,New York,54.1,99.5
+2026-11-29,1610612751,1629021,Moritz Wagner,true,Out,0.108,-10,2,1.29,24.8,0,2026-11-29T06:20:34.915Z,moritz-wagner,13,F-C,nets,Nets,Brooklyn,22.8,0
+2026-11-29,1610612752,203083,Andre Drummond,true,Out,0.310,-3.2,1.2,1.36,56.2,100,2026-11-29T06:20:34.956Z,andre-drummond,0,C,knicks,Knicks,New York,54.1,99.5
+2026-11-29,1610612749,1629639,Tyler Herro,true,Day-To-Day,0.262,-2,3.5,1.44,21.5,0,2026-11-29T06:20:34.789Z,tyler-herro,11,G,bucks,Bucks,Milwaukee,19.3,0
+2026-11-29,1610612758,1642875,Maxime Raynaud,true,Out,0.497,-10.9,-7.9,1.49,18.3,0,2026-11-29T06:20:35.219Z,maxime-raynaud,42,C,kings,Kings,Sacramento,16.2,0
+2026-11-29,1610612740,1631097,Bennedict Mathurin,true,Out,0.362,-10.2,-5.7,1.63,27.7,0,2026-11-29T06:20:34.353Z,bennedict-mathurin,24,G-F,pelicans,Pelicans,New Orleans,24.9,0
+2026-11-29,1610612756,1631109,Mark Williams,true,Out,0.358,-2,3,1.79,43.1,2.7,2026-11-29T06:20:35.152Z,mark-williams,25,C,suns,Suns,Phoenix,41.5,1
+2026-11-29,1610612737,1629111,Jock Landale,true,Out,0.458,-4.5,0,2.06,52.6,97.7,2026-11-29T06:20:34.211Z,jock-landale,31,C,hawks,Hawks,Atlanta,49.2,89.5
+2026-11-29,1610612755,1627759,Jaylen Brown,true,Day-To-Day,0.619,6.5,10.6,2.54,52.9,98.5,2026-11-29T06:20:35.088Z,jaylen-brown,7,G-F,76ers,76ers,Philadelphia,48.6,87.6
+2026-11-29,1610612762,1628991,Jaren Jackson Jr.,true,Out,0.597,-3.7,1,2.81,24.5,0,2026-11-29T06:20:35.448Z,jaren-jackson-jr,20,F-C,jazz,Jazz,Utah,20.5,0
+2026-11-29,1610612763,1630191,Isaiah Stewart,true,Day-To-Day,0.332,1.8,11.3,3.16,59.5,99.7,2026-11-29T06:20:35.495Z,isaiah-stewart,28,F-C,grizzlies,Grizzlies,Memphis,54.4,91.5
