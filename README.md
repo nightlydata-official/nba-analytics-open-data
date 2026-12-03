@@ -5,6 +5,32 @@ Weekly NBA on/off, injury impact, rest, travel and season simulation metrics. Up
 
 Last update: **2026-12-03** · 13 tables · License: **CC BY 4.0**
 
+## Quick start
+
+Python with pandas, reading straight from GitHub:
+
+```python
+import pandas as pd
+base = "https://raw.githubusercontent.com/nightlydata-official/nba-analytics-open-data/main/data/"
+df = pd.read_csv(base + "on-off-players.csv")
+```
+
+Hugging Face `datasets` (each table is a config):
+
+```python
+from datasets import load_dataset
+ds = load_dataset("nightlydata/nba-analytics-open-data", "on-off-players")
+```
+
+## Where to get it
+
+- GitHub: https://github.com/nightlydata-official/nba-analytics-open-data
+- Hugging Face: https://huggingface.co/datasets/nightlydata/nba-analytics-open-data
+- Kaggle: https://www.kaggle.com/datasets/nightlydata/nba-analytics-open-data
+- Zenodo (monthly versions with a DOI): https://doi.org/10.5281/zenodo.24786127
+- Live JSON API: https://hoopsnightly.com/api/open
+- Column types and descriptions: `datapackage.json`
+
 ## Tables
 
 ### on-off
@@ -82,6 +108,17 @@ DOI: [10.5281/zenodo.24786127](https://doi.org/10.5281/zenodo.24786127) (Zenodo,
 
 You are free to use, share and adapt the data, including commercially, as long as you credit Hoops Nightly with a link to https://hoopsnightly.com.
 Full terms: https://hoopsnightly.com/data-license
+
+```bibtex
+@dataset{nba_analytics_open_data,
+  title     = {NBA Analytics Open Data (Hoops Nightly)},
+  author    = {Hoops Nightly},
+  year      = {2026},
+  publisher = {Zenodo},
+  url       = {https://hoopsnightly.com/data-license},
+  doi       = {10.5281/zenodo.24786127}
+}
+```
 
 ## Notes
 
