@@ -1,13 +1,13 @@
 id,slug,name,last,jersey,team.slug,team.tricode,team.name,stat,mark,date,line,slug_game,opp,is_home
-201143,al-horford,Al Horford,Horford,20,warriors,GSW,Warriors,gp,1200,2026-11-29,1,2026-11-29-lac-at-gsw,LAC,true
+1629636,darius-garland,Darius Garland,Garland,10,clippers,LAC,Clippers,ast,3000,2026-12-02,8,2026-12-02-min-at-lac,MIN,true
+201144,mike-conley,Mike Conley,Conley,45,celtics,BOS,Celtics,fg3m,2000,2026-12-02,1,2026-12-02-cha-at-bos,CHA,true
+201572,brook-lopez,Brook Lopez,Lopez,11,clippers,LAC,Clippers,gp,1200,2026-12-01,1,2026-12-01-lac-at-phx,PHX,false
+1630570,trendon-watford,Trendon Watford,Watford,9,pelicans,NOP,Pelicans,reb,1000,2026-11-30,6,2026-11-30-nop-at-sac,SAC,false
 1641718,keyonte-george,Keyonte George,George,3,jazz,UTA,Jazz,fg3m,500,2026-11-29,7,2026-11-29-phx-at-uta,PHX,true
 1628392,isaiah-hartenstein,Isaiah Hartenstein,Hartenstein,55,thunder,OKC,Thunder,ast,1000,2026-11-28,4,2026-11-28-okc-at-mil,MIL,false
 1627936,alex-caruso,Alex Caruso,Caruso,9,thunder,OKC,Thunder,fg3m,500,2026-11-28,3,2026-11-28-okc-at-mil,MIL,false
 1626164,devin-booker,Devin Booker,Booker,15,suns,PHX,Suns,ast,4000,2026-11-25,5,2026-11-25-phx-at-hou,HOU,false
 1626167,myles-turner,Myles Turner,Turner,3,bucks,MIL,Bucks,stl,500,2026-11-25,1,2026-11-25-bkn-at-mil,BKN,true
+1629675,naz-reid,Naz Reid,Reid,0,hornets,CHA,Hornets,gp,500,2026-11-25,1,2026-11-25-chi-at-cha,CHI,true
 202331,paul-george,Paul George,George,13,celtics,BOS,Celtics,fg3m,2500,2026-11-24,6,2026-11-24-bos-at-was,WAS,false
 1626167,myles-turner,Myles Turner,Turner,3,bucks,MIL,Bucks,pts,10000,2026-11-23,27,2026-11-23-mil-at-tor,TOR,false
-1627742,brandon-ingram,Brandon Ingram,Ingram,7,clippers,LAC,Clippers,reb,3000,2026-11-23,7,2026-11-23-lac-at-hou,HOU,false
-201950,jrue-holiday,Jrue Holiday,Holiday,5,trail-blazers,POR,Trail Blazers,fg3m,1750,2026-11-23,4,2026-11-23-por-at-phi,PHI,false
-1630170,devin-vassell,Devin Vassell,Vassell,24,spurs,SAS,Spurs,ast,1000,2026-11-23,2,2026-11-23-sas-at-sac,SAC,false
-1630217,desmond-bane,Desmond Bane,Bane,3,magic,ORL,Magic,pts,7500,2026-11-22,17,2026-11-22-orl-at-was,WAS,false
