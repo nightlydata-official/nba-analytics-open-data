@@ -3,7 +3,7 @@
 
 Weekly NBA on/off, injury impact, rest, travel and season simulation metrics. Updated every week from the live data on [hoopsnightly.com](https://hoopsnightly.com/data-license?utm_source=github).
 
-Last update: **2026-12-03** · 13 tables · License: **CC BY 4.0**
+Last update: **2026-12-07** · 20 tables · License: **CC BY 4.0**
 
 ## Quick start
 
@@ -36,14 +36,14 @@ ds = load_dataset("nightlydata/nba-analytics-open-data", "on-off-players")
 ### on-off
 On/off: team net rating with each player on and off the floor this season.
 
-- `data/on-off-players.csv` (235 rows, 14 columns)
+- `data/on-off-players.csv` (236 rows, 14 columns)
 
 Live JSON: https://hoopsnightly.com/api/open?part=on-off
 
 ### injury-impact
 Injury impact: expected wins with and without each injured or key player.
 
-- `data/injury-impact-injured.csv` (84 rows, 21 columns)
+- `data/injury-impact-injured.csv` (74 rows, 21 columns)
 - `data/injury-impact-mostValuable.csv` (60 rows, 21 columns)
 
 Live JSON: https://hoopsnightly.com/api/open?part=injury-impact
@@ -59,7 +59,7 @@ Live JSON: https://hoopsnightly.com/api/open?part=injury-wave
 Defense vs position: what each team allows by position, and tonight's edges.
 
 - `data/defense-vs-position-teams.csv` (30 rows, 70 columns)
-- `data/defense-vs-position-tonight-edges.csv` (18 rows, 17 columns)
+- `data/defense-vs-position-tonight-edges.csv` (24 rows, 17 columns)
 
 Live JSON: https://hoopsnightly.com/api/open?part=defense-vs-position
 
@@ -80,7 +80,7 @@ Live JSON: https://hoopsnightly.com/api/open?part=simulator
 ### milestones
 Milestones: career marks players are close to, and the ones reached.
 
-- `data/milestones-near.csv` (100 rows, 33 columns)
+- `data/milestones-near.csv` (104 rows, 33 columns)
 - `data/milestones-reached.csv` (12 rows, 15 columns)
 
 Live JSON: https://hoopsnightly.com/api/open?part=milestones
@@ -95,10 +95,29 @@ Live JSON: https://hoopsnightly.com/api/open?part=margin
 ### ledger
 Ledger: graded NBA reporting claims (our verdict only).
 
-- `data/ledger-claims.csv` (12 rows, 16 columns)
-- `data/ledger-tracked.csv` (3 rows, 3 columns)
+- `data/ledger-claims.csv` (13 rows, 16 columns)
+- `data/ledger-tracked.csv` (4 rows, 3 columns)
 
 Live JSON: https://hoopsnightly.com/api/open?part=ledger
+
+### shot-dna
+Shot DNA: field-goal attempts, FG% against the league average, share and league rank in five zones (restricted area, paint, mid-range, corner 3, above the break) per player and team, plus shot-diet twins.
+
+- `data/shot-dna-league.csv` (5 rows, 4 columns)
+- `data/shot-dna-teams.csv` (30 rows, 20 columns)
+- `data/shot-dna-players.csv` (306 rows, 30 columns)
+- `data/shot-dna-twins.csv` (24 rows, 4 columns)
+
+Live JSON: https://hoopsnightly.com/api/open?part=shot-dna
+
+### schedule-difficulty
+Schedule Difficulty: every regular-season game scored 0-100 from back-to-backs, rest, road trips, miles, time zones and opponent strength; team ranks for the rest of the season and the next 14 days.
+
+- `data/schedule-difficulty-tiers.csv` (5 rows, 3 columns)
+- `data/schedule-difficulty-teams.csv` (30 rows, 18 columns)
+- `data/schedule-difficulty-games.csv` (2460 rows, 13 columns)
+
+Live JSON: https://hoopsnightly.com/api/open?part=schedule-difficulty
 
 ## How to cite
 DOI: [10.5281/zenodo.24786127](https://doi.org/10.5281/zenodo.24786127) (Zenodo, always resolves to the latest version)

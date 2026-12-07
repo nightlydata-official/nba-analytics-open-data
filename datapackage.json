@@ -2,8 +2,8 @@
  "name": "nba-analytics-open-data",
  "title": "NBA Analytics Open Data (Hoops Nightly)",
  "description": "Weekly NBA on/off, injury impact, rest, travel and season simulation metrics. Updated weekly from https://hoopsnightly.com.",
- "version": "2026.12.03",
- "created": "2026-12-03T14:55:58.459Z",
+ "version": "2026.12.07",
+ "created": "2026-12-07T06:01:46.555Z",
  "homepage": "https://hoopsnightly.com/data-license",
  "licenses": [
   {
@@ -1453,18 +1453,23 @@
       "type": "string"
      },
      {
-      "name": "facts.stat",
-      "description": "Supporting facts: stat",
-      "type": "string"
-     },
-     {
       "name": "facts.team",
       "description": "Supporting facts: team (abbreviation or name)",
       "type": "string"
      },
      {
+      "name": "facts.last5",
+      "description": "Supporting facts: last 5",
+      "type": "string"
+     },
+     {
       "name": "facts.player",
       "description": "Supporting facts: player",
+      "type": "string"
+     },
+     {
+      "name": "facts.season",
+      "description": "Supporting facts: season (year the season starts or is played)",
       "type": "string"
      },
      {
@@ -1488,16 +1493,6 @@
       "type": "string"
      },
      {
-      "name": "facts.last_season",
-      "description": "Supporting facts: last season",
-      "type": "string"
-     },
-     {
-      "name": "facts.this_season",
-      "description": "Supporting facts: this season",
-      "type": "string"
-     },
-     {
       "name": "facts.season_games",
       "description": "Supporting facts: season games",
       "type": "integer"
@@ -1508,6 +1503,11 @@
       "type": "string"
      },
      {
+      "name": "facts.window_games",
+      "description": "Supporting facts: window games",
+      "type": "integer"
+     },
+     {
       "name": "facts.season_points",
       "description": "Supporting facts: season points",
       "type": "number"
@@ -1516,16 +1516,6 @@
       "name": "facts.season_minutes",
       "description": "Supporting facts: season minutes",
       "type": "number"
-     },
-     {
-      "name": "facts.last_season_games",
-      "description": "Supporting facts: last season games",
-      "type": "integer"
-     },
-     {
-      "name": "facts.last_season_label",
-      "description": "Supporting facts: last season label",
-      "type": "string"
      },
      {
       "name": "as_of",
@@ -1548,19 +1538,9 @@
       "type": "string"
      },
      {
-      "name": "facts.last5",
-      "description": "Supporting facts: last 5",
+      "name": "facts.record_last_window",
+      "description": "Supporting facts: record last window",
       "type": "string"
-     },
-     {
-      "name": "facts.season",
-      "description": "Supporting facts: season (year the season starts or is played)",
-      "type": "string"
-     },
-     {
-      "name": "facts.window_games",
-      "description": "Supporting facts: window games",
-      "type": "integer"
      },
      {
       "name": "facts.last10",
@@ -1568,44 +1548,29 @@
       "type": "string"
      },
      {
-      "name": "facts.home_games",
-      "description": "Supporting facts: home games",
-      "type": "integer"
-     },
-     {
-      "name": "facts.road_games",
-      "description": "Supporting facts: road games",
-      "type": "integer"
-     },
-     {
-      "name": "facts.home_margin",
-      "description": "Supporting facts: home margin",
-      "type": "number"
-     },
-     {
-      "name": "facts.road_margin",
-      "description": "Supporting facts: road margin",
-      "type": "number"
-     },
-     {
-      "name": "facts.record_last_window",
-      "description": "Supporting facts: record last window",
+      "name": "facts.stat",
+      "description": "Supporting facts: stat",
       "type": "string"
      },
      {
-      "name": "facts.points_last5",
-      "description": "Supporting facts: points last 5",
-      "type": "number"
+      "name": "facts.last_season",
+      "description": "Supporting facts: last season",
+      "type": "string"
      },
      {
-      "name": "facts.minutes_last5",
-      "description": "Supporting facts: minutes last 5",
-      "type": "number"
+      "name": "facts.this_season",
+      "description": "Supporting facts: this season",
+      "type": "string"
      },
      {
-      "name": "facts.games_20plus_last5",
-      "description": "Supporting facts: games 20plus last 5",
+      "name": "facts.last_season_games",
+      "description": "Supporting facts: last season games",
       "type": "integer"
+     },
+     {
+      "name": "facts.last_season_label",
+      "description": "Supporting facts: last season label",
+      "type": "string"
      },
      {
       "name": "facts.points_last3",
@@ -1626,6 +1591,36 @@
       "name": "facts.starts_previous10",
       "description": "Supporting facts: starts previous 10",
       "type": "integer"
+     },
+     {
+      "name": "facts.points_last5",
+      "description": "Supporting facts: points last 5",
+      "type": "number"
+     },
+     {
+      "name": "facts.minutes_last5",
+      "description": "Supporting facts: minutes last 5",
+      "type": "number"
+     },
+     {
+      "name": "facts.games_20plus_last5",
+      "description": "Supporting facts: games 20plus last 5",
+      "type": "integer"
+     },
+     {
+      "name": "facts.games",
+      "description": "Supporting facts: games",
+      "type": "integer"
+     },
+     {
+      "name": "facts.threshold",
+      "description": "Supporting facts: threshold",
+      "type": "integer"
+     },
+     {
+      "name": "facts.avg_points",
+      "description": "Supporting facts: average points",
+      "type": "number"
      },
      {
       "name": "facts.close_wins",
@@ -1668,13 +1663,23 @@
       "type": "integer"
      },
      {
-      "name": "facts.games",
-      "description": "Supporting facts: games",
+      "name": "facts.home_games",
+      "description": "Supporting facts: home games",
       "type": "integer"
      },
      {
-      "name": "facts.avg_points",
-      "description": "Supporting facts: average points",
+      "name": "facts.road_games",
+      "description": "Supporting facts: road games",
+      "type": "integer"
+     },
+     {
+      "name": "facts.home_margin",
+      "description": "Supporting facts: home margin",
+      "type": "number"
+     },
+     {
+      "name": "facts.road_margin",
+      "description": "Supporting facts: road margin",
       "type": "number"
      },
      {
@@ -1686,11 +1691,6 @@
       "name": "facts.avg_rebounds",
       "description": "Supporting facts: average rebounds",
       "type": "number"
-     },
-     {
-      "name": "facts.threshold",
-      "description": "Supporting facts: threshold",
-      "type": "integer"
      },
      {
       "name": "facts.lineup",
@@ -1845,6 +1845,550 @@
       "name": "pending",
       "description": "Pending",
       "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "shot-dna-league",
+   "path": "data/shot-dna-league.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Shot DNA: field-goal attempts, FG% against the league average, share and league rank in five zones (restricted area, paint, mid-range, corner 3, above the break) per player and team, plus shot-diet twins.",
+   "schema": {
+    "fields": [
+     {
+      "name": "zone",
+      "description": "Zone",
+      "type": "string"
+     },
+     {
+      "name": "fg_pct",
+      "description": "Field goals percentage",
+      "type": "number"
+     },
+     {
+      "name": "share",
+      "description": "Share",
+      "type": "number"
+     },
+     {
+      "name": "rank_min_attempts",
+      "description": "Rank minutes attempts",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "shot-dna-teams",
+   "path": "data/shot-dna-teams.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Shot DNA: field-goal attempts, FG% against the league average, share and league rank in five zones (restricted area, paint, mid-range, corner 3, above the break) per player and team, plus shot-diet twins.",
+   "schema": {
+    "fields": [
+     {
+      "name": "team",
+      "description": "Team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "name",
+      "description": "Name",
+      "type": "string"
+     },
+     {
+      "name": "fga",
+      "description": "Fga",
+      "type": "integer"
+     },
+     {
+      "name": "efg",
+      "description": "Efg",
+      "type": "number"
+     },
+     {
+      "name": "efg_rank",
+      "description": "Efg rank",
+      "type": "integer"
+     },
+     {
+      "name": "ra_pct",
+      "description": "Ra percentage",
+      "type": "number"
+     },
+     {
+      "name": "ra_share",
+      "description": "Ra share",
+      "type": "number"
+     },
+     {
+      "name": "ra_rank",
+      "description": "Ra rank",
+      "type": "integer"
+     },
+     {
+      "name": "paint_pct",
+      "description": "Paint percentage",
+      "type": "number"
+     },
+     {
+      "name": "paint_share",
+      "description": "Paint share",
+      "type": "number"
+     },
+     {
+      "name": "paint_rank",
+      "description": "Paint rank",
+      "type": "integer"
+     },
+     {
+      "name": "mid_pct",
+      "description": "Mid percentage",
+      "type": "number"
+     },
+     {
+      "name": "mid_share",
+      "description": "Mid share",
+      "type": "number"
+     },
+     {
+      "name": "mid_rank",
+      "description": "Mid rank",
+      "type": "integer"
+     },
+     {
+      "name": "corner3_pct",
+      "description": "Corner 3 percentage",
+      "type": "number"
+     },
+     {
+      "name": "corner3_share",
+      "description": "Corner 3 share",
+      "type": "number"
+     },
+     {
+      "name": "corner3_rank",
+      "description": "Corner 3 rank",
+      "type": "integer"
+     },
+     {
+      "name": "atb3_pct",
+      "description": "Atb 3 percentage",
+      "type": "number"
+     },
+     {
+      "name": "atb3_share",
+      "description": "Atb 3 share",
+      "type": "number"
+     },
+     {
+      "name": "atb3_rank",
+      "description": "Atb 3 rank",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "shot-dna-players",
+   "path": "data/shot-dna-players.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Shot DNA: field-goal attempts, FG% against the league average, share and league rank in five zones (restricted area, paint, mid-range, corner 3, above the break) per player and team, plus shot-diet twins.",
+   "schema": {
+    "fields": [
+     {
+      "name": "player",
+      "description": "Player",
+      "type": "string"
+     },
+     {
+      "name": "player_slug",
+      "description": "Player URL slug",
+      "type": "string"
+     },
+     {
+      "name": "team",
+      "description": "Team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "fga",
+      "description": "Fga",
+      "type": "integer"
+     },
+     {
+      "name": "efg",
+      "description": "Efg",
+      "type": "number"
+     },
+     {
+      "name": "ra_fga",
+      "description": "Ra fga",
+      "type": "integer"
+     },
+     {
+      "name": "ra_pct",
+      "description": "Ra percentage",
+      "type": "number"
+     },
+     {
+      "name": "ra_vs_league",
+      "description": "Ra vs league",
+      "type": "number"
+     },
+     {
+      "name": "ra_share",
+      "description": "Ra share",
+      "type": "number"
+     },
+     {
+      "name": "ra_rank",
+      "description": "Ra rank",
+      "type": "integer"
+     },
+     {
+      "name": "paint_fga",
+      "description": "Paint fga",
+      "type": "integer"
+     },
+     {
+      "name": "paint_pct",
+      "description": "Paint percentage",
+      "type": "number"
+     },
+     {
+      "name": "paint_vs_league",
+      "description": "Paint vs league",
+      "type": "number"
+     },
+     {
+      "name": "paint_share",
+      "description": "Paint share",
+      "type": "number"
+     },
+     {
+      "name": "paint_rank",
+      "description": "Paint rank",
+      "type": "integer"
+     },
+     {
+      "name": "mid_fga",
+      "description": "Mid fga",
+      "type": "integer"
+     },
+     {
+      "name": "mid_pct",
+      "description": "Mid percentage",
+      "type": "number"
+     },
+     {
+      "name": "mid_vs_league",
+      "description": "Mid vs league",
+      "type": "number"
+     },
+     {
+      "name": "mid_share",
+      "description": "Mid share",
+      "type": "number"
+     },
+     {
+      "name": "mid_rank",
+      "description": "Mid rank",
+      "type": "integer"
+     },
+     {
+      "name": "corner3_fga",
+      "description": "Corner 3 fga",
+      "type": "integer"
+     },
+     {
+      "name": "corner3_pct",
+      "description": "Corner 3 percentage",
+      "type": "number"
+     },
+     {
+      "name": "corner3_vs_league",
+      "description": "Corner 3 vs league",
+      "type": "number"
+     },
+     {
+      "name": "corner3_share",
+      "description": "Corner 3 share",
+      "type": "number"
+     },
+     {
+      "name": "corner3_rank",
+      "description": "Corner 3 rank",
+      "type": "integer"
+     },
+     {
+      "name": "atb3_fga",
+      "description": "Atb 3 fga",
+      "type": "integer"
+     },
+     {
+      "name": "atb3_pct",
+      "description": "Atb 3 percentage",
+      "type": "number"
+     },
+     {
+      "name": "atb3_vs_league",
+      "description": "Atb 3 vs league",
+      "type": "number"
+     },
+     {
+      "name": "atb3_share",
+      "description": "Atb 3 share",
+      "type": "number"
+     },
+     {
+      "name": "atb3_rank",
+      "description": "Atb 3 rank",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "shot-dna-twins",
+   "path": "data/shot-dna-twins.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Shot DNA: field-goal attempts, FG% against the league average, share and league rank in five zones (restricted area, paint, mid-range, corner 3, above the break) per player and team, plus shot-diet twins.",
+   "schema": {
+    "fields": [
+     {
+      "name": "a",
+      "description": "A",
+      "type": "string"
+     },
+     {
+      "name": "b",
+      "description": "B",
+      "type": "string"
+     },
+     {
+      "name": "diet_distance",
+      "description": "Diet distance",
+      "type": "number"
+     },
+     {
+      "name": "url",
+      "description": "Page with more detail on the source site",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "schedule-difficulty-tiers",
+   "path": "data/schedule-difficulty-tiers.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Schedule Difficulty: every regular-season game scored 0-100 from back-to-backs, rest, road trips, miles, time zones and opponent strength; team ranks for the rest of the season and the next 14 days.",
+   "schema": {
+    "fields": [
+     {
+      "name": "tier",
+      "description": "Tier",
+      "type": "string"
+     },
+     {
+      "name": "from",
+      "description": "From",
+      "type": "integer"
+     },
+     {
+      "name": "to",
+      "description": "To",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "schedule-difficulty-teams",
+   "path": "data/schedule-difficulty-teams.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Schedule Difficulty: every regular-season game scored 0-100 from back-to-backs, rest, road trips, miles, time zones and opponent strength; team ranks for the rest of the season and the next 14 days.",
+   "schema": {
+    "fields": [
+     {
+      "name": "team",
+      "description": "Team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "name",
+      "description": "Name",
+      "type": "string"
+     },
+     {
+      "name": "remaining_rank",
+      "description": "Remaining rank",
+      "type": "integer"
+     },
+     {
+      "name": "remaining_games",
+      "description": "Remaining games",
+      "type": "integer"
+     },
+     {
+      "name": "remaining_mean",
+      "description": "Remaining mean",
+      "type": "number"
+     },
+     {
+      "name": "remaining_b2b",
+      "description": "Remaining b 2b",
+      "type": "integer"
+     },
+     {
+      "name": "remaining_road",
+      "description": "Remaining road",
+      "type": "integer"
+     },
+     {
+      "name": "remaining_miles",
+      "description": "Remaining miles",
+      "type": "integer"
+     },
+     {
+      "name": "remaining_opp_rating",
+      "description": "Remaining opponent rating",
+      "type": "number"
+     },
+     {
+      "name": "next14_rank",
+      "description": "Next 14 rank",
+      "type": "integer"
+     },
+     {
+      "name": "next14_games",
+      "description": "Next 14 games",
+      "type": "integer"
+     },
+     {
+      "name": "next14_load",
+      "description": "Next 14 load",
+      "type": "integer"
+     },
+     {
+      "name": "next14_mean",
+      "description": "Next 14 mean",
+      "type": "number"
+     },
+     {
+      "name": "next14_b2b",
+      "description": "Next 14 b 2b",
+      "type": "integer"
+     },
+     {
+      "name": "played_mean",
+      "description": "Played mean",
+      "type": "number"
+     },
+     {
+      "name": "toughest_week_from",
+      "description": "Toughest week from",
+      "type": "string"
+     },
+     {
+      "name": "toughest_week_to",
+      "description": "Toughest week to",
+      "type": "string"
+     },
+     {
+      "name": "toughest_week_load",
+      "description": "Toughest week load",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "schedule-difficulty-games",
+   "path": "data/schedule-difficulty-games.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Schedule Difficulty: every regular-season game scored 0-100 from back-to-backs, rest, road trips, miles, time zones and opponent strength; team ranks for the rest of the season and the next 14 days.",
+   "schema": {
+    "fields": [
+     {
+      "name": "team",
+      "description": "Team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "date",
+      "description": "Date",
+      "type": "string"
+     },
+     {
+      "name": "opponent",
+      "description": "Opponent",
+      "type": "string"
+     },
+     {
+      "name": "home",
+      "description": "Home team",
+      "type": "boolean"
+     },
+     {
+      "name": "score",
+      "description": "Score",
+      "type": "integer"
+     },
+     {
+      "name": "tier",
+      "description": "Tier",
+      "type": "string"
+     },
+     {
+      "name": "back_to_back",
+      "description": "Back to back",
+      "type": "boolean"
+     },
+     {
+      "name": "rest_days",
+      "description": "Rest days",
+      "type": "integer"
+     },
+     {
+      "name": "miles",
+      "description": "Miles",
+      "type": "integer"
+     },
+     {
+      "name": "time_zones",
+      "description": "Time zones",
+      "type": "integer"
+     },
+     {
+      "name": "road_trip_game",
+      "description": "Road trip game",
+      "type": "integer"
+     },
+     {
+      "name": "opponent_rating",
+      "description": "Opponent rating",
+      "type": "number"
+     },
+     {
+      "name": "played",
+      "description": "Played",
+      "type": "boolean"
      }
     ]
    }
