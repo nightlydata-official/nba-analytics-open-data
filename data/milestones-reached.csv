@@ -1,13 +1,13 @@
 id,slug,name,last,jersey,team.slug,team.tricode,team.name,stat,mark,date,line,slug_game,opp,is_home
+1641705,victor-wembanyama,Victor Wembanyama,Wembanyama,1,spurs,SAS,Spurs,pts,5000,2026-12-13,46,2026-12-13-lac-at-sas,LAC,true
+1629630,ja-morant,Ja Morant,Morant,1,trail-blazers,POR,Trail Blazers,pts,7500,2026-12-12,20,2026-12-12-atl-at-por,ATL,true
+1630178,tyrese-maxey,Tyrese Maxey,Maxey,0,76ers,PHI,76ers,ast,2000,2026-12-12,2,2026-12-12-orl-at-phi,ORL,true
+1630591,jalen-suggs,Jalen Suggs,Suggs,4,magic,ORL,Magic,reb,1000,2026-12-12,5,2026-12-12-orl-at-phi,PHI,false
+1630557,corey-kispert,Corey Kispert,Kispert,24,hawks,ATL,Hawks,reb,1000,2026-12-12,8,2026-12-12-atl-at-por,POR,false
+1630169,tyrese-haliburton,Tyrese Haliburton,Haliburton,0,pacers,IND,Pacers,ast,3000,2026-12-10,8,2026-12-10-ind-at-was,WAS,false
+1627739,kris-dunn,Kris Dunn,Dunn,8,clippers,LAC,Clippers,ast,2000,2026-12-10,4,2026-12-10-hou-at-lac,HOU,true
+1630692,jordan-goodwin,Jordan Goodwin,Goodwin,23,suns,PHX,Suns,reb,1000,2026-12-10,8,2026-12-10-okc-at-phx,OKC,true
+1630538,bones-hyland,Bones Hyland,Hyland,8,timberwolves,MIN,Timberwolves,fg3m,500,2026-12-10,6,2026-12-10-min-at-sac,SAC,false
+1629632,coby-white,Coby White,White,3,hornets,CHA,Hornets,pts,7500,2026-12-07,20,2026-12-07-cha-at-tor,TOR,false
 1629023,pj-washington,P.J. Washington,Washington,25,mavericks,DAL,Mavericks,ast,1000,2026-12-04,2,2026-12-04-sas-at-dal,SAS,true
 201935,james-harden,James Harden,Harden,1,cavaliers,CLE,Cavaliers,ast,9000,2026-12-03,9,2026-12-03-cle-at-chi,CHI,false
-1627741,buddy-hield,Buddy Hield,Hield,7,bulls,CHI,Bulls,fg3m,2250,2026-12-03,5,2026-12-03-cle-at-chi,CLE,true
-1630241,sam-merrill,Sam Merrill,Merrill,5,cavaliers,CLE,Cavaliers,fg3m,500,2026-12-03,2,2026-12-03-cle-at-chi,CHI,false
-1629636,darius-garland,Darius Garland,Garland,10,clippers,LAC,Clippers,ast,3000,2026-12-02,8,2026-12-02-min-at-lac,MIN,true
-201144,mike-conley,Mike Conley,Conley,45,celtics,BOS,Celtics,fg3m,2000,2026-12-02,1,2026-12-02-cha-at-bos,CHA,true
-201572,brook-lopez,Brook Lopez,Lopez,11,clippers,LAC,Clippers,gp,1200,2026-12-01,1,2026-12-01-lac-at-phx,PHX,false
-1630570,trendon-watford,Trendon Watford,Watford,9,pelicans,NOP,Pelicans,reb,1000,2026-11-30,6,2026-11-30-nop-at-sac,SAC,false
-1641718,keyonte-george,Keyonte George,George,3,jazz,UTA,Jazz,fg3m,500,2026-11-29,7,2026-11-29-phx-at-uta,PHX,true
-1628392,isaiah-hartenstein,Isaiah Hartenstein,Hartenstein,55,thunder,OKC,Thunder,ast,1000,2026-11-28,4,2026-11-28-okc-at-mil,MIL,false
-1627936,alex-caruso,Alex Caruso,Caruso,9,thunder,OKC,Thunder,fg3m,500,2026-11-28,3,2026-11-28-okc-at-mil,MIL,false
-1626164,devin-booker,Devin Booker,Booker,15,suns,PHX,Suns,ast,4000,2026-11-25,5,2026-11-25-phx-at-hou,HOU,false

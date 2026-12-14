@@ -2,8 +2,8 @@
  "name": "nba-analytics-open-data",
  "title": "NBA Analytics Open Data (Hoops Nightly)",
  "description": "Weekly NBA on/off, injury impact, rest, travel and season simulation metrics. Updated weekly from https://hoopsnightly.com.",
- "version": "2026.12.07",
- "created": "2026-12-07T06:01:46.555Z",
+ "version": "2026.12.14",
+ "created": "2026-12-14T06:01:19.039Z",
  "homepage": "https://hoopsnightly.com/data-license",
  "licenses": [
   {
@@ -1458,8 +1458,8 @@
       "type": "string"
      },
      {
-      "name": "facts.last5",
-      "description": "Supporting facts: last 5",
+      "name": "facts.last10",
+      "description": "Supporting facts: last 10",
       "type": "string"
      },
      {
@@ -1538,13 +1538,8 @@
       "type": "string"
      },
      {
-      "name": "facts.record_last_window",
-      "description": "Supporting facts: record last window",
-      "type": "string"
-     },
-     {
-      "name": "facts.last10",
-      "description": "Supporting facts: last 10",
+      "name": "facts.last5",
+      "description": "Supporting facts: last 5",
       "type": "string"
      },
      {
@@ -1570,6 +1565,31 @@
      {
       "name": "facts.last_season_label",
       "description": "Supporting facts: last season label",
+      "type": "string"
+     },
+     {
+      "name": "facts.date",
+      "description": "Supporting facts: date",
+      "type": "string"
+     },
+     {
+      "name": "facts.points",
+      "description": "Supporting facts: points",
+      "type": "integer"
+     },
+     {
+      "name": "facts.rebounds",
+      "description": "Supporting facts: rebounds",
+      "type": "integer"
+     },
+     {
+      "name": "facts.season_rebounds",
+      "description": "Supporting facts: season rebounds",
+      "type": "number"
+     },
+     {
+      "name": "facts.record_last_window",
+      "description": "Supporting facts: record last window",
       "type": "string"
      },
      {
@@ -1608,21 +1628,6 @@
       "type": "integer"
      },
      {
-      "name": "facts.games",
-      "description": "Supporting facts: games",
-      "type": "integer"
-     },
-     {
-      "name": "facts.threshold",
-      "description": "Supporting facts: threshold",
-      "type": "integer"
-     },
-     {
-      "name": "facts.avg_points",
-      "description": "Supporting facts: average points",
-      "type": "number"
-     },
-     {
       "name": "facts.close_wins",
       "description": "Supporting facts: close wins",
       "type": "integer"
@@ -1638,48 +1643,13 @@
       "type": "integer"
      },
      {
-      "name": "facts.date",
-      "description": "Supporting facts: date",
-      "type": "string"
-     },
-     {
-      "name": "facts.points",
-      "description": "Supporting facts: points",
+      "name": "facts.games",
+      "description": "Supporting facts: games",
       "type": "integer"
      },
      {
-      "name": "facts.opponent",
-      "description": "Supporting facts: opponent",
-      "type": "string"
-     },
-     {
-      "name": "facts.previous_date",
-      "description": "Supporting facts: previous date",
-      "type": "string"
-     },
-     {
-      "name": "facts.previous_high",
-      "description": "Supporting facts: previous high",
-      "type": "integer"
-     },
-     {
-      "name": "facts.home_games",
-      "description": "Supporting facts: home games",
-      "type": "integer"
-     },
-     {
-      "name": "facts.road_games",
-      "description": "Supporting facts: road games",
-      "type": "integer"
-     },
-     {
-      "name": "facts.home_margin",
-      "description": "Supporting facts: home margin",
-      "type": "number"
-     },
-     {
-      "name": "facts.road_margin",
-      "description": "Supporting facts: road margin",
+      "name": "facts.avg_points",
+      "description": "Supporting facts: average points",
       "type": "number"
      },
      {
@@ -1690,6 +1660,36 @@
      {
       "name": "facts.avg_rebounds",
       "description": "Supporting facts: average rebounds",
+      "type": "number"
+     },
+     {
+      "name": "facts.count_last10",
+      "description": "Supporting facts: count last 10",
+      "type": "integer"
+     },
+     {
+      "name": "facts.threshold",
+      "description": "Supporting facts: threshold",
+      "type": "integer"
+     },
+     {
+      "name": "facts.to",
+      "description": "Supporting facts: to",
+      "type": "string"
+     },
+     {
+      "name": "facts.from",
+      "description": "Supporting facts: from",
+      "type": "string"
+     },
+     {
+      "name": "facts.kind",
+      "description": "Supporting facts: kind",
+      "type": "string"
+     },
+     {
+      "name": "facts.opponent_win_pct",
+      "description": "Supporting facts: opponent win percentage",
       "type": "number"
      },
      {
@@ -1715,6 +1715,51 @@
      {
       "name": "facts.off_rating",
       "description": "Supporting facts: off rating",
+      "type": "number"
+     },
+     {
+      "name": "facts.opponent",
+      "description": "Supporting facts: opponent",
+      "type": "string"
+     },
+     {
+      "name": "facts.previous_date",
+      "description": "Supporting facts: previous date",
+      "type": "string"
+     },
+     {
+      "name": "facts.previous_high",
+      "description": "Supporting facts: previous high",
+      "type": "integer"
+     },
+     {
+      "name": "facts.assists",
+      "description": "Supporting facts: assists",
+      "type": "integer"
+     },
+     {
+      "name": "facts.season_assists",
+      "description": "Supporting facts: season assists",
+      "type": "number"
+     },
+     {
+      "name": "facts.home_games",
+      "description": "Supporting facts: home games",
+      "type": "integer"
+     },
+     {
+      "name": "facts.road_games",
+      "description": "Supporting facts: road games",
+      "type": "integer"
+     },
+     {
+      "name": "facts.home_margin",
+      "description": "Supporting facts: home margin",
+      "type": "number"
+     },
+     {
+      "name": "facts.road_margin",
+      "description": "Supporting facts: road margin",
       "type": "number"
      },
      {

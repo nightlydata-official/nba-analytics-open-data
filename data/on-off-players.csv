@@ -1,237 +1,239 @@
 team_id,player_id,name,slug,jersey,team_slug,team_name,team_city,tricode,on_min,off_min,on_net,off_net,swing
-1610612759,1641705,Victor Wembanyama,victor-wembanyama,1,spurs,Spurs,San Antonio,SAS,654.665,454.2717,25.2051,-9.2473,34.4524
-1610612743,1627750,Jamal Murray,jamal-murray,27,nuggets,Nuggets,Denver,DEN,727.4733,290.5267,6.8197,-18.2886,25.1083
-1610612747,1629029,Luka Doncic,luka-doncic,77,lakers,Lakers,Los Angeles,LAL,765.5433,342.4667,12.4489,-10.6803,23.1292
-1610612760,1627936,Alex Caruso,alex-caruso,9,thunder,Thunder,Oklahoma City,OKC,340.2,571.8,19.6189,-3.2368,22.8557
-1610612759,1642844,Dylan Harper,dylan-harper,2,spurs,Spurs,San Antonio,SAS,558.93,550.0067,21.0711,1.0601,20.011
-1610612752,1629013,Landry Shamet,landry-shamet,44,knicks,Knicks,New York,NYK,642.7083,465.5367,11.2281,-8.5573,19.7854
-1610612743,1631128,Christian Braun,christian-braun,0,nuggets,Nuggets,Denver,DEN,669.055,348.945,6.1158,-13.0775,19.1932
-1610612759,1628368,De'Aaron Fox,deaaron-fox,4,spurs,Spurs,San Antonio,SAS,587.2917,521.645,19.3522,1.5216,17.8306
-1610612752,1626157,Karl-Anthony Towns,karl-anthony-towns,32,knicks,Knicks,New York,NYK,685.655,422.59,9.6633,-7.971,17.6343
-1610612755,1642845,VJ Edgecombe,vj-edgecombe,77,76ers,76ers,Philadelphia,PHI,742.0367,361.9633,7.094,-10.218,17.312
-1610612740,1629627,Zion Williamson,zion-williamson,1,pelicans,Pelicans,New Orleans,NOP,660.7817,462.8567,0.5045,-16.7102,17.2147
-1610612745,201142,Kevin Durant,kevin-durant,7,rockets,Rockets,Houston,HOU,665.6867,294.1967,13.2006,-4.0105,17.2111
-1610612753,1630532,Franz Wagner,franz-wagner,22,magic,Magic,Orlando,ORL,726.0683,238.4333,2.7539,-14.405,17.1589
-1610612742,1642843,Cooper Flagg,cooper-flagg,32,mavericks,Mavericks,Dallas,DAL,686.68,320.3033,2.9609,-13.3129,16.2738
-1610612738,1629674,Neemias Queta,neemias-queta,88,celtics,Celtics,Boston,BOS,515.5217,593.4483,17.0685,1.2712,15.7973
-1610612743,203999,Nikola Jokic,nikola-jokic,15,nuggets,Nuggets,Denver,DEN,774.7733,243.2267,3.1756,-12.5265,15.7021
-1610612756,1628379,Luke Kennard,luke-kennard,8,suns,Suns,Phoenix,PHX,343.2367,669.635,7.971,-7.5347,15.5058
-1610612757,203081,Damian Lillard,damian-lillard,0,trail-blazers,Trail Blazers,Portland,POR,537.5717,566.0283,13.5196,-1.7926,15.3122
-1610612738,202331,Paul George,paul-george,13,celtics,Celtics,Boston,BOS,575.8217,533.1483,15.8261,0.9372,14.8889
-1610612765,1630194,Paul Reed,paul-reed,7,pistons,Pistons,Detroit,DET,529.3167,536.2883,12.3702,-1.9364,14.3065
-1610612737,1630700,Dyson Daniels,dyson-daniels,5,hawks,Hawks,Atlanta,ATL,713.0717,347.6133,8.0321,-6.1953,14.2274
-1610612745,1630578,Alperen Sengun,alperen-sengun,28,rockets,Rockets,Houston,HOU,631.96,327.9233,12.6947,-1.0844,13.7791
-1610612755,203954,Joel Embiid,joel-embiid,21,76ers,76ers,Philadelphia,PHI,510.6983,593.3017,8.6796,-5.0526,13.7322
-1610612764,203076,Anthony Davis,anthony-davis,23,wizards,Wizards,Washington,WAS,691.485,420.095,-1.4045,-14.5498,13.1453
-1610612751,1630549,Day'Ron Sharpe,dayron-sharpe,20,nets,Nets,Brooklyn,BKN,518.5267,494.4733,-1.3352,-14.4055,13.0703
-1610612738,1630573,Sam Hauser,sam-hauser,30,celtics,Celtics,Boston,BOS,481.2933,627.6767,15.9585,3.0351,12.9234
-1610612761,1643512,Allen Graves,allen-graves,22,raptors,Raptors,Toronto,TOR,409.2117,603.18,8.8506,-3.928,12.7786
-1610612756,1630692,Jordan Goodwin,jordan-goodwin,23,suns,Suns,Phoenix,PHX,348.7217,664.15,5.8571,-6.5586,12.4157
-1610612743,203932,Aaron Gordon,aaron-gordon,32,nuggets,Nuggets,Denver,DEN,578.0333,439.9667,4.7839,-7.3405,12.1244
-1610612747,1630559,Austin Reaves,austin-reaves,15,lakers,Lakers,Los Angeles,LAL,612.6317,495.3783,10.8323,-1.08,11.9124
-1610612747,1631117,Walker Kessler,walker-kessler,14,lakers,Lakers,Los Angeles,LAL,696.2733,411.7367,10.0535,-1.8359,11.8894
-1610612757,1630166,Deni Avdija,deni-avdija,8,trail-blazers,Trail Blazers,Portland,POR,681.9033,421.6967,10.2034,-1.5918,11.7952
-1610612756,1642346,Ryan Dunn,ryan-dunn,0,suns,Suns,Phoenix,PHX,317.8033,695.0683,5.7722,-6.0028,11.7751
-1610612740,1630529,Herbert Jones,herbert-jones,2,pelicans,Pelicans,New Orleans,NOP,535.4083,588.23,-0.4413,-12.2112,11.7699
-1610612766,1641750,Ryan Kalkbrenner,ryan-kalkbrenner,11,hornets,Hornets,Charlotte,CHA,340.2933,624.3683,-1.034,-12.7798,11.7458
-1610612738,1628401,Derrick White,derrick-white,9,celtics,Celtics,Boston,BOS,658.0817,450.8883,13.4151,1.863,11.5521
-1610612744,1627777,Georges Niang,georges-niang,32,warriors,Warriors,Golden State,GSW,354.66,610.24,6.6436,-4.7143,11.3579
-1610612743,1629661,Cameron Johnson,cameron-johnson,23,nuggets,Nuggets,Denver,DEN,519.7933,498.2067,4.8735,-5.9406,10.8141
-1610612758,1643567,Emanuel Sharp,emanuel-sharp,34,kings,Kings,Sacramento,SAC,382.9267,673.0733,-6.4803,-16.8519,10.3716
-1610612760,1642892,Bennett Stirtz,bennett-stirtz,14,thunder,Thunder,Oklahoma City,OKC,339.6617,572.3383,11.6065,1.6156,9.9909
-1610612757,1642270,Donovan Clingan,donovan-clingan,23,trail-blazers,Trail Blazers,Portland,POR,627.6883,475.9117,9.8246,0.3005,9.5241
-1610612766,1643515,Christian Anderson,christian-anderson,5,hornets,Hornets,Charlotte,CHA,309.0067,655.655,-2.1346,-11.6467,9.5121
-1610612751,1629008,Michael Porter Jr.,michael-porter-jr,17,nets,Nets,Brooklyn,BKN,670.8883,342.1117,-4.5918,-14.058,9.4661
-1610612745,1627832,Fred VanVleet,fred-vanvleet,5,rockets,Rockets,Houston,HOU,500.8733,459.01,12.4498,3.428,9.0218
-1610612766,1641706,Brandon Miller,brandon-miller,24,hornets,Hornets,Charlotte,CHA,567.3317,397.33,-4.8935,-13.7157,8.8222
-1610612756,1631221,Collin Gillespie,collin-gillespie,12,suns,Suns,Phoenix,PHX,527.7467,485.125,1.8692,-6.8896,8.7587
-1610612750,1630245,Ayo Dosunmu,ayo-dosunmu,13,timberwolves,Timberwolves,Minnesota,MIN,777.88,378.74,12.0282,3.4593,8.5689
-1610612748,203507,Giannis Antetokounmpo,giannis-antetokounmpo,7,heat,Heat,Miami,MIA,647.5917,316.8833,3.6232,-4.9231,8.5463
-1610612765,1629130,Duncan Robinson,duncan-robinson,55,pistons,Pistons,Detroit,DET,444.5917,621.0133,9.9778,1.611,8.3669
-1610612764,1642273,Kyshawn George,kyshawn-george,18,wizards,Wizards,Washington,WAS,775.6683,335.9117,-3.7951,-12.0323,8.2372
-1610612737,1630598,Aaron Wiggins,aaron-wiggins,2,hawks,Hawks,Atlanta,ATL,558.5117,502.1733,7.1851,-1.0441,8.2293
-1610612751,1642874,Danny Wolf,danny-wolf,2,nets,Nets,Brooklyn,BKN,370.9467,642.0533,-2.6543,-10.6993,8.045
-1610612753,1630217,Desmond Bane,desmond-bane,3,magic,Magic,Orlando,ORL,650.26,314.2417,1.0023,-6.6194,7.6217
-1610612763,1642285,Cam Spencer,cam-spencer,24,grizzlies,Grizzlies,Memphis,MEM,575.6567,580.6333,11.1064,3.6119,7.4944
-1610612742,202681,Kyrie Irving,kyrie-irving,11,mavericks,Mavericks,Dallas,DAL,532.8867,474.0967,1.2567,-6.1587,7.4154
-1610612753,1641783,Tristan da Silva,tristan-da-silva,23,magic,Magic,Orlando,ORL,536.865,427.6367,1.7749,-5.5749,7.3498
-1610612760,1628983,Shai Gilgeous-Alexander,shai-gilgeous-alexander,2,thunder,Thunder,Oklahoma City,OKC,661.1367,250.8633,7.3162,0,7.3162
-1610612747,1629656,Quentin Grimes,quentin-grimes,5,lakers,Lakers,Los Angeles,LAL,590.05,517.96,8.802,1.6237,7.1783
-1610612765,1642450,Daniss Jenkins,daniss-jenkins,24,pistons,Pistons,Detroit,DET,690.4733,375.1317,7.6507,0.5277,7.123
-1610612760,1628392,Isaiah Hartenstein,isaiah-hartenstein,55,thunder,Thunder,Oklahoma City,OKC,503.1583,408.8417,8.619,1.509,7.11
-1610612759,1630170,Devin Vassell,devin-vassell,24,spurs,Spurs,San Antonio,SAS,643.7383,465.1983,14.0271,6.9841,7.043
-1610612763,1642907,Cedric Coward,cedric-coward,23,grizzlies,Grizzlies,Memphis,MEM,664.6317,491.6583,10.2583,3.2438,7.0145
-1610612751,203944,Julius Randle,julius-randle,30,nets,Nets,Brooklyn,BKN,707.8983,305.1017,-5.7499,-12.4495,6.6996
-1610612744,1630611,Gui Santos,gui-santos,15,warriors,Warriors,Golden State,GSW,319.38,645.52,3.864,-2.7129,6.5769
-1610612759,1642264,Stephon Castle,stephon-castle,5,spurs,Spurs,San Antonio,SAS,678.495,430.4417,13.5617,7.1264,6.4353
-1610612748,1630558,Davion Mitchell,davion-mitchell,2,heat,Heat,Miami,MIA,719.7617,244.7133,2.5232,-3.8168,6.34
-1610612747,1630572,Sandro Mamukelashvili,sandro-mamukelashvili,54,lakers,Lakers,Los Angeles,LAL,494.6367,613.3733,8.9451,2.6495,6.2955
-1610612750,1630163,LaMelo Ball,lamelo-ball,1,timberwolves,Timberwolves,Minnesota,MIN,539.0267,617.5933,12.5439,6.2992,6.2446
-1610612748,1628389,Bam Adebayo,bam-adebayo,13,heat,Heat,Miami,MIA,666.705,297.77,2.7967,-3.3045,6.1012
-1610612750,1630228,Jonathan Kuminga,jonathan-kuminga,24,timberwolves,Timberwolves,Minnesota,MIN,735.745,420.875,11.5018,5.4024,6.0994
-1610612750,1630183,Jaden McDaniels,jaden-mcdaniels,3,timberwolves,Timberwolves,Minnesota,MIN,772.8683,383.7517,11.1453,5.3435,5.8018
-1610612764,1629027,Trae Young,trae-young,3,wizards,Wizards,Washington,WAS,783.7133,327.8667,-4.6671,-10.2212,5.5541
-1610612754,1631245,Quenton Jackson,quenton-jackson,29,pacers,Pacers,Indiana,IND,442.745,612.8933,0.6557,-4.878,5.5338
-1610612746,1642920,Kobe Sanders,kobe-sanders,4,clippers,Clippers,LA,LAC,390.925,669.895,-2.2263,-7.7231,5.4968
-1610612748,1626171,Bobby Portis Jr.,bobby-portis-jr,95,heat,Heat,Miami,MIA,377.205,587.27,4.1614,-1.2126,5.374
-1610612749,1631157,Ryan Rollins,ryan-rollins,13,bucks,Bucks,Milwaukee,MIL,473.3133,534.3317,-6.589,-11.9349,5.3459
-1610612762,1630182,Josh Green,josh-green,5,jazz,Jazz,Utah,UTA,398.0733,763.51,-1.8553,-7.0197,5.1645
-1610612753,1628976,Wendell Carter Jr.,wendell-carter-jr,34,magic,Magic,Orlando,ORL,645.765,318.7367,0.1546,-4.8627,5.0173
-1610612761,1630193,Immanuel Quickley,immanuel-quickley,5,raptors,Raptors,Toronto,TOR,583.0767,429.315,3.2562,-1.612,4.8682
-1610612757,1641739,Toumani Camara,toumani-camara,33,trail-blazers,Trail Blazers,Portland,POR,711.935,391.665,7.3745,2.572,4.8026
-1610612761,1642867,Collin Murray-Boyles,collin-murray-boyles,30,raptors,Raptors,Toronto,TOR,429.5117,582.88,3.9352,-0.8536,4.7888
-1610612748,202691,Klay Thompson,klay-thompson,11,heat,Heat,Miami,MIA,477.1533,487.3217,3.1809,-1.3672,4.5481
-1610612760,1642349,Ajay Mitchell,ajay-mitchell,25,thunder,Thunder,Oklahoma City,OKC,505.8417,406.1583,7.2359,3.0733,4.1626
-1610612751,1642856,Egor Demin,egor-demin,8,nets,Nets,Brooklyn,BKN,343.3533,669.6467,-5.0919,-9.1513,4.0594
-1610612762,1642846,Ace Bailey,ace-bailey,19,jazz,Jazz,Utah,UTA,738.3117,423.2717,-3.8386,-7.8431,4.0045
-1610612745,1642263,Reed Sheppard,reed-sheppard,15,rockets,Rockets,Houston,HOU,371.8333,588.05,10.5123,6.5365,3.9758
-1610612757,201950,Jrue Holiday,jrue-holiday,5,trail-blazers,Trail Blazers,Portland,POR,616.5467,487.0533,7.338,3.5,3.838
-1610612738,1628369,Jayson Tatum,jayson-tatum,0,celtics,Celtics,Boston,BOS,729.485,379.485,9.9252,6.1662,3.759
-1610612739,1630241,Sam Merrill,sam-merrill,5,cavaliers,Cavaliers,Cleveland,CLE,403.585,704.8833,1.7996,-1.8506,3.6502
-1610612744,201143,Al Horford,al-horford,20,warriors,Warriors,Golden State,GSW,303.1267,661.7733,1.9433,-1.6955,3.6389
-1610612739,1643509,Meleek Thomas,meleek-thomas,15,cavaliers,Cavaliers,Cleveland,CLE,434.3467,674.1217,1.4574,-1.7851,3.2425
-1610612758,1643411,Darius Acuff Jr.,darius-acuff-jr,5,kings,Kings,Sacramento,SAC,808.35,247.65,-12.3773,-15.5689,3.1916
-1610612739,201935,James Harden,james-harden,1,cavaliers,Cavaliers,Cleveland,CLE,710.535,397.9333,0.6118,-2.5563,3.1681
-1610612748,1643553,Ryan Conwell,ryan-conwell,4,heat,Heat,Miami,MIA,337.915,626.56,2.9391,-0.2281,3.1672
-1610612754,1627783,Pascal Siakam,pascal-siakam,43,pacers,Pacers,Indiana,IND,672.2117,383.4267,-1.4332,-4.5623,3.1291
-1610612765,1629750,Javonte Green,javonte-green,31,pistons,Pistons,Detroit,DET,403.965,661.64,6.9982,3.988,3.0102
-1610612755,2544,LeBron James,lebron-james,23,76ers,76ers,Philadelphia,PHI,559.1267,544.8733,2.9488,0,2.9488
-1610612754,1629614,Andrew Nembhard,andrew-nembhard,2,pacers,Pacers,Indiana,IND,589.4483,466.19,-1.4593,-4.0082,2.549
-1610612755,1627759,Jaylen Brown,jaylen-brown,7,76ers,76ers,Philadelphia,PHI,531.3517,572.6483,2.7765,0.26,2.5166
-1610612750,1626168,Trey Lyles,trey-lyles,41,timberwolves,Timberwolves,Minnesota,MIN,486.3133,670.3067,10.6614,8.2319,2.4295
-1610612742,1629655,Daniel Gafford,daniel-gafford,21,mavericks,Mavericks,Dallas,DAL,479.985,526.9983,-0.91,-3.3241,2.4141
-1610612751,1631165,Keon Ellis,keon-ellis,1,nets,Nets,Brooklyn,BKN,396.23,616.77,-6.3512,-8.6577,2.3065
-1610612742,1643516,Morez Johnson Jr.,morez-johnson-jr,14,mavericks,Mavericks,Dallas,DAL,355.175,651.8083,-0.8276,-2.8953,2.0677
-1610612746,201572,Brook Lopez,brook-lopez,11,clippers,Clippers,LA,LAC,534.16,526.66,-4.691,-6.7133,2.0223
-1610612762,1629004,Svi Mykhailiuk,svi-mykhailiuk,10,jazz,Jazz,Utah,UTA,400.6,760.9833,-4.0284,-5.9615,1.9331
-1610612755,1630178,Tyrese Maxey,tyrese-maxey,0,76ers,76ers,Philadelphia,PHI,814.275,289.725,1.9567,0.1712,1.7855
-1610612761,1630567,Scottie Barnes,scottie-barnes,4,raptors,Raptors,Toronto,TOR,524.0383,488.3533,1.9672,0.3099,1.6573
-1610612738,1631248,Baylor Scheierman,baylor-scheierman,55,celtics,Celtics,Boston,BOS,426.8467,682.1233,9.5843,8.0681,1.5162
-1610612752,1628384,OG Anunoby,og-anunoby,8,knicks,Knicks,New York,NYK,613.1633,495.0817,3.66,2.1773,1.4827
-1610612750,1642866,Joan Beringer,joan-beringer,19,timberwolves,Timberwolves,Minnesota,MIN,428.945,727.675,10.179,8.7071,1.4718
-1610612763,1629660,Ty Jerome,ty-jerome,2,grizzlies,Grizzlies,Memphis,MEM,553.8,602.49,8.0495,6.664,1.3856
-1610612761,1627751,Jakob Poeltl,jakob-poeltl,19,raptors,Raptors,Toronto,TOR,483.155,529.2367,1.8917,0.5535,1.3382
-1610612739,1628378,Donovan Mitchell,donovan-mitchell,45,cavaliers,Cavaliers,Cleveland,CLE,744.2167,364.2517,-0.1288,-1.3523,1.2235
-1610612740,1630180,Saddiq Bey,saddiq-bey,41,pelicans,Pelicans,New Orleans,NOP,697.335,426.3033,-6.1422,-7.1429,1.0007
-1610612754,1630167,Obi Toppin,obi-toppin,1,pacers,Pacers,Indiana,IND,382.1033,673.535,-1.962,-2.9475,0.9855
-1610612749,1643415,Brayden Burries,brayden-burries,0,bucks,Bucks,Milwaukee,MIL,495.7417,511.9033,-8.9347,-9.8696,0.9349
-1610612764,1643407,AJ Dybantsa,aj-dybantsa,4,wizards,Wizards,Washington,WAS,654.45,457.13,-5.9466,-6.7452,0.7986
-1610612766,1628960,Grayson Allen,grayson-allen,8,hornets,Hornets,Charlotte,CHA,432.0467,532.615,-8.2711,-8.8889,0.6178
-1610612753,1641710,Anthony Black,anthony-black,0,magic,Magic,Orlando,ORL,501.7733,462.7283,-1.2827,-1.7429,0.4602
-1610612741,1626181,Norman Powell,norman-powell,24,bulls,Bulls,Chicago,CHI,350.4567,619.2817,-5.8047,-6.2622,0.4575
-1610612747,1630533,Ziaire Williams,ziaire-williams,11,lakers,Lakers,Los Angeles,LAL,452.8283,655.1817,5.6959,5.3591,0.3367
-1610612740,1642847,Jeremiah Fears,jeremiah-fears,0,pelicans,Pelicans,New Orleans,NOP,721.8217,401.8167,-6.4324,-6.6906,0.2582
-1610612766,1629632,Coby White,coby-white,3,hornets,Hornets,Charlotte,CHA,306.7033,657.9583,-8.4437,-8.6823,0.2386
-1610612749,1642276,Kel'el Ware,kelel-ware,9,bucks,Bucks,Milwaukee,MIL,442.6133,565.0317,-9.3529,-9.4629,0.11
-1610612756,1642863,Khaman Maluach,khaman-maluach,10,suns,Suns,Phoenix,PHX,389.91,622.9617,-2.3077,-2.3493,0.0416
-1610612761,1642419,Jamison Battle,jamison-battle,77,raptors,Raptors,Toronto,TOR,411.59,600.8017,1.199,1.1652,0.0338
-1610612758,203897,Zach LaVine,zach-lavine,8,kings,Kings,Sacramento,SAC,527.725,528.275,-13.1507,-13.0695,-0.0812
-1610612762,1641718,Keyonte George,keyonte-george,3,jazz,Jazz,Utah,UTA,786.43,375.1533,-5.3456,-5.1513,-0.1943
-1610612737,203468,CJ McCollum,cj-mccollum,3,hawks,Hawks,Atlanta,ATL,369.0817,691.6033,3.1766,3.3805,-0.2039
-1610612755,1629731,Dean Wade,dean-wade,45,76ers,76ers,Philadelphia,PHI,399.4367,704.5633,1.2353,1.6427,-0.4074
-1610612758,1629631,De'Andre Hunter,deandre-hunter,15,kings,Kings,Sacramento,SAC,684.2017,371.7983,-13.2581,-12.8356,-0.4225
-1610612740,1630530,Trey Murphy III,trey-murphy-iii,25,pelicans,Pelicans,New Orleans,NOP,461.5817,662.0567,-6.8824,-6.2705,-0.6119
-1610612744,1641764,Brandin Podziemski,brandin-podziemski,2,warriors,Warriors,Golden State,GSW,621.7483,343.1517,-0.7803,-0.1444,-0.6359
-1610612763,1643409,Cameron Boozer,cameron-boozer,27,grizzlies,Grizzlies,Memphis,MEM,493.0583,663.2317,6.9599,7.614,-0.6541
-1610612758,1627734,Domantas Sabonis,domantas-sabonis,11,kings,Kings,Sacramento,SAC,679.0317,376.9683,-13.3805,-12.6138,-0.7667
-1610612764,1642259,Alex Sarr,alex-sarr,20,wizards,Wizards,Washington,WAS,572.575,539.005,-6.647,-5.8659,-0.7811
-1610612746,1627739,Kris Dunn,kris-dunn,8,clippers,Clippers,LA,LAC,547.83,512.99,-6.0793,-5.2581,-0.8212
-1610612754,1626162,Kelly Oubre Jr.,kelly-oubre-jr,10,pacers,Pacers,Indiana,IND,502.145,553.4933,-3.0534,-2.158,-0.8955
-1610612749,1643417,Nate Ament,nate-ament,15,bucks,Bucks,Milwaukee,MIL,357.8967,649.7483,-10.0069,-9.1042,-0.9028
-1610612746,1643413,Keaton Wagler,keaton-wagler,1,clippers,Clippers,LA,LAC,463.6,597.22,-6.2794,-5.2224,-1.0571
-1610612739,1642878,Tyrese Proctor,tyrese-proctor,24,cavaliers,Cavaliers,Cleveland,CLE,441.305,667.1633,-1.3136,0,-1.3136
-1610612745,1631106,Tari Eason,tari-eason,17,rockets,Rockets,Houston,HOU,465.3133,494.57,7.4074,8.7354,-1.328
-1610612741,1630581,Josh Giddey,josh-giddey,3,bulls,Bulls,Chicago,CHI,545.8517,423.8867,-6.727,-5.2511,-1.4759
-1610612746,1630543,Isaiah Jackson,isaiah-jackson,23,clippers,Clippers,LA,LAC,353.5833,707.2367,-6.6852,-5.1948,-1.4904
-1610612762,1641729,Brice Sensabaugh,brice-sensabaugh,28,jazz,Jazz,Utah,UTA,485.9833,675.6,-6.1569,-4.6528,-1.5041
-1610612751,1643414,Mikel Brown Jr.,mikel-brown-jr,0,nets,Nets,Brooklyn,BKN,414.6617,598.3383,-8.6493,-7.1429,-1.5064
-1610612765,1628989,Kevin Huerter,kevin-huerter,27,pistons,Pistons,Detroit,DET,570.98,494.625,4.4213,5.9596,-1.5383
-1610612741,1627741,Buddy Hield,buddy-hield,7,bulls,Bulls,Chicago,CHI,368.3,601.4383,-7.0866,-5.4967,-1.59
-1610612758,1631099,Keegan Murray,keegan-murray,13,kings,Kings,Sacramento,SAC,471.13,584.87,-14.0041,-12.4025,-1.6017
-1610612752,1630540,Miles McBride,miles-mcbride,2,knicks,Knicks,New York,NYK,347.6217,760.6233,1.895,3.5146,-1.6195
-1610612764,1642848,Tre Johnson,tre-johnson,12,wizards,Wizards,Washington,WAS,406.885,704.695,-7.301,-5.6762,-1.6248
-1610612750,203497,Rudy Gobert,rudy-gobert,27,timberwolves,Timberwolves,Minnesota,MIN,651.0567,505.5633,8.4853,10.2203,-1.735
-1610612745,203935,Marcus Smart,marcus-smart,36,rockets,Rockets,Houston,HOU,318.48,641.4033,6.8545,8.7196,-1.865
-1610612746,1627884,Derrick Jones Jr.,derrick-jones-jr,5,clippers,Clippers,LA,LAC,589.93,470.89,-6.5817,-4.5572,-2.0244
-1610612763,1642377,Jaylen Wells,jaylen-wells,0,grizzlies,Grizzlies,Memphis,MEM,627.8283,528.4617,6.3813,8.4572,-2.0759
-1610612739,1631212,Peyton Watson,peyton-watson,8,cavaliers,Cavaliers,Cleveland,CLE,531.53,576.9383,-1.6334,0.504,-2.1374
-1610612748,1641796,Pelle Larsson,pelle-larsson,9,heat,Heat,Miami,MIA,473.4083,491.0667,-0.1993,1.9484,-2.1477
-1610612739,1628386,Jarrett Allen,jarrett-allen,31,cavaliers,Cavaliers,Cleveland,CLE,565.8917,542.5767,-1.5993,0.6338,-2.2331
-1610612741,1630188,Jalen Smith,jalen-smith,25,bulls,Bulls,Chicago,CHI,441.535,528.2033,-7.3561,-5.0114,-2.3447
-1610612749,1629639,Tyler Herro,tyler-herro,11,bucks,Bucks,Milwaukee,MIL,637.2267,370.4183,-10.2699,-7.9103,-2.3595
-1610612766,1626220,Royce O'Neale,royce-oneale,00,hornets,Hornets,Charlotte,CHA,349.1683,615.4933,-10.1449,-7.7334,-2.4115
-1610612766,1629675,Naz Reid,naz-reid,0,hornets,Hornets,Charlotte,CHA,639.2317,325.43,-9.4081,-6.9841,-2.4239
-1610612747,1631222,Jake LaRavia,jake-laravia,12,lakers,Lakers,Los Angeles,LAL,562.3767,545.6333,4.2516,6.7249,-2.4733
-1610612757,1630703,Scoot Henderson,scoot-henderson,00,trail-blazers,Trail Blazers,Portland,POR,576.345,527.255,4.4795,6.9735,-2.494
-1610612740,1642852,Derik Queen,derik-queen,22,pelicans,Pelicans,New Orleans,NOP,506.0283,617.61,-7.9395,-5.3613,-2.5782
-1610612745,1631095,Jabari Smith Jr.,jabari-smith-jr,10,rockets,Rockets,Houston,HOU,651.6317,308.2517,7.2353,9.8946,-2.6592
-1610612766,1642883,Sion James,sion-james,4,hornets,Hornets,Charlotte,CHA,516.005,448.6567,-9.8729,-7.1388,-2.7341
-1610612739,1630596,Evan Mobley,evan-mobley,4,cavaliers,Cavaliers,Cleveland,CLE,383.6817,724.7867,-2.3884,0.4676,-2.856
-1610612752,1628973,Jalen Brunson,jalen-brunson,11,knicks,Knicks,New York,NYK,802.5383,305.7067,2.2047,5.1113,-2.9066
-1610612755,1629014,Anfernee Simons,anfernee-simons,5,76ers,76ers,Philadelphia,PHI,488.4867,615.5133,-0.2001,2.8324,-3.0325
-1610612760,1643530,Aday Mara,aday-mara,15,thunder,Thunder,Oklahoma City,OKC,355.77,556.23,3.504,6.5761,-3.072
-1610612754,1641716,Jarace Walker,jarace-walker,5,pacers,Pacers,Indiana,IND,331.37,724.2683,-4.7177,-1.5926,-3.1251
-1610612749,1631170,Jaime Jaquez Jr.,jaime-jaquez-jr,24,bucks,Bucks,Milwaukee,MIL,537.57,470.075,-10.882,-7.66,-3.2219
-1610612737,1630168,Onyeka Okongwu,onyeka-okongwu,17,hawks,Hawks,Atlanta,ATL,679.3833,381.3017,2.095,5.4692,-3.3743
-1610612762,1643408,Darryn Peterson,darryn-peterson,22,jazz,Jazz,Utah,UTA,747.23,414.3533,-6.5521,-3.0145,-3.5376
-1610612762,1629006,Josh Okogie,josh-okogie,21,jazz,Jazz,Utah,UTA,407.5083,754.075,-7.7658,-3.9566,-3.8092
-1610612742,1629023,P.J. Washington,pj-washington,25,mavericks,Mavericks,Dallas,DAL,588.56,418.4233,-3.7767,0.1171,-3.8938
-1610612758,1630173,Precious Achiuwa,precious-achiuwa,9,kings,Kings,Sacramento,SAC,437.47,618.53,-15.3846,-11.4825,-3.9021
-1610612759,1630577,Julian Champagnie,julian-champagnie,30,spurs,Spurs,San Antonio,SAS,632.3717,476.565,9.4063,13.347,-3.9407
-1610612746,1629622,Max Strus,max-strus,31,clippers,Clippers,LA,LAC,393.17,667.65,-8.2552,-4.1983,-4.0568
-1610612765,1641709,Ausar Thompson,ausar-thompson,9,pistons,Pistons,Detroit,DET,629.3383,436.2667,3.3694,7.5808,-4.2114
-1610612752,1628404,Josh Hart,josh-hart,3,knicks,Knicks,New York,NYK,566.865,541.38,0.8913,5.2239,-4.3326
-1610612753,1630591,Jalen Suggs,jalen-suggs,4,magic,Magic,Orlando,ORL,341.61,622.8917,-4.3165,0.0809,-4.3974
-1610612747,1629680,Matisse Thybulle,matisse-thybulle,4,lakers,Lakers,Los Angeles,LAL,551.57,556.44,3.2403,7.6526,-4.4123
-1610612749,1626167,Myles Turner,myles-turner,3,bucks,Bucks,Milwaukee,MIL,429.6483,577.9967,-11.9553,-7.5157,-4.4396
-1610612742,1642383,Walter Clayton Jr.,walter-clayton-jr,1,mavericks,Mavericks,Dallas,DAL,346.3967,660.5867,-5.1246,-0.6572,-4.4674
-1610612746,1629060,Rui Hachimura,rui-hachimura,28,clippers,Clippers,LA,LAC,571.3433,489.4767,-7.7778,-3.2641,-4.5137
-1610612737,1629638,Nickeil Alexander-Walker,nickeil-alexander-walker,7,hawks,Hawks,Atlanta,ATL,691.855,368.83,1.7645,6.291,-4.5265
-1610612741,1630200,Tre Jones,tre-jones,30,bulls,Bulls,Chicago,CHI,401.3383,568.4,-8.8271,-4.2201,-4.607
-1610612744,1642954,Will Richard,will-richard,3,warriors,Warriors,Golden State,GSW,343.8167,621.0833,-3.5088,1.1098,-4.6186
-1610612749,1628398,Kyle Kuzma,kyle-kuzma,18,bucks,Bucks,Milwaukee,MIL,556.0267,451.6183,-11.4552,-6.7834,-4.6719
-1610612755,203484,Kentavious Caldwell-Pope,kentavious-caldwell-pope,1,76ers,76ers,Philadelphia,PHI,543.6333,560.3667,-0.9033,3.7817,-4.685
-1610612765,1630595,Cade Cunningham,cade-cunningham,2,pistons,Pistons,Detroit,DET,521.8483,543.7567,2.6667,7.4989,-4.8322
-1610612754,1627826,Ivica Zubac,ivica-zubac,40,pacers,Pacers,Indiana,IND,423.25,632.3883,-5.6754,-0.5281,-5.1473
-1610612744,1629646,Charles Bassey,charles-bassey,28,warriors,Warriors,Golden State,GSW,310.8983,654.0017,-4.0977,1.1198,-5.2175
-1610612766,1631217,Moussa Diabate,moussa-diabate,14,hornets,Hornets,Charlotte,CHA,518.9783,445.6833,-11.1001,-5.8003,-5.2998
-1610612745,1641708,Amen Thompson,amen-thompson,1,rockets,Rockets,Houston,HOU,622.7483,337.135,6.1502,11.6605,-5.5104
-1610612744,1629001,De'Anthony Melton,deanthony-melton,8,warriors,Warriors,Golden State,GSW,461.0117,503.8883,-3.6618,2.1999,-5.8617
-1610612743,1642350,Trevon Brazile,trevon-brazile,7,nuggets,Nuggets,Denver,DEN,356.645,661.355,-4.2437,1.7081,-5.9518
-1610612740,1629673,Jordan Poole,jordan-poole,3,pelicans,Pelicans,New Orleans,NOP,378.4733,745.165,-10.6938,-4.4245,-6.2693
-1610612760,1642272,Jared McCain,jared-mccain,3,thunder,Thunder,Oklahoma City,OKC,528.5583,383.4417,2.6654,9.0623,-6.3969
-1610612759,1629640,Keldon Johnson,keldon-johnson,3,spurs,Spurs,San Antonio,SAS,547.0933,561.8433,7.8167,14.2487,-6.432
-1610612761,1642266,Ja'Kobe Walter,jakobe-walter,14,raptors,Raptors,Toronto,TOR,651.3183,361.0733,-1.1561,5.2846,-6.4406
-1610612761,1629628,RJ Barrett,rj-barrett,9,raptors,Raptors,Toronto,TOR,476.875,535.5167,-2.4008,4.3619,-6.7628
-1610612756,1628970,Miles Bridges,miles-bridges,22,suns,Suns,Phoenix,PHX,607.0433,405.8283,-5.04,1.8587,-6.8987
-1610612742,1630230,Naji Marshall,naji-marshall,3,mavericks,Mavericks,Dallas,DAL,438.1983,568.785,-6.5483,1.1956,-7.7438
-1610612741,1641824,Matas Buzelis,matas-buzelis,14,bulls,Bulls,Chicago,CHI,586.6967,383.0417,-9.1456,-1.2674,-7.8782
-1610612742,1642258,Zaccharie Risacher,zaccharie-risacher,10,mavericks,Mavericks,Dallas,DAL,499.505,507.4783,-6.1538,1.8411,-7.9949
-1610612760,1629026,Kenrich Williams,kenrich-williams,34,thunder,Thunder,Oklahoma City,OKC,417.4367,494.5633,0.9233,9.1535,-8.2303
-1610612756,1642345,Oso Ighodaro,oso-ighodaro,11,suns,Suns,Phoenix,PHX,471.6367,541.235,-7.2289,1.9048,-9.1337
-1610612737,1629652,Luguentz Dort,luguentz-dort,0,hawks,Hawks,Atlanta,ATL,537.695,522.99,-1.3146,8.1241,-9.4388
-1610612751,1641730,Noah Clowney,noah-clowney,21,nets,Nets,Brooklyn,BKN,461.8283,551.1717,-12.9204,-3.4651,-9.4553
-1610612756,1628415,Dillon Brooks,dillon-brooks,3,suns,Suns,Phoenix,PHX,613.7567,399.115,-6.1773,3.578,-9.7553
-1610612750,1630538,Bones Hyland,bones-hyland,8,timberwolves,Timberwolves,Minnesota,MIN,398.045,758.575,2.7795,12.6382,-9.8588
-1610612739,1626209,Mario Hezonja,mario-hezonja,33,cavaliers,Cavaliers,Cleveland,CLE,391.9967,716.4717,-6.9307,2.964,-9.8947
-1610612741,1630171,Isaac Okoro,isaac-okoro,35,bulls,Bulls,Chicago,CHI,490.4033,479.335,-11.3781,-0.7874,-10.5907
-1610612764,1641731,Bilal Coulibaly,bilal-coulibaly,0,wizards,Wizards,Washington,WAS,539.7467,571.8333,-11.8939,-1.0261,-10.8678
-1610612761,1642347,Jamal Shead,jamal-shead,1,raptors,Raptors,Toronto,TOR,491.7533,520.6383,-4.4199,6.5385,-10.9584
-1610612762,1629637,Jaxson Hayes,jaxson-hayes,11,jazz,Jazz,Utah,UTA,475.975,685.6083,-11.8066,-0.7738,-11.0328
-1610612754,1630174,Aaron Nesmith,aaron-nesmith,23,pacers,Pacers,Indiana,IND,535.035,520.6033,-8.1468,3.1207,-11.2675
-1610612744,203110,Draymond Green,draymond-green,23,warriors,Warriors,Golden State,GSW,461.1617,503.7383,-6.7511,5.1657,-11.9167
-1610612737,1630552,Jalen Johnson,jalen-johnson,1,hawks,Hawks,Atlanta,ATL,647.43,413.255,-1.4695,10.7367,-12.2062
-1610612750,1630545,Terrence Shannon Jr,terrence-shannon-jr,4,timberwolves,Timberwolves,Minnesota,MIN,521.2467,635.3733,2.1998,15.0872,-12.8874
-1610612746,1629636,Darius Garland,darius-garland,10,clippers,Clippers,LA,LAC,710.3933,350.4267,-10,3.0513,-13.0513
-1610612738,1630202,Payton Pritchard,payton-pritchard,11,celtics,Celtics,Boston,BOS,646.4,462.57,3.1287,16.1961,-13.0674
-1610612752,1628969,Mikal Bridges,mikal-bridges,25,knicks,Knicks,New York,NYK,650.835,457.41,-2.38,10.8805,-13.2606
-1610612743,201942,DeMar DeRozan,demar-derozan,10,nuggets,Nuggets,Denver,DEN,414.8133,603.1867,-8.9806,5.2674,-14.2479
-1610612737,1643412,Kingston Flemings,kingston-flemings,4,hawks,Hawks,Atlanta,ATL,417.0033,643.6817,-5.3167,8.9464,-14.2631
-1610612765,1628381,John Collins,john-collins,20,pistons,Pistons,Detroit,DET,565.6833,499.9217,-1.5748,12.7936,-14.3684
-1610612748,203952,Andrew Wiggins,andrew-wiggins,22,heat,Heat,Miami,MIA,508.0683,456.4067,-5.9813,8.5417,-14.523
-1610612747,1629012,Collin Sexton,collin-sexton,10,lakers,Lakers,Los Angeles,LAL,384.9033,723.1067,-4.3702,10.6283,-14.9985
-1610612756,1630224,Jalen Green,jalen-green,4,suns,Suns,Phoenix,PHX,519.5267,493.345,-10.3823,6.2155,-16.5978
-1610612756,1626164,Devin Booker,devin-booker,15,suns,Suns,Phoenix,PHX,730.585,282.2867,-7.3652,11.0027,-18.3679
-1610612757,1631321,Sidy Cissoko,sidy-cissoko,91,trail-blazers,Trail Blazers,Portland,POR,586.8,516.8,-6.4834,19.5765,-26.0599
-1610612744,1642865,Yaxel Lendeborg,yaxel-lendeborg,1,warriors,Warriors,Golden State,GSW,637.3967,327.5033,-9.5347,17.1946,-26.7293
-1610612759,1628436,Luke Kornet,luke-kornet,7,spurs,Spurs,San Antonio,SAS,345.3833,763.5533,-9.2133,20.2491,-29.4624
+1610612759,1641705,Victor Wembanyama,victor-wembanyama,1,spurs,Spurs,San Antonio,SAS,727.8817,482.055,24.7402,-9.5577,34.2979
+1610612743,1627750,Jamal Murray,jamal-murray,27,nuggets,Nuggets,Denver,DEN,797.2367,316.7633,6.3765,-18.9231,25.2995
+1610612747,1629029,Luka Doncic,luka-doncic,77,lakers,Lakers,Los Angeles,LAL,765.5433,390.4667,12.4489,-9.3968,21.8457
+1610612744,201939,Stephen Curry,stephen-curry,30,warriors,Warriors,Golden State,GSW,350.7367,758.1633,15.0815,-5.588,20.6696
+1610612752,1626157,Karl-Anthony Towns,karl-anthony-towns,32,knicks,Knicks,New York,NYK,753.775,450.33,10.5157,-9.734,20.2498
+1610612759,1642844,Dylan Harper,dylan-harper,2,spurs,Spurs,San Antonio,SAS,566.53,643.4067,21.8466,1.7404,20.1061
+1610612760,1627936,Alex Caruso,alex-caruso,9,thunder,Thunder,Oklahoma City,OKC,398.2217,609.7783,18.0497,-1.8415,19.8911
+1610612759,1628368,De'Aaron Fox,deaaron-fox,4,spurs,Spurs,San Antonio,SAS,619.5583,590.3783,20.459,1.0088,19.4501
+1610612745,201142,Kevin Durant,kevin-durant,7,rockets,Rockets,Houston,HOU,737.5083,318.375,13.0233,-5.4706,18.4939
+1610612743,1631128,Christian Braun,christian-braun,0,nuggets,Nuggets,Denver,DEN,728.495,385.505,5.4594,-12.9653,18.4247
+1610612757,203081,Damian Lillard,damian-lillard,0,trail-blazers,Trail Blazers,Portland,POR,537.5717,661.8567,13.5196,-4.5124,18.032
+1610612743,203999,Nikola Jokic,nikola-jokic,15,nuggets,Nuggets,Denver,DEN,836.1317,277.8683,3.3343,-14.2198,17.5541
+1610612763,1641744,Zach Edey,zach-edey,14,grizzlies,Grizzlies,Memphis,MEM,401.9217,850.3683,19.0765,1.7873,17.2893
+1610612742,1642843,Cooper Flagg,cooper-flagg,32,mavericks,Mavericks,Dallas,DAL,723.73,331.2533,4.7412,-12.1212,16.8624
+1610612752,1629013,Landry Shamet,landry-shamet,44,knicks,Knicks,New York,NYK,703.5533,500.5517,9.7927,-6.7519,16.5446
+1610612753,1630532,Franz Wagner,franz-wagner,22,magic,Magic,Orlando,ORL,782.065,278.4367,3.5771,-12.938,16.5151
+1610612751,1630549,Day'Ron Sharpe,dayron-sharpe,20,nets,Nets,Brooklyn,BKN,607.5733,554.4267,1.7136,-14.0459,15.7595
+1610612745,1630578,Alperen Sengun,alperen-sengun,28,rockets,Rockets,Houston,HOU,698.1433,357.74,12.685,-2.5442,15.2292
+1610612738,202331,Paul George,paul-george,13,celtics,Celtics,Boston,BOS,609.7883,595.1817,16.4822,1.2594,15.2227
+1610612755,1642845,VJ Edgecombe,vj-edgecombe,77,76ers,76ers,Philadelphia,PHI,809.32,390.68,4.5441,-9.7468,14.2909
+1610612765,1630194,Paul Reed,paul-reed,7,pistons,Pistons,Detroit,DET,529.3167,632.2883,12.3702,-1.4112,13.7814
+1610612744,1627777,Georges Niang,georges-niang,32,warriors,Warriors,Golden State,GSW,421.59,687.31,9.4186,-3.9576,13.3762
+1610612747,1631117,Walker Kessler,walker-kessler,14,lakers,Lakers,Los Angeles,LAL,731.1883,424.8217,10.2131,-3.0017,13.2147
+1610612740,1629627,Zion Williamson,zion-williamson,1,pelicans,Pelicans,New Orleans,NOP,767.2817,505.1567,-0.5571,-13.4486,12.8915
+1610612757,1630166,Deni Avdija,deni-avdija,8,trail-blazers,Trail Blazers,Portland,POR,748.945,450.4833,8.3387,-4.378,12.7167
+1610612738,1630573,Sam Hauser,sam-hauser,30,celtics,Celtics,Boston,BOS,524.1617,680.8083,16.0799,3.4572,12.6228
+1610612751,1629008,Michael Porter Jr.,michael-porter-jr,17,nets,Nets,Brooklyn,BKN,744.8883,417.1117,-1.3816,-13.9701,12.5886
+1610612745,1627832,Fred VanVleet,fred-vanvleet,5,rockets,Rockets,Houston,HOU,563.9783,491.905,13.3511,1.1964,12.1547
+1610612740,1630529,Herbert Jones,herbert-jones,2,pelicans,Pelicans,New Orleans,NOP,603.7517,668.6867,0.7089,-11.3915,12.1004
+1610612743,203932,Aaron Gordon,aaron-gordon,32,nuggets,Nuggets,Denver,DEN,621.7417,492.2583,4.4306,-7.642,12.0727
+1610612751,1642874,Danny Wolf,danny-wolf,2,nets,Nets,Brooklyn,BKN,462.3183,699.6817,1.3874,-10.6301,12.0175
+1610612747,1630559,Austin Reaves,austin-reaves,15,lakers,Lakers,Los Angeles,LAL,647.965,508.045,10.2737,-1.2446,11.5183
+1610612738,1629674,Neemias Queta,neemias-queta,88,celtics,Celtics,Boston,BOS,542.105,662.865,15.1099,3.868,11.2419
+1610612766,1641706,Brandon Miller,brandon-miller,24,hornets,Hornets,Charlotte,CHA,665.165,443.4967,-3.6462,-14.3498,10.7035
+1610612760,1642892,Bennett Stirtz,bennett-stirtz,14,thunder,Thunder,Oklahoma City,OKC,386.4383,621.5617,12.6014,1.9639,10.6375
+1610612737,1630700,Dyson Daniels,dyson-daniels,5,hawks,Hawks,Atlanta,ATL,776.5633,380.1217,6.2808,-4.3103,10.5911
+1610612738,1628401,Derrick White,derrick-white,9,celtics,Celtics,Boston,BOS,726.1483,478.8217,13.1341,2.7792,10.3549
+1610612766,1641750,Ryan Kalkbrenner,ryan-kalkbrenner,11,hornets,Hornets,Charlotte,CHA,377.3,731.3617,-1.2089,-11.5559,10.347
+1610612748,203507,Giannis Antetokounmpo,giannis-antetokounmpo,7,heat,Heat,Miami,MIA,707.705,400.77,5.5888,-4.6117,10.2005
+1610612756,1630692,Jordan Goodwin,jordan-goodwin,23,suns,Suns,Phoenix,PHX,395.46,713.4117,2.8949,-7.0321,9.927
+1610612757,1642270,Donovan Clingan,donovan-clingan,23,trail-blazers,Trail Blazers,Portland,POR,685.7683,513.66,7.832,-2.0389,9.8709
+1610612764,203076,Anthony Davis,anthony-davis,23,wizards,Wizards,Washington,WAS,723.785,435.795,-2.7526,-12.3628,9.6102
+1610612742,202681,Kyrie Irving,kyrie-irving,11,mavericks,Mavericks,Dallas,DAL,567.52,487.4633,3.7895,-5.6766,9.4661
+1610612758,1643567,Emanuel Sharp,emanuel-sharp,34,kings,Kings,Sacramento,SAC,413.2767,738.7233,-6.4858,-15.6047,9.1188
+1610612743,1629661,Cameron Johnson,cameron-johnson,23,nuggets,Nuggets,Denver,DEN,563.5267,550.4733,3.5223,-5.3715,8.8939
+1610612737,1630598,Aaron Wiggins,aaron-wiggins,2,hawks,Hawks,Atlanta,ATL,627.495,529.19,6.772,-2.0777,8.8497
+1610612765,1629130,Duncan Robinson,duncan-robinson,55,pistons,Pistons,Detroit,DET,506.3883,655.2167,9.7895,0.9901,8.7994
+1610612744,1630611,Gui Santos,gui-santos,15,warriors,Warriors,Golden State,GSW,390.2083,718.6917,6.8354,-1.9529,8.7883
+1610612764,1642273,Kyshawn George,kyshawn-george,18,wizards,Wizards,Washington,WAS,808.3633,351.2167,-3.643,-12.4294,8.7864
+1610612753,1629048,Goga Bitadze,goga-bitadze,35,magic,Magic,Orlando,ORL,336.1967,724.305,5.22,-3.5136,8.7336
+1610612756,1631221,Collin Gillespie,collin-gillespie,12,suns,Suns,Phoenix,PHX,581.04,527.8317,0.5978,-8.0074,8.6052
+1610612747,1629656,Quentin Grimes,quentin-grimes,5,lakers,Lakers,Los Angeles,LAL,629.3833,526.6267,9.0494,0.4704,8.5791
+1610612761,1643512,Allen Graves,allen-graves,22,raptors,Raptors,Toronto,TOR,458.5583,697.8333,6.6449,-1.844,8.4889
+1610612759,1630170,Devin Vassell,devin-vassell,24,spurs,Spurs,San Antonio,SAS,716.2517,493.685,14.5479,6.0757,8.4722
+1610612765,1642450,Daniss Jenkins,daniss-jenkins,24,pistons,Pistons,Detroit,DET,751.445,410.16,7.8197,-0.6057,8.4254
+1610612751,203944,Julius Randle,julius-randle,30,nets,Nets,Brooklyn,BKN,813.41,348.59,-3.5024,-11.4041,7.9017
+1610612757,201950,Jrue Holiday,jrue-holiday,5,trail-blazers,Trail Blazers,Portland,POR,616.5467,582.8817,7.338,-0.499,7.837
+1610612756,1642346,Ryan Dunn,ryan-dunn,0,suns,Suns,Phoenix,PHX,355.985,752.8867,1.8195,-6.0111,7.8306
+1610612761,1642867,Collin Murray-Boyles,collin-murray-boyles,30,raptors,Raptors,Toronto,TOR,468.735,687.6567,6.1343,-1.6637,7.798
+1610612749,1631157,Ryan Rollins,ryan-rollins,13,bucks,Bucks,Milwaukee,MIL,509.63,594.015,-6.406,-14.0765,7.6705
+1610612755,203954,Joel Embiid,joel-embiid,21,76ers,76ers,Philadelphia,PHI,572.7217,627.2783,3.5508,-3.5158,7.0666
+1610612759,1642264,Stephon Castle,stephon-castle,5,spurs,Spurs,San Antonio,SAS,750.2617,459.675,13.7128,6.7815,6.9313
+1610612753,1630217,Desmond Bane,desmond-bane,3,magic,Magic,Orlando,ORL,720.9217,339.58,1.4619,-5.3975,6.8594
+1610612766,1643515,Christian Anderson,christian-anderson,5,hornets,Hornets,Charlotte,CHA,345.5667,763.095,-3.4049,-10.0963,6.6914
+1610612763,1642907,Cedric Coward,cedric-coward,23,grizzlies,Grizzlies,Memphis,MEM,728.52,523.77,10.0863,3.4269,6.6593
+1610612764,1629027,Trae Young,trae-young,3,wizards,Wizards,Washington,WAS,817.8817,341.6983,-4.3608,-11.0132,6.6524
+1610612750,1630163,LaMelo Ball,lamelo-ball,1,timberwolves,Timberwolves,Minnesota,MIN,539.0267,713.5933,12.5439,6.0772,6.4667
+1610612748,202691,Klay Thompson,klay-thompson,11,heat,Heat,Miami,MIA,539.82,568.655,5.2817,-1.1755,6.4572
+1610612754,1629614,Andrew Nembhard,andrew-nembhard,2,pacers,Pacers,Indiana,IND,654.375,497.2633,2.1245,-4.243,6.3676
+1610612757,1641739,Toumani Camara,toumani-camara,33,trail-blazers,Trail Blazers,Portland,POR,780.7167,418.7117,5.7764,-0.5724,6.3488
+1610612758,1643411,Darius Acuff Jr.,darius-acuff-jr,5,kings,Kings,Sacramento,SAC,887.2767,264.7233,-10.9641,-17.2123,6.2483
+1610612750,1630245,Ayo Dosunmu,ayo-dosunmu,13,timberwolves,Timberwolves,Minnesota,MIN,848.5567,404.0633,10.8794,4.696,6.1834
+1610612747,1630572,Sandro Mamukelashvili,sandro-mamukelashvili,54,lakers,Lakers,Los Angeles,LAL,511.7967,644.2133,8.4428,2.5915,5.8513
+1610612751,1643414,Mikel Brown Jr.,mikel-brown-jr,0,nets,Nets,Brooklyn,BKN,507.0467,654.9533,-2.5415,-8.3927,5.8511
+1610612748,1626171,Bobby Portis Jr.,bobby-portis-jr,95,heat,Heat,Miami,MIA,430.4383,678.0367,5.4144,-0.211,5.6253
+1610612763,1642285,Cam Spencer,cam-spencer,24,grizzlies,Grizzlies,Memphis,MEM,642.3267,609.9633,10.0917,4.4818,5.61
+1610612760,1628392,Isaiah Hartenstein,isaiah-hartenstein,55,thunder,Thunder,Oklahoma City,OKC,532.1917,475.8083,8.6311,3.3099,5.3212
+1610612755,1627759,Jaylen Brown,jaylen-brown,7,76ers,76ers,Philadelphia,PHI,531.3517,668.6483,2.7765,-2.3774,5.1539
+1610612746,1642920,Kobe Sanders,kobe-sanders,4,clippers,Clippers,LA,LAC,419.33,742.49,-2.7586,-7.8341,5.0755
+1610612762,1630182,Josh Green,josh-green,5,jazz,Jazz,Utah,UTA,398.0733,859.51,-1.8553,-6.9271,5.0718
+1610612761,1630567,Scottie Barnes,scottie-barnes,4,raptors,Raptors,Toronto,TOR,635.625,520.7667,3.6994,-1.2615,4.9609
+1610612760,1642349,Ajay Mitchell,ajay-mitchell,25,thunder,Thunder,Oklahoma City,OKC,572.625,435.375,8.2086,3.3149,4.8937
+1610612750,1630183,Jaden McDaniels,jaden-mcdaniels,3,timberwolves,Timberwolves,Minnesota,MIN,842.0067,410.6133,10.4846,5.5952,4.8893
+1610612753,1628976,Wendell Carter Jr.,wendell-carter-jr,34,magic,Magic,Orlando,ORL,708.2133,352.2883,0.8466,-3.9744,4.821
+1610612750,1630228,Jonathan Kuminga,jonathan-kuminga,24,timberwolves,Timberwolves,Minnesota,MIN,799.4633,453.1567,10.6764,5.8577,4.8186
+1610612766,1629632,Coby White,coby-white,3,hornets,Hornets,Charlotte,CHA,403.9483,704.7133,-5.0125,-9.7614,4.7489
+1610612748,1628389,Bam Adebayo,bam-adebayo,13,heat,Heat,Miami,MIA,755.0383,353.4367,3.4876,-1.2,4.6876
+1610612748,1630558,Davion Mitchell,davion-mitchell,2,heat,Heat,Miami,MIA,815.145,293.33,3.1868,-1.2648,4.4516
+1610612739,1643509,Meleek Thomas,meleek-thomas,15,cavaliers,Cavaliers,Cleveland,CLE,455.3967,749.0717,-0.1071,-4.5542,4.4471
+1610612744,1641764,Brandin Podziemski,brandin-podziemski,2,warriors,Warriors,Golden State,GSW,728.865,380.035,2.5896,-1.8205,4.4102
+1610612754,1627783,Pascal Siakam,pascal-siakam,43,pacers,Pacers,Indiana,IND,727.9367,423.7017,0.9957,-3.3501,4.3458
+1610612758,1629631,De'Andre Hunter,deandre-hunter,15,kings,Kings,Sacramento,SAC,755.8683,396.1317,-10.9415,-15.1106,4.1691
+1610612753,1641783,Tristan da Silva,tristan-da-silva,23,magic,Magic,Orlando,ORL,596.6317,463.87,0.9259,-2.8908,3.8167
+1610612739,201935,James Harden,james-harden,1,cavaliers,Cavaliers,Cleveland,CLE,772.935,431.5333,-1.5635,-5.2573,3.6938
+1610612765,1629750,Javonte Green,javonte-green,31,pistons,Pistons,Detroit,DET,403.965,757.64,6.9982,3.6842,3.3139
+1610612746,201572,Brook Lopez,brook-lopez,11,clippers,Clippers,LA,LAC,583.7933,578.0267,-4.3929,-7.611,3.2181
+1610612738,1628369,Jayson Tatum,jayson-tatum,0,celtics,Celtics,Boston,BOS,804.2667,400.7033,9.9815,6.8571,3.1244
+1610612738,1631248,Baylor Scheierman,baylor-scheierman,55,celtics,Celtics,Boston,BOS,475.73,729.24,10.7716,7.7509,3.0208
+1610612750,1626168,Trey Lyles,trey-lyles,41,timberwolves,Timberwolves,Minnesota,MIN,538.39,714.23,10.625,7.612,3.013
+1610612742,1629655,Daniel Gafford,daniel-gafford,21,mavericks,Mavericks,Dallas,DAL,511.1767,543.8067,1.0436,-1.9643,3.0079
+1610612761,1642419,Jamison Battle,jamison-battle,77,raptors,Raptors,Toronto,TOR,475.4367,680.955,3.2158,0.2933,2.9225
+1610612744,201143,Al Horford,al-horford,20,warriors,Warriors,Golden State,GSW,353.7933,755.1067,3.0408,0.1934,2.8474
+1610612742,1643516,Morez Johnson Jr.,morez-johnson-jr,14,mavericks,Mavericks,Dallas,DAL,373.19,681.7933,1.3072,-1.4904,2.7976
+1610612762,1629004,Svi Mykhailiuk,svi-mykhailiuk,10,jazz,Jazz,Utah,UTA,418.3833,839.2,-3.6199,-6.2464,2.6265
+1610612739,1630241,Sam Merrill,sam-merrill,5,cavaliers,Cavaliers,Cleveland,CLE,449.7517,754.7167,-1.2973,-3.8265,2.5292
+1610612766,1629675,Naz Reid,naz-reid,0,hornets,Hornets,Charlotte,CHA,747.4483,361.2133,-7.2605,-9.6611,2.4006
+1610612740,1630180,Saddiq Bey,saddiq-bey,41,pelicans,Pelicans,New Orleans,NOP,772.5683,499.87,-4.7396,-6.9326,2.1929
+1610612760,1628983,Shai Gilgeous-Alexander,shai-gilgeous-alexander,2,thunder,Thunder,Oklahoma City,OKC,730.5533,277.4467,6.6295,4.5372,2.0923
+1610612762,1642846,Ace Bailey,ace-bailey,19,jazz,Jazz,Utah,UTA,792.6183,464.965,-4.5977,-6.6667,2.069
+1610612754,1631245,Quenton Jackson,quenton-jackson,29,pacers,Pacers,Indiana,IND,442.745,708.8933,0.6557,-1.4122,2.068
+1610612763,1631200,Kris Murray,kris-murray,17,grizzlies,Grizzlies,Memphis,MEM,398.815,853.475,8.717,6.7126,2.0044
+1610612752,1628384,OG Anunoby,og-anunoby,8,knicks,Knicks,New York,NYK,638.69,565.415,3.9108,1.9126,1.9983
+1610612750,1642866,Joan Beringer,joan-beringer,19,timberwolves,Timberwolves,Minnesota,MIN,428.945,823.675,10.179,8.2432,1.9358
+1610612755,1629731,Dean Wade,dean-wade,45,76ers,76ers,Philadelphia,PHI,399.4367,800.5633,1.2353,-0.6655,1.9008
+1610612741,1627741,Buddy Hield,buddy-hield,7,bulls,Bulls,Chicago,CHI,424.2867,689.4517,-4.8248,-6.623,1.7982
+1610612758,1627734,Domantas Sabonis,domantas-sabonis,11,kings,Kings,Sacramento,SAC,726.755,425.245,-11.7221,-13.487,1.7649
+1610612748,1643553,Ryan Conwell,ryan-conwell,4,heat,Heat,Miami,MIA,405.4983,702.9767,2.924,1.4266,1.4973
+1610612761,1630193,Immanuel Quickley,immanuel-quickley,5,raptors,Raptors,Toronto,TOR,683.22,473.1717,2.116,0.6266,1.4894
+1610612755,2544,LeBron James,lebron-james,23,76ers,76ers,Philadelphia,PHI,623.935,576.065,0.6243,-0.7621,1.3863
+1610612764,1642259,Alex Sarr,alex-sarr,20,wizards,Wizards,Washington,WAS,599.5467,560.0333,-5.6452,-6.9955,1.3504
+1610612763,1629660,Ty Jerome,ty-jerome,2,grizzlies,Grizzlies,Memphis,MEM,553.8,698.49,8.0495,6.7975,1.2521
+1610612760,1643530,Aday Mara,aday-mara,15,thunder,Thunder,Oklahoma City,OKC,413.045,594.955,6.7876,5.5738,1.2138
+1610612737,203468,CJ McCollum,cj-mccollum,3,hawks,Hawks,Atlanta,ATL,369.0817,787.6033,3.1766,2.547,0.6296
+1610612741,1626181,Norman Powell,norman-powell,24,bulls,Bulls,Chicago,CHI,376.935,736.8033,-5.672,-6.0968,0.4247
+1610612739,1628378,Donovan Mitchell,donovan-mitchell,45,cavaliers,Cavaliers,Cleveland,CLE,810.3667,394.1017,-2.7753,-3.127,0.3516
+1610612746,1627884,Derrick Jones Jr.,derrick-jones-jr,5,clippers,Clippers,LA,LAC,647.3283,514.4917,-5.8713,-6.1292,0.2579
+1610612746,1627739,Kris Dunn,kris-dunn,8,clippers,Clippers,LA,LAC,576.5433,585.2767,-5.9068,-6.0657,0.1589
+1610612756,1642863,Khaman Maluach,khaman-maluach,10,suns,Suns,Phoenix,PHX,436.225,672.6467,-3.4404,-3.5688,0.1285
+1610612758,1631099,Keegan Murray,keegan-murray,13,kings,Kings,Sacramento,SAC,508.8467,643.1533,-12.2959,-12.4164,0.1205
+1610612749,1629639,Tyler Herro,tyler-herro,11,bucks,Bucks,Milwaukee,MIL,707.16,396.485,-10.4801,-10.5977,0.1176
+1610612758,203897,Zach LaVine,zach-lavine,8,kings,Kings,Sacramento,SAC,560.0083,591.9917,-12.3235,-12.4025,0.079
+1610612752,1628404,Josh Hart,josh-hart,3,knicks,Knicks,New York,NYK,625.9183,578.1867,2.9911,2.9838,0.0073
+1610612753,1630591,Jalen Suggs,jalen-suggs,4,magic,Magic,Orlando,ORL,389.9717,670.53,-0.759,-0.751,-0.008
+1610612745,1642263,Reed Sheppard,reed-sheppard,15,rockets,Rockets,Houston,HOU,402.41,653.4733,7.598,7.6307,-0.0326
+1610612754,1630167,Obi Toppin,obi-toppin,1,pacers,Pacers,Indiana,IND,423.5617,728.0767,-0.6663,-0.5994,-0.0669
+1610612764,1642848,Tre Johnson,tre-johnson,12,wizards,Wizards,Washington,WAS,422.255,737.325,-6.3805,-6.2291,-0.1514
+1610612739,1631212,Peyton Watson,peyton-watson,8,cavaliers,Cavaliers,Cleveland,CLE,584.1467,620.3217,-3.068,-2.7195,-0.3485
+1610612741,1630581,Josh Giddey,josh-giddey,3,bulls,Bulls,Chicago,CHI,603.4183,510.32,-6.12,-5.7389,-0.3812
+1610612749,1642276,Kel'el Ware,kelel-ware,9,bucks,Bucks,Milwaukee,MIL,497.2733,606.3717,-10.735,-10.3462,-0.3888
+1610612745,1631095,Jabari Smith Jr.,jabari-smith-jr,10,rockets,Rockets,Houston,HOU,715.5017,340.3817,7.4922,7.8832,-0.391
+1610612762,1641729,Brice Sensabaugh,brice-sensabaugh,28,jazz,Jazz,Utah,UTA,540.0667,717.5167,-5.6025,-5.173,-0.4295
+1610612747,1631222,Jake LaRavia,jake-laravia,12,lakers,Lakers,Los Angeles,LAL,586.6433,569.3667,4.9789,5.4484,-0.4695
+1610612749,1631170,Jaime Jaquez Jr.,jaime-jaquez-jr,24,bucks,Bucks,Milwaukee,MIL,600.8867,502.7583,-10.7662,-10.2161,-0.5501
+1610612749,1628398,Kyle Kuzma,kyle-kuzma,18,bucks,Bucks,Milwaukee,MIL,582.4367,521.2083,-10.8042,-10.1935,-0.6107
+1610612763,1643409,Cameron Boozer,cameron-boozer,27,grizzlies,Grizzlies,Memphis,MEM,493.0583,759.2317,6.9599,7.6165,-0.6567
+1610612749,1643415,Brayden Burries,brayden-burries,0,bucks,Bucks,Milwaukee,MIL,546.6083,557.0367,-10.8589,-10.1971,-0.6618
+1610612754,1626162,Kelly Oubre Jr.,kelly-oubre-jr,10,pacers,Pacers,Indiana,IND,564.6367,587.0017,-1.0208,-0.2446,-0.7762
+1610612757,1630703,Scoot Henderson,scoot-henderson,00,trail-blazers,Trail Blazers,Portland,POR,622.7917,576.6367,3.1466,3.9814,-0.8348
+1610612748,1641796,Pelle Larsson,pelle-larsson,9,heat,Heat,Miami,MIA,525.125,583.35,1.4421,2.4641,-1.022
+1610612766,1628960,Grayson Allen,grayson-allen,8,hornets,Hornets,Charlotte,CHA,527.555,581.1067,-8.6256,-7.46,-1.1656
+1610612746,1643413,Keaton Wagler,keaton-wagler,1,clippers,Clippers,LA,LAC,496.6167,665.2033,-6.7186,-5.4332,-1.2854
+1610612755,1629014,Anfernee Simons,anfernee-simons,5,76ers,76ers,Philadelphia,PHI,541.315,658.685,-0.8148,0.5891,-1.4039
+1610612739,1628386,Jarrett Allen,jarrett-allen,31,cavaliers,Cavaliers,Cleveland,CLE,613.725,590.7433,-3.584,-2.1496,-1.4343
+1610612740,1642852,Derik Queen,derik-queen,22,pelicans,Pelicans,New Orleans,NOP,574.33,698.1083,-6.4327,-4.9332,-1.4996
+1610612745,1631106,Tari Eason,tari-eason,17,rockets,Rockets,Houston,HOU,511.2533,544.63,6.8138,8.391,-1.5771
+1610612741,1630200,Tre Jones,tre-jones,30,bulls,Bulls,Chicago,CHI,470.1633,643.575,-6.9466,-5.2379,-1.7087
+1610612753,1641710,Anthony Black,anthony-black,0,magic,Magic,Orlando,ORL,556.2467,504.255,-1.6021,0.2003,-1.8024
+1610612764,1643407,AJ Dybantsa,aj-dybantsa,4,wizards,Wizards,Washington,WAS,689.6333,469.9467,-7.079,-5.1228,-1.9562
+1610612755,1630178,Tyrese Maxey,tyrese-maxey,0,76ers,76ers,Philadelphia,PHI,882.1967,317.8033,-0.5482,1.4096,-1.9578
+1610612765,1641709,Ausar Thompson,ausar-thompson,9,pistons,Pistons,Detroit,DET,688.7317,472.8733,4.0249,5.9917,-1.9669
+1610612742,1628997,Caleb Martin,caleb-martin,16,mavericks,Mavericks,Dallas,DAL,330.0567,724.9267,-1.9146,0.1338,-2.0484
+1610612751,1642856,Egor Demin,egor-demin,8,nets,Nets,Brooklyn,BKN,397.145,764.855,-7.3801,-5.0502,-2.3299
+1610612749,1626167,Myles Turner,myles-turner,3,bucks,Bucks,Milwaukee,MIL,429.6483,673.9967,-11.9553,-9.6023,-2.353
+1610612752,1630540,Miles McBride,miles-mcbride,2,knicks,Knicks,New York,NYK,377.805,826.3,1.3504,3.7286,-2.3782
+1610612761,1627751,Jakob Poeltl,jakob-poeltl,19,raptors,Raptors,Toronto,TOR,573.46,582.9317,0.177,2.7546,-2.5776
+1610612751,1631165,Keon Ellis,keon-ellis,1,nets,Nets,Brooklyn,BKN,439.305,722.695,-7.5239,-4.8398,-2.6841
+1610612742,1629023,P.J. Washington,pj-washington,25,mavericks,Mavericks,Dallas,DAL,616.8767,438.1067,-1.6451,1.1142,-2.7593
+1610612752,1628973,Jalen Brunson,jalen-brunson,11,knicks,Knicks,New York,NYK,875.5583,328.5467,2.1972,5.1005,-2.9033
+1610612762,1641718,Keyonte George,keyonte-george,3,jazz,Jazz,Utah,UTA,854.18,403.4033,-6.2992,-3.3533,-2.9459
+1610612766,1631217,Moussa Diabate,moussa-diabate,14,hornets,Hornets,Charlotte,CHA,615.495,493.1667,-9.3724,-6.3895,-2.9829
+1610612765,1628989,Kevin Huerter,kevin-huerter,27,pistons,Pistons,Detroit,DET,626.5167,535.0883,3.4714,6.4667,-2.9953
+1610612754,1627826,Ivica Zubac,ivica-zubac,40,pacers,Pacers,Indiana,IND,483.2267,668.4117,-2.394,0.6431,-3.0371
+1610612746,1630543,Isaiah Jackson,isaiah-jackson,23,clippers,Clippers,LA,LAC,390.1383,771.6817,-8.0402,-4.9592,-3.081
+1610612747,1630533,Ziaire Williams,ziaire-williams,11,lakers,Lakers,Los Angeles,LAL,473.3783,682.6317,3.3881,6.4815,-3.0934
+1610612766,1626220,Royce O'Neale,royce-oneale,00,hornets,Hornets,Charlotte,CHA,349.1683,759.4933,-10.1449,-7.0423,-3.1027
+1610612740,1630530,Trey Murphy III,trey-murphy-iii,7,pelicans,Pelicans,New Orleans,NOP,525.17,747.2683,-7.441,-4.3101,-3.1309
+1610612755,203484,Kentavious Caldwell-Pope,kentavious-caldwell-pope,1,76ers,76ers,Philadelphia,PHI,598,602,-1.6434,1.5255,-3.1689
+1610612739,1642878,Tyrese Proctor,tyrese-proctor,24,cavaliers,Cavaliers,Cleveland,CLE,474.455,730.0133,-4.8534,-1.5957,-3.2576
+1610612744,1629646,Charles Bassey,charles-bassey,28,warriors,Warriors,Golden State,GSW,373.65,735.25,-1.1796,2.2487,-3.4282
+1610612740,1629673,Jordan Poole,jordan-poole,12,pelicans,Pelicans,New Orleans,NOP,416.1333,856.305,-7.9907,-4.4618,-3.5289
+1610612740,1642847,Jeremiah Fears,jeremiah-fears,0,pelicans,Pelicans,New Orleans,NOP,793.9883,478.45,-6.9837,-3.3149,-3.6688
+1610612762,1643408,Darryn Peterson,darryn-peterson,22,jazz,Jazz,Utah,UTA,815.0467,442.5367,-6.6785,-2.9316,-3.7469
+1610612737,1629638,Nickeil Alexander-Walker,nickeil-alexander-walker,7,hawks,Hawks,Atlanta,ATL,761.755,394.93,1.4819,5.2664,-3.7844
+1610612750,203497,Rudy Gobert,rudy-gobert,27,timberwolves,Timberwolves,Minnesota,MIN,722.19,530.43,7.2654,11.0912,-3.8258
+1610612765,1630595,Cade Cunningham,cade-cunningham,2,pistons,Pistons,Detroit,DET,521.8483,639.7567,2.6667,6.6174,-3.9507
+1610612746,1629060,Rui Hachimura,rui-hachimura,28,clippers,Clippers,LA,LAC,634.8167,527.0033,-7.7962,-3.8409,-3.9553
+1610612741,1630188,Jalen Smith,jalen-smith,25,bulls,Bulls,Chicago,CHI,508.3017,605.4367,-8.1499,-4.0719,-4.078
+1610612747,1629680,Matisse Thybulle,matisse-thybulle,4,lakers,Lakers,Los Angeles,LAL,577.7433,578.2667,3.0862,7.2637,-4.1776
+1610612743,1642350,Trevon Brazile,trevon-brazile,7,nuggets,Nuggets,Denver,DEN,399.2683,714.7317,-3.5366,0.6845,-4.221
+1610612760,1642272,Jared McCain,jared-mccain,3,thunder,Thunder,Oklahoma City,OKC,592.1883,415.8117,4.2869,8.5897,-4.3028
+1610612739,1630596,Evan Mobley,evan-mobley,4,cavaliers,Cavaliers,Cleveland,CLE,443.915,760.5533,-5.7328,-1.2113,-4.5215
+1610612745,203935,Marcus Smart,marcus-smart,36,rockets,Rockets,Houston,HOU,360.4133,695.47,4.6791,9.2129,-4.5338
+1610612737,1630168,Onyeka Okongwu,onyeka-okongwu,17,hawks,Hawks,Atlanta,ATL,741.3333,415.3517,1.0894,5.711,-4.6216
+1610612742,1642383,Walter Clayton Jr.,walter-clayton-jr,1,mavericks,Mavericks,Dallas,DAL,349.8967,705.0867,-3.662,1.0246,-4.6866
+1610612763,1642377,Jaylen Wells,jaylen-wells,0,grizzlies,Grizzlies,Memphis,MEM,673.3533,578.9367,5.0036,10.0976,-5.094
+1610612766,1642883,Sion James,sion-james,4,hornets,Hornets,Charlotte,CHA,551.3283,557.3333,-10.7861,-5.2438,-5.5423
+1610612754,1630174,Aaron Nesmith,aaron-nesmith,23,pacers,Pacers,Indiana,IND,599.6483,551.99,-3.3667,2.3387,-5.7054
+1610612749,1643417,Nate Ament,nate-ament,15,bucks,Bucks,Milwaukee,MIL,405.4133,698.2317,-14.3119,-8.4182,-5.8937
+1610612759,1630577,Julian Champagnie,julian-champagnie,30,spurs,Spurs,San Antonio,SAS,693.9717,515.965,8.5915,14.5024,-5.9108
+1610612762,1629006,Josh Okogie,josh-okogie,21,jazz,Jazz,Utah,UTA,427.3683,830.215,-9.3182,-3.3468,-5.9714
+1610612761,1642266,Ja'Kobe Walter,jakobe-walter,14,raptors,Raptors,Toronto,TOR,749.7933,406.5983,-0.6689,5.4022,-6.0711
+1610612745,1641708,Amen Thompson,amen-thompson,1,rockets,Rockets,Houston,HOU,688.2233,367.66,5.4953,11.5669,-6.0716
+1610612746,1629622,Max Strus,max-strus,31,clippers,Clippers,LA,LAC,438.2667,723.5533,-9.7887,-3.6913,-6.0974
+1610612741,1641824,Matas Buzelis,matas-buzelis,14,bulls,Bulls,Chicago,CHI,670.705,443.0333,-8.3422,-2.2087,-6.1334
+1610612761,1642347,Jamal Shead,jamal-shead,1,raptors,Raptors,Toronto,TOR,558.705,597.6867,-1.7676,4.5967,-6.3643
+1610612761,1629628,RJ Barrett,rj-barrett,9,raptors,Raptors,Toronto,TOR,529.105,627.2867,-1.9755,4.4269,-6.4024
+1610612759,1629640,Keldon Johnson,keldon-johnson,3,spurs,Spurs,San Antonio,SAS,563.1433,646.7933,7.5044,14.2212,-6.7169
+1610612756,1628970,Miles Bridges,miles-bridges,22,suns,Suns,Phoenix,PHX,661.1483,447.7233,-6.4207,0.8989,-7.3195
+1610612739,1626209,Mario Hezonja,mario-hezonja,33,cavaliers,Cavaliers,Cleveland,CLE,406.68,797.7883,-7.8338,-0.3635,-7.4703
+1610612737,1629652,Luguentz Dort,luguentz-dort,0,hawks,Hawks,Atlanta,ATL,537.695,618.99,-1.3146,6.332,-7.6467
+1610612758,1630173,Precious Achiuwa,precious-achiuwa,9,kings,Kings,Sacramento,SAC,482.4633,669.5367,-16.8243,-9.1205,-7.7038
+1610612750,1630538,Bones Hyland,bones-hyland,8,timberwolves,Timberwolves,Minnesota,MIN,456.7667,795.8533,3.8095,11.8108,-8.0013
+1610612744,1642954,Will Richard,will-richard,3,warriors,Warriors,Golden State,GSW,370.6067,738.2933,-4.407,3.9242,-8.3312
+1610612744,1629001,De'Anthony Melton,deanthony-melton,8,warriors,Warriors,Golden State,GSW,506.8783,602.0217,-3.7019,5.0461,-8.748
+1610612756,1628415,Dillon Brooks,dillon-brooks,3,suns,Suns,Phoenix,PHX,681.17,427.7017,-7.0315,2.0797,-9.1113
+1610612752,1628969,Mikal Bridges,mikal-bridges,25,knicks,Knicks,New York,NYK,721.4783,482.6267,-0.6944,8.6492,-9.3437
+1610612760,1629026,Kenrich Williams,kenrich-williams,34,thunder,Thunder,Oklahoma City,OKC,467.0217,540.9783,1.0341,10.474,-9.4399
+1610612743,201942,DeMar DeRozan,demar-derozan,10,nuggets,Nuggets,Denver,DEN,459.1233,654.8767,-6.6813,3.0702,-9.7514
+1610612751,1641730,Noah Clowney,noah-clowney,21,nets,Nets,Brooklyn,BKN,547.2683,614.7317,-11.1262,-1.1981,-9.9281
+1610612742,1630230,Naji Marshall,naji-marshall,3,mavericks,Mavericks,Dallas,DAL,457.2233,597.76,-6.2599,3.8977,-10.1576
+1610612746,1629636,Darius Garland,darius-garland,10,clippers,Clippers,LA,LAC,783.0883,378.7317,-9.34,0.894,-10.234
+1610612762,1629637,Jaxson Hayes,jaxson-hayes,11,jazz,Jazz,Utah,UTA,520.7067,736.8767,-11.5794,-0.9782,-10.6013
+1610612756,1642345,Oso Ighodaro,oso-ighodaro,11,suns,Suns,Phoenix,PHX,503.9367,604.935,-9.4628,1.3816,-10.8443
+1610612741,1630171,Isaac Okoro,isaac-okoro,35,bulls,Bulls,Chicago,CHI,571.1267,542.6117,-11.545,-0.1751,-11.3699
+1610612742,1642258,Zaccharie Risacher,zaccharie-risacher,10,mavericks,Mavericks,Dallas,DAL,514.7717,540.2117,-6.5299,5.3539,-11.8838
+1610612750,1630545,Terrence Shannon Jr,terrence-shannon-jr,4,timberwolves,Timberwolves,Minnesota,MIN,545.4767,707.1433,2.1034,14.2125,-12.1091
+1610612738,1630202,Payton Pritchard,payton-pritchard,11,celtics,Celtics,Boston,BOS,679.15,525.82,3.3432,16.0639,-12.7206
+1610612764,1641731,Bilal Coulibaly,bilal-coulibaly,0,wizards,Wizards,Washington,WAS,561.325,598.255,-12.9089,-0.1634,-12.7455
+1610612756,1630224,Jalen Green,jalen-green,4,suns,Suns,Phoenix,PHX,519.5267,589.345,-10.3823,2.6149,-12.9972
+1610612737,1643412,Kingston Flemings,kingston-flemings,4,hawks,Hawks,Atlanta,ATL,481.02,675.665,-5.1055,8.3951,-13.5006
+1610612744,203110,Draymond Green,draymond-green,23,warriors,Warriors,Golden State,GSW,487.5067,621.3933,-6.458,7.095,-13.553
+1610612737,1630552,Jalen Johnson,jalen-johnson,1,hawks,Hawks,Atlanta,ATL,694.18,462.505,-2.814,11.0317,-13.8457
+1610612765,1628381,John Collins,john-collins,20,pistons,Pistons,Detroit,DET,622.0383,539.5667,-1.8305,12.616,-14.4464
+1610612748,203952,Andrew Wiggins,andrew-wiggins,22,heat,Heat,Miami,MIA,570.1183,538.3567,-5.5046,9.9291,-15.4337
+1610612747,1629012,Collin Sexton,collin-sexton,10,lakers,Lakers,Los Angeles,LAL,404.775,751.235,-5.1313,10.6444,-15.7758
+1610612756,1626164,Devin Booker,devin-booker,15,suns,Suns,Phoenix,PHX,805.7017,303.17,-8.6585,10.4132,-19.0718
+1610612744,1642865,Yaxel Lendeborg,yaxel-lendeborg,1,warriors,Warriors,Golden State,GSW,732.0267,376.8733,-7.2401,17.4139,-24.654
+1610612757,1631321,Sidy Cissoko,sidy-cissoko,91,trail-blazers,Trail Blazers,Portland,POR,642.915,556.5133,-8.5138,17.6496,-26.1634

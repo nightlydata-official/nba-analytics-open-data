@@ -3,7 +3,7 @@
 
 Weekly NBA on/off, injury impact, rest, travel and season simulation metrics. Updated every week from the live data on [hoopsnightly.com](https://hoopsnightly.com/data-license?utm_source=github).
 
-Last update: **2026-12-07** · 20 tables · License: **CC BY 4.0**
+Last update: **2026-12-14** · 20 tables · License: **CC BY 4.0**
 
 ## Quick start
 
@@ -36,14 +36,14 @@ ds = load_dataset("nightlydata/nba-analytics-open-data", "on-off-players")
 ### on-off
 On/off: team net rating with each player on and off the floor this season.
 
-- `data/on-off-players.csv` (236 rows, 14 columns)
+- `data/on-off-players.csv` (238 rows, 14 columns)
 
 Live JSON: https://hoopsnightly.com/api/open?part=on-off
 
 ### injury-impact
 Injury impact: expected wins with and without each injured or key player.
 
-- `data/injury-impact-injured.csv` (74 rows, 21 columns)
+- `data/injury-impact-injured.csv` (73 rows, 21 columns)
 - `data/injury-impact-mostValuable.csv` (60 rows, 21 columns)
 
 Live JSON: https://hoopsnightly.com/api/open?part=injury-impact
@@ -59,7 +59,7 @@ Live JSON: https://hoopsnightly.com/api/open?part=injury-wave
 Defense vs position: what each team allows by position, and tonight's edges.
 
 - `data/defense-vs-position-teams.csv` (30 rows, 70 columns)
-- `data/defense-vs-position-tonight-edges.csv` (24 rows, 17 columns)
+- `data/defense-vs-position-tonight-edges.csv` (66 rows, 17 columns)
 
 Live JSON: https://hoopsnightly.com/api/open?part=defense-vs-position
 
@@ -80,7 +80,7 @@ Live JSON: https://hoopsnightly.com/api/open?part=simulator
 ### milestones
 Milestones: career marks players are close to, and the ones reached.
 
-- `data/milestones-near.csv` (104 rows, 33 columns)
+- `data/milestones-near.csv` (108 rows, 33 columns)
 - `data/milestones-reached.csv` (12 rows, 15 columns)
 
 Live JSON: https://hoopsnightly.com/api/open?part=milestones
@@ -88,7 +88,7 @@ Live JSON: https://hoopsnightly.com/api/open?part=milestones
 ### margin
 Margin notes: the unusual statistical facts found each day.
 
-- `data/margin.csv` (300 rows, 59 columns)
+- `data/margin.csv` (300 rows, 68 columns)
 
 Live JSON: https://hoopsnightly.com/api/open?part=margin
 
@@ -105,7 +105,7 @@ Shot DNA: field-goal attempts, FG% against the league average, share and league 
 
 - `data/shot-dna-league.csv` (5 rows, 4 columns)
 - `data/shot-dna-teams.csv` (30 rows, 20 columns)
-- `data/shot-dna-players.csv` (306 rows, 30 columns)
+- `data/shot-dna-players.csv` (313 rows, 30 columns)
 - `data/shot-dna-twins.csv` (24 rows, 4 columns)
 
 Live JSON: https://hoopsnightly.com/api/open?part=shot-dna
