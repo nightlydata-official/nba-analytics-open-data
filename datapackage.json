@@ -2,8 +2,8 @@
  "name": "nba-analytics-open-data",
  "title": "NBA Analytics Open Data (Hoops Nightly)",
  "description": "Weekly NBA on/off, injury impact, rest, travel and season simulation metrics. Updated weekly from https://hoopsnightly.com.",
- "version": "2026.12.14",
- "created": "2026-12-14T06:01:19.039Z",
+ "version": "2026.12.15",
+ "created": "2026-12-15T19:42:47.831Z",
  "homepage": "https://hoopsnightly.com/data-license",
  "licenses": [
   {
@@ -33,322 +33,6 @@
   "open data"
  ],
  "resources": [
-  {
-   "name": "on-off-players",
-   "path": "data/on-off-players.csv",
-   "format": "csv",
-   "mediatype": "text/csv",
-   "encoding": "utf-8",
-   "description": "On/off: team net rating with each player on and off the floor this season.",
-   "schema": {
-    "fields": [
-     {
-      "name": "team_id",
-      "description": "Team identifier",
-      "type": "integer"
-     },
-     {
-      "name": "player_id",
-      "description": "Player identifier",
-      "type": "integer"
-     },
-     {
-      "name": "name",
-      "description": "Name",
-      "type": "string"
-     },
-     {
-      "name": "slug",
-      "description": "URL slug on the source site",
-      "type": "string"
-     },
-     {
-      "name": "jersey",
-      "description": "Jersey",
-      "type": "string"
-     },
-     {
-      "name": "team_slug",
-      "description": "Team URL slug",
-      "type": "string"
-     },
-     {
-      "name": "team_name",
-      "description": "Team name",
-      "type": "string"
-     },
-     {
-      "name": "team_city",
-      "description": "Team city",
-      "type": "string"
-     },
-     {
-      "name": "tricode",
-      "description": "Tricode",
-      "type": "string"
-     },
-     {
-      "name": "on_min",
-      "description": "On minutes",
-      "type": "number"
-     },
-     {
-      "name": "off_min",
-      "description": "Off minutes",
-      "type": "number"
-     },
-     {
-      "name": "on_net",
-      "description": "On net",
-      "type": "number"
-     },
-     {
-      "name": "off_net",
-      "description": "Off net",
-      "type": "number"
-     },
-     {
-      "name": "swing",
-      "description": "Swing",
-      "type": "number"
-     }
-    ]
-   }
-  },
-  {
-   "name": "injury-impact-injured",
-   "path": "data/injury-impact-injured.csv",
-   "format": "csv",
-   "mediatype": "text/csv",
-   "encoding": "utf-8",
-   "description": "Injury impact: expected wins with and without each injured or key player.",
-   "schema": {
-    "fields": [
-     {
-      "name": "date",
-      "description": "Date",
-      "type": "string"
-     },
-     {
-      "name": "team_id",
-      "description": "Team identifier",
-      "type": "integer"
-     },
-     {
-      "name": "player_id",
-      "description": "Player identifier",
-      "type": "integer"
-     },
-     {
-      "name": "player_name",
-      "description": "Player name",
-      "type": "string"
-     },
-     {
-      "name": "injured",
-      "description": "Injured",
-      "type": "boolean"
-     },
-     {
-      "name": "status",
-      "description": "Status",
-      "type": "string"
-     },
-     {
-      "name": "min_share",
-      "description": "Minutes share",
-      "type": "string"
-     },
-     {
-      "name": "on_net",
-      "description": "On net",
-      "type": "string"
-     },
-     {
-      "name": "off_net",
-      "description": "Off net",
-      "type": "string"
-     },
-     {
-      "name": "delta",
-      "description": "Delta",
-      "type": "string"
-     },
-     {
-      "name": "exp_wins_without",
-      "description": "Expected wins without",
-      "type": "string"
-     },
-     {
-      "name": "top6_pct_without",
-      "description": "Top 6 percentage without",
-      "type": "string"
-     },
-     {
-      "name": "computed_at",
-      "description": "Computed at",
-      "type": "string"
-     },
-     {
-      "name": "slug",
-      "description": "URL slug on the source site",
-      "type": "string"
-     },
-     {
-      "name": "jersey",
-      "description": "Jersey",
-      "type": "string"
-     },
-     {
-      "name": "position",
-      "description": "Playing position",
-      "type": "string"
-     },
-     {
-      "name": "team_slug",
-      "description": "Team URL slug",
-      "type": "string"
-     },
-     {
-      "name": "team_name",
-      "description": "Team name",
-      "type": "string"
-     },
-     {
-      "name": "team_city",
-      "description": "Team city",
-      "type": "string"
-     },
-     {
-      "name": "exp_wins",
-      "description": "Expected wins",
-      "type": "string"
-     },
-     {
-      "name": "top6_pct",
-      "description": "Top 6 percentage",
-      "type": "string"
-     }
-    ]
-   }
-  },
-  {
-   "name": "injury-impact-mostValuable",
-   "path": "data/injury-impact-mostValuable.csv",
-   "format": "csv",
-   "mediatype": "text/csv",
-   "encoding": "utf-8",
-   "description": "Injury impact: expected wins with and without each injured or key player.",
-   "schema": {
-    "fields": [
-     {
-      "name": "date",
-      "description": "Date",
-      "type": "string"
-     },
-     {
-      "name": "team_id",
-      "description": "Team identifier",
-      "type": "integer"
-     },
-     {
-      "name": "player_id",
-      "description": "Player identifier",
-      "type": "integer"
-     },
-     {
-      "name": "player_name",
-      "description": "Player name",
-      "type": "string"
-     },
-     {
-      "name": "injured",
-      "description": "Injured",
-      "type": "boolean"
-     },
-     {
-      "name": "status",
-      "description": "Status",
-      "type": "string"
-     },
-     {
-      "name": "min_share",
-      "description": "Minutes share",
-      "type": "string"
-     },
-     {
-      "name": "on_net",
-      "description": "On net",
-      "type": "string"
-     },
-     {
-      "name": "off_net",
-      "description": "Off net",
-      "type": "string"
-     },
-     {
-      "name": "delta",
-      "description": "Delta",
-      "type": "string"
-     },
-     {
-      "name": "exp_wins_without",
-      "description": "Expected wins without",
-      "type": "string"
-     },
-     {
-      "name": "top6_pct_without",
-      "description": "Top 6 percentage without",
-      "type": "string"
-     },
-     {
-      "name": "computed_at",
-      "description": "Computed at",
-      "type": "string"
-     },
-     {
-      "name": "slug",
-      "description": "URL slug on the source site",
-      "type": "string"
-     },
-     {
-      "name": "jersey",
-      "description": "Jersey",
-      "type": "string"
-     },
-     {
-      "name": "position",
-      "description": "Playing position",
-      "type": "string"
-     },
-     {
-      "name": "team_slug",
-      "description": "Team URL slug",
-      "type": "string"
-     },
-     {
-      "name": "team_name",
-      "description": "Team name",
-      "type": "string"
-     },
-     {
-      "name": "team_city",
-      "description": "Team city",
-      "type": "string"
-     },
-     {
-      "name": "exp_wins",
-      "description": "Expected wins",
-      "type": "string"
-     },
-     {
-      "name": "top6_pct",
-      "description": "Top 6 percentage",
-      "type": "string"
-     }
-    ]
-   }
-  },
   {
    "name": "injury-wave-teams",
    "path": "data/injury-wave-teams.csv",
@@ -856,6 +540,435 @@
    }
   },
   {
+   "name": "on-off-players",
+   "path": "data/on-off-players.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "On/off: team net rating with each player on and off the floor this season.",
+   "schema": {
+    "fields": [
+     {
+      "name": "team_id",
+      "description": "Team identifier",
+      "type": "integer"
+     },
+     {
+      "name": "player_id",
+      "description": "Player identifier",
+      "type": "integer"
+     },
+     {
+      "name": "name",
+      "description": "Name",
+      "type": "string"
+     },
+     {
+      "name": "slug",
+      "description": "URL slug on the source site",
+      "type": "string"
+     },
+     {
+      "name": "jersey",
+      "description": "Jersey",
+      "type": "string"
+     },
+     {
+      "name": "team_slug",
+      "description": "Team URL slug",
+      "type": "string"
+     },
+     {
+      "name": "team_name",
+      "description": "Team name",
+      "type": "string"
+     },
+     {
+      "name": "team_city",
+      "description": "Team city",
+      "type": "string"
+     },
+     {
+      "name": "tricode",
+      "description": "Tricode",
+      "type": "string"
+     },
+     {
+      "name": "on_min",
+      "description": "On minutes",
+      "type": "number"
+     },
+     {
+      "name": "off_min",
+      "description": "Off minutes",
+      "type": "number"
+     },
+     {
+      "name": "on_net",
+      "description": "On net",
+      "type": "number"
+     },
+     {
+      "name": "off_net",
+      "description": "Off net",
+      "type": "number"
+     },
+     {
+      "name": "swing",
+      "description": "Swing",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "margin",
+   "path": "data/margin.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Margin notes: the unusual statistical facts found each day.",
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "description": "Identifier",
+      "type": "string"
+     },
+     {
+      "name": "kind",
+      "description": "Kind",
+      "type": "string"
+     },
+     {
+      "name": "season",
+      "description": "Season (year the season starts or is played)",
+      "type": "string"
+     },
+     {
+      "name": "score",
+      "description": "Score",
+      "type": "string"
+     },
+     {
+      "name": "facts.team",
+      "description": "Supporting facts: team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "facts.last5",
+      "description": "Supporting facts: last 5",
+      "type": "string"
+     },
+     {
+      "name": "facts.player",
+      "description": "Supporting facts: player",
+      "type": "string"
+     },
+     {
+      "name": "facts.season",
+      "description": "Supporting facts: season (year the season starts or is played)",
+      "type": "string"
+     },
+     {
+      "name": "facts.headline.label",
+      "description": "Supporting facts › headline: label",
+      "type": "string"
+     },
+     {
+      "name": "facts.headline.value",
+      "description": "Supporting facts › headline: value",
+      "type": "string"
+     },
+     {
+      "name": "facts.last_game",
+      "description": "Supporting facts: last game",
+      "type": "string"
+     },
+     {
+      "name": "facts.difference",
+      "description": "Supporting facts: difference",
+      "type": "string"
+     },
+     {
+      "name": "facts.season_games",
+      "description": "Supporting facts: season games",
+      "type": "integer"
+     },
+     {
+      "name": "facts.season_label",
+      "description": "Supporting facts: season label",
+      "type": "string"
+     },
+     {
+      "name": "facts.window_games",
+      "description": "Supporting facts: window games",
+      "type": "integer"
+     },
+     {
+      "name": "facts.season_points",
+      "description": "Supporting facts: season points",
+      "type": "number"
+     },
+     {
+      "name": "facts.season_minutes",
+      "description": "Supporting facts: season minutes",
+      "type": "number"
+     },
+     {
+      "name": "as_of",
+      "description": "Away score of",
+      "type": "string"
+     },
+     {
+      "name": "team",
+      "description": "Team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "player",
+      "description": "Player",
+      "type": "string"
+     },
+     {
+      "name": "url",
+      "description": "Page with more detail on the source site",
+      "type": "string"
+     },
+     {
+      "name": "facts.stat",
+      "description": "Supporting facts: stat",
+      "type": "string"
+     },
+     {
+      "name": "facts.last_season",
+      "description": "Supporting facts: last season",
+      "type": "string"
+     },
+     {
+      "name": "facts.this_season",
+      "description": "Supporting facts: this season",
+      "type": "string"
+     },
+     {
+      "name": "facts.last_season_games",
+      "description": "Supporting facts: last season games",
+      "type": "integer"
+     },
+     {
+      "name": "facts.last_season_label",
+      "description": "Supporting facts: last season label",
+      "type": "string"
+     },
+     {
+      "name": "facts.last10",
+      "description": "Supporting facts: last 10",
+      "type": "string"
+     },
+     {
+      "name": "facts.record_last_window",
+      "description": "Supporting facts: record last window",
+      "type": "string"
+     },
+     {
+      "name": "facts.minutes_last3",
+      "description": "Supporting facts: minutes last 3",
+      "type": "number"
+     },
+     {
+      "name": "facts.starts_previous10",
+      "description": "Supporting facts: starts previous 10",
+      "type": "integer"
+     },
+     {
+      "name": "facts.points_last3",
+      "description": "Supporting facts: points last 3",
+      "type": "number"
+     },
+     {
+      "name": "facts.starts_last3",
+      "description": "Supporting facts: starts last 3",
+      "type": "integer"
+     },
+     {
+      "name": "facts.games",
+      "description": "Supporting facts: games",
+      "type": "integer"
+     },
+     {
+      "name": "facts.avg_margin",
+      "description": "Supporting facts: average margin",
+      "type": "number"
+     },
+     {
+      "name": "facts.close_wins",
+      "description": "Supporting facts: close wins",
+      "type": "integer"
+     },
+     {
+      "name": "facts.close_losses",
+      "description": "Supporting facts: close losses",
+      "type": "integer"
+     },
+     {
+      "name": "facts.close_games_last10",
+      "description": "Supporting facts: close games last 10",
+      "type": "integer"
+     },
+     {
+      "name": "facts.avg_points",
+      "description": "Supporting facts: average points",
+      "type": "number"
+     },
+     {
+      "name": "facts.avg_assists",
+      "description": "Supporting facts: average assists",
+      "type": "number"
+     },
+     {
+      "name": "facts.avg_rebounds",
+      "description": "Supporting facts: average rebounds",
+      "type": "number"
+     },
+     {
+      "name": "facts.date",
+      "description": "Supporting facts: date",
+      "type": "string"
+     },
+     {
+      "name": "facts.points",
+      "description": "Supporting facts: points",
+      "type": "integer"
+     },
+     {
+      "name": "facts.opponent",
+      "description": "Supporting facts: opponent",
+      "type": "string"
+     },
+     {
+      "name": "facts.previous_date",
+      "description": "Supporting facts: previous date",
+      "type": "string"
+     },
+     {
+      "name": "facts.previous_high",
+      "description": "Supporting facts: previous high",
+      "type": "integer"
+     },
+     {
+      "name": "facts.threshold",
+      "description": "Supporting facts: threshold",
+      "type": "integer"
+     },
+     {
+      "name": "facts.assists",
+      "description": "Supporting facts: assists",
+      "type": "integer"
+     },
+     {
+      "name": "facts.season_assists",
+      "description": "Supporting facts: season assists",
+      "type": "number"
+     },
+     {
+      "name": "facts.lineup",
+      "description": "Supporting facts: lineup",
+      "type": "string"
+     },
+     {
+      "name": "facts.minutes",
+      "description": "Supporting facts: minutes",
+      "type": "integer"
+     },
+     {
+      "name": "facts.def_rating",
+      "description": "Supporting facts: def rating",
+      "type": "number"
+     },
+     {
+      "name": "facts.net_rating",
+      "description": "Supporting facts: net rating",
+      "type": "number"
+     },
+     {
+      "name": "facts.off_rating",
+      "description": "Supporting facts: off rating",
+      "type": "number"
+     },
+     {
+      "name": "facts.count_last10",
+      "description": "Supporting facts: count last 10",
+      "type": "integer"
+     },
+     {
+      "name": "facts.rebounds",
+      "description": "Supporting facts: rebounds",
+      "type": "integer"
+     },
+     {
+      "name": "facts.season_rebounds",
+      "description": "Supporting facts: season rebounds",
+      "type": "number"
+     },
+     {
+      "name": "facts.points_last5",
+      "description": "Supporting facts: points last 5",
+      "type": "number"
+     },
+     {
+      "name": "facts.minutes_last5",
+      "description": "Supporting facts: minutes last 5",
+      "type": "number"
+     },
+     {
+      "name": "facts.games_20plus_last5",
+      "description": "Supporting facts: games 20plus last 5",
+      "type": "integer"
+     },
+     {
+      "name": "facts.to",
+      "description": "Supporting facts: to",
+      "type": "string"
+     },
+     {
+      "name": "facts.from",
+      "description": "Supporting facts: from",
+      "type": "string"
+     },
+     {
+      "name": "facts.kind",
+      "description": "Supporting facts: kind",
+      "type": "string"
+     },
+     {
+      "name": "facts.opponent_win_pct",
+      "description": "Supporting facts: opponent win percentage",
+      "type": "number"
+     },
+     {
+      "name": "facts.home_games",
+      "description": "Supporting facts: home games",
+      "type": "integer"
+     },
+     {
+      "name": "facts.road_games",
+      "description": "Supporting facts: road games",
+      "type": "integer"
+     },
+     {
+      "name": "facts.home_margin",
+      "description": "Supporting facts: home margin",
+      "type": "number"
+     },
+     {
+      "name": "facts.road_margin",
+      "description": "Supporting facts: road margin",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
    "name": "rest-and-travel-teams",
    "path": "data/rest-and-travel-teams.csv",
    "format": "csv",
@@ -948,12 +1061,12 @@
    }
   },
   {
-   "name": "simulator-teams",
-   "path": "data/simulator-teams.csv",
+   "name": "injury-impact-injured",
+   "path": "data/injury-impact-injured.csv",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "description": "Season simulator: rating, expected wins, 10th-90th percentile and playoff odds per team.",
+   "description": "Injury impact: expected wins with and without each injured or key player.",
    "schema": {
     "fields": [
      {
@@ -967,168 +1080,58 @@
       "type": "integer"
      },
      {
-      "name": "rating",
-      "description": "Rating",
-      "type": "string"
-     },
-     {
-      "name": "prior",
-      "description": "Prior",
-      "type": "string"
-     },
-     {
-      "name": "current_w",
-      "description": "Current wins",
+      "name": "player_id",
+      "description": "Player identifier",
       "type": "integer"
      },
      {
-      "name": "current_l",
-      "description": "Current losses",
-      "type": "integer"
-     },
-     {
-      "name": "exp_wins",
-      "description": "Expected wins",
+      "name": "player_name",
+      "description": "Player name",
       "type": "string"
      },
      {
-      "name": "wins_p10",
-      "description": "Wins probability 10",
-      "type": "integer"
+      "name": "injured",
+      "description": "Injured",
+      "type": "boolean"
      },
      {
-      "name": "wins_p90",
-      "description": "Wins probability 90",
-      "type": "integer"
-     },
-     {
-      "name": "top6_pct",
-      "description": "Top 6 percentage",
+      "name": "status",
+      "description": "Status",
       "type": "string"
      },
      {
-      "name": "playin_pct",
-      "description": "Playin percentage",
+      "name": "min_share",
+      "description": "Minutes share",
       "type": "string"
      },
      {
-      "name": "miss_pct",
-      "description": "Miss percentage",
+      "name": "on_net",
+      "description": "On net",
       "type": "string"
      },
      {
-      "name": "top1_pct",
-      "description": "Top 1 percentage",
+      "name": "off_net",
+      "description": "Off net",
       "type": "string"
      },
      {
-      "name": "seeds.1",
-      "description": "Seeds: 1",
-      "type": "number"
+      "name": "delta",
+      "description": "Delta",
+      "type": "string"
      },
      {
-      "name": "seeds.2",
-      "description": "Seeds: 2",
-      "type": "number"
+      "name": "exp_wins_without",
+      "description": "Expected wins without",
+      "type": "string"
      },
      {
-      "name": "seeds.3",
-      "description": "Seeds: 3",
-      "type": "number"
-     },
-     {
-      "name": "seeds.4",
-      "description": "Seeds: 4",
-      "type": "number"
-     },
-     {
-      "name": "seeds.5",
-      "description": "Seeds: 5",
-      "type": "number"
-     },
-     {
-      "name": "seeds.6",
-      "description": "Seeds: 6",
-      "type": "number"
-     },
-     {
-      "name": "seeds.7",
-      "description": "Seeds: 7",
-      "type": "number"
-     },
-     {
-      "name": "seeds.8",
-      "description": "Seeds: 8",
-      "type": "number"
-     },
-     {
-      "name": "seeds.9",
-      "description": "Seeds: 9",
-      "type": "number"
-     },
-     {
-      "name": "seeds.10",
-      "description": "Seeds: 10",
-      "type": "number"
-     },
-     {
-      "name": "seeds.11",
-      "description": "Seeds: 11",
-      "type": "number"
-     },
-     {
-      "name": "seeds.12",
-      "description": "Seeds: 12",
-      "type": "number"
-     },
-     {
-      "name": "seeds.13",
-      "description": "Seeds: 13",
-      "type": "number"
-     },
-     {
-      "name": "seeds.14",
-      "description": "Seeds: 14",
-      "type": "number"
-     },
-     {
-      "name": "seeds.15",
-      "description": "Seeds: 15",
-      "type": "number"
-     },
-     {
-      "name": "sims",
-      "description": "Simulations",
-      "type": "integer"
+      "name": "top6_pct_without",
+      "description": "Top 6 percentage without",
+      "type": "string"
      },
      {
       "name": "computed_at",
       "description": "Computed at",
-      "type": "string"
-     },
-     {
-      "name": "playoffs_pct",
-      "description": "Playoffs percentage",
-      "type": "string"
-     },
-     {
-      "name": "semis_pct",
-      "description": "Semis percentage",
-      "type": "string"
-     },
-     {
-      "name": "conf_finals_pct",
-      "description": "Conference finals percentage",
-      "type": "string"
-     },
-     {
-      "name": "finals_pct",
-      "description": "Finals percentage",
-      "type": "string"
-     },
-     {
-      "name": "title_pct",
-      "description": "Title percentage",
       "type": "string"
      },
      {
@@ -1137,24 +1140,275 @@
       "type": "string"
      },
      {
+      "name": "jersey",
+      "description": "Jersey",
+      "type": "string"
+     },
+     {
+      "name": "position",
+      "description": "Playing position",
+      "type": "string"
+     },
+     {
+      "name": "team_slug",
+      "description": "Team URL slug",
+      "type": "string"
+     },
+     {
+      "name": "team_name",
+      "description": "Team name",
+      "type": "string"
+     },
+     {
+      "name": "team_city",
+      "description": "Team city",
+      "type": "string"
+     },
+     {
+      "name": "exp_wins",
+      "description": "Expected wins",
+      "type": "string"
+     },
+     {
+      "name": "top6_pct",
+      "description": "Top 6 percentage",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "injury-impact-mostValuable",
+   "path": "data/injury-impact-mostValuable.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Injury impact: expected wins with and without each injured or key player.",
+   "schema": {
+    "fields": [
+     {
+      "name": "date",
+      "description": "Date",
+      "type": "string"
+     },
+     {
+      "name": "team_id",
+      "description": "Team identifier",
+      "type": "integer"
+     },
+     {
+      "name": "player_id",
+      "description": "Player identifier",
+      "type": "integer"
+     },
+     {
+      "name": "player_name",
+      "description": "Player name",
+      "type": "string"
+     },
+     {
+      "name": "injured",
+      "description": "Injured",
+      "type": "boolean"
+     },
+     {
+      "name": "status",
+      "description": "Status",
+      "type": "string"
+     },
+     {
+      "name": "min_share",
+      "description": "Minutes share",
+      "type": "string"
+     },
+     {
+      "name": "on_net",
+      "description": "On net",
+      "type": "string"
+     },
+     {
+      "name": "off_net",
+      "description": "Off net",
+      "type": "string"
+     },
+     {
+      "name": "delta",
+      "description": "Delta",
+      "type": "string"
+     },
+     {
+      "name": "exp_wins_without",
+      "description": "Expected wins without",
+      "type": "string"
+     },
+     {
+      "name": "top6_pct_without",
+      "description": "Top 6 percentage without",
+      "type": "string"
+     },
+     {
+      "name": "computed_at",
+      "description": "Computed at",
+      "type": "string"
+     },
+     {
+      "name": "slug",
+      "description": "URL slug on the source site",
+      "type": "string"
+     },
+     {
+      "name": "jersey",
+      "description": "Jersey",
+      "type": "string"
+     },
+     {
+      "name": "position",
+      "description": "Playing position",
+      "type": "string"
+     },
+     {
+      "name": "team_slug",
+      "description": "Team URL slug",
+      "type": "string"
+     },
+     {
+      "name": "team_name",
+      "description": "Team name",
+      "type": "string"
+     },
+     {
+      "name": "team_city",
+      "description": "Team city",
+      "type": "string"
+     },
+     {
+      "name": "exp_wins",
+      "description": "Expected wins",
+      "type": "string"
+     },
+     {
+      "name": "top6_pct",
+      "description": "Top 6 percentage",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "ledger-claims",
+   "path": "data/ledger-claims.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Ledger: graded NBA reporting claims (our verdict only).",
+   "schema": {
+    "fields": [
+     {
+      "name": "team.slug",
+      "description": "Team: url slug on the source site",
+      "type": "string"
+     },
+     {
+      "name": "team.tricode",
+      "description": "Team: tricode",
+      "type": "string"
+     },
+     {
+      "name": "team.name",
+      "description": "Team: name",
+      "type": "string"
+     },
+     {
+      "name": "team.city",
+      "description": "Team: city",
+      "type": "string"
+     },
+     {
+      "name": "jersey",
+      "description": "Jersey",
+      "type": "string"
+     },
+     {
+      "name": "id",
+      "description": "Identifier",
+      "type": "integer"
+     },
+     {
+      "name": "url",
+      "description": "Page with more detail on the source site",
+      "type": "string"
+     },
+     {
+      "name": "reporter",
+      "description": "Reporter",
+      "type": "string"
+     },
+     {
+      "name": "player",
+      "description": "Player",
+      "type": "string"
+     },
+     {
+      "name": "slug",
+      "description": "URL slug on the source site",
+      "type": "string"
+     },
+     {
+      "name": "kind",
+      "description": "Kind",
+      "type": "string"
+     },
+     {
+      "name": "status",
+      "description": "Status",
+      "type": "string"
+     },
+     {
+      "name": "published",
+      "description": "Published",
+      "type": "string"
+     },
+     {
+      "name": "deadline",
+      "description": "Deadline",
+      "type": "string"
+     },
+     {
+      "name": "resolved",
+      "description": "Resolved",
+      "type": "string"
+     },
+     {
+      "name": "leadHours",
+      "description": "Lead hours",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "ledger-tracked",
+   "path": "data/ledger-tracked.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Ledger: graded NBA reporting claims (our verdict only).",
+   "schema": {
+    "fields": [
+     {
       "name": "name",
       "description": "Name",
       "type": "string"
      },
      {
-      "name": "city",
-      "description": "City",
-      "type": "string"
+      "name": "graded",
+      "description": "Graded",
+      "type": "integer"
      },
      {
-      "name": "tricode",
-      "description": "Tricode",
-      "type": "string"
-     },
-     {
-      "name": "conference",
-      "description": "Conference",
-      "type": "string"
+      "name": "pending",
+      "description": "Pending",
+      "type": "integer"
      }
     ]
    }
@@ -1424,409 +1678,187 @@
    }
   },
   {
-   "name": "margin",
-   "path": "data/margin.csv",
+   "name": "simulator-teams",
+   "path": "data/simulator-teams.csv",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "description": "Margin notes: the unusual statistical facts found each day.",
+   "description": "Season simulator: rating, expected wins, 10th-90th percentile and playoff odds per team.",
    "schema": {
     "fields": [
      {
-      "name": "id",
-      "description": "Identifier",
+      "name": "date",
+      "description": "Date",
       "type": "string"
      },
      {
-      "name": "kind",
-      "description": "Kind",
-      "type": "string"
-     },
-     {
-      "name": "season",
-      "description": "Season (year the season starts or is played)",
-      "type": "string"
-     },
-     {
-      "name": "score",
-      "description": "Score",
-      "type": "string"
-     },
-     {
-      "name": "facts.team",
-      "description": "Supporting facts: team (abbreviation or name)",
-      "type": "string"
-     },
-     {
-      "name": "facts.last10",
-      "description": "Supporting facts: last 10",
-      "type": "string"
-     },
-     {
-      "name": "facts.player",
-      "description": "Supporting facts: player",
-      "type": "string"
-     },
-     {
-      "name": "facts.season",
-      "description": "Supporting facts: season (year the season starts or is played)",
-      "type": "string"
-     },
-     {
-      "name": "facts.headline.label",
-      "description": "Supporting facts › headline: label",
-      "type": "string"
-     },
-     {
-      "name": "facts.headline.value",
-      "description": "Supporting facts › headline: value",
-      "type": "string"
-     },
-     {
-      "name": "facts.last_game",
-      "description": "Supporting facts: last game",
-      "type": "string"
-     },
-     {
-      "name": "facts.difference",
-      "description": "Supporting facts: difference",
-      "type": "string"
-     },
-     {
-      "name": "facts.season_games",
-      "description": "Supporting facts: season games",
+      "name": "team_id",
+      "description": "Team identifier",
       "type": "integer"
      },
      {
-      "name": "facts.season_label",
-      "description": "Supporting facts: season label",
+      "name": "rating",
+      "description": "Rating",
       "type": "string"
      },
      {
-      "name": "facts.window_games",
-      "description": "Supporting facts: window games",
+      "name": "prior",
+      "description": "Prior",
+      "type": "string"
+     },
+     {
+      "name": "current_w",
+      "description": "Current wins",
       "type": "integer"
      },
      {
-      "name": "facts.season_points",
-      "description": "Supporting facts: season points",
+      "name": "current_l",
+      "description": "Current losses",
+      "type": "integer"
+     },
+     {
+      "name": "exp_wins",
+      "description": "Expected wins",
+      "type": "string"
+     },
+     {
+      "name": "wins_p10",
+      "description": "Wins probability 10",
+      "type": "integer"
+     },
+     {
+      "name": "wins_p90",
+      "description": "Wins probability 90",
+      "type": "integer"
+     },
+     {
+      "name": "top6_pct",
+      "description": "Top 6 percentage",
+      "type": "string"
+     },
+     {
+      "name": "playin_pct",
+      "description": "Playin percentage",
+      "type": "string"
+     },
+     {
+      "name": "miss_pct",
+      "description": "Miss percentage",
+      "type": "string"
+     },
+     {
+      "name": "top1_pct",
+      "description": "Top 1 percentage",
+      "type": "string"
+     },
+     {
+      "name": "seeds.1",
+      "description": "Seeds: 1",
       "type": "number"
      },
      {
-      "name": "facts.season_minutes",
-      "description": "Supporting facts: season minutes",
+      "name": "seeds.2",
+      "description": "Seeds: 2",
       "type": "number"
      },
      {
-      "name": "as_of",
-      "description": "Away score of",
-      "type": "string"
-     },
-     {
-      "name": "team",
-      "description": "Team (abbreviation or name)",
-      "type": "string"
-     },
-     {
-      "name": "player",
-      "description": "Player",
-      "type": "string"
-     },
-     {
-      "name": "url",
-      "description": "Page with more detail on the source site",
-      "type": "string"
-     },
-     {
-      "name": "facts.last5",
-      "description": "Supporting facts: last 5",
-      "type": "string"
-     },
-     {
-      "name": "facts.stat",
-      "description": "Supporting facts: stat",
-      "type": "string"
-     },
-     {
-      "name": "facts.last_season",
-      "description": "Supporting facts: last season",
-      "type": "string"
-     },
-     {
-      "name": "facts.this_season",
-      "description": "Supporting facts: this season",
-      "type": "string"
-     },
-     {
-      "name": "facts.last_season_games",
-      "description": "Supporting facts: last season games",
-      "type": "integer"
-     },
-     {
-      "name": "facts.last_season_label",
-      "description": "Supporting facts: last season label",
-      "type": "string"
-     },
-     {
-      "name": "facts.date",
-      "description": "Supporting facts: date",
-      "type": "string"
-     },
-     {
-      "name": "facts.points",
-      "description": "Supporting facts: points",
-      "type": "integer"
-     },
-     {
-      "name": "facts.rebounds",
-      "description": "Supporting facts: rebounds",
-      "type": "integer"
-     },
-     {
-      "name": "facts.season_rebounds",
-      "description": "Supporting facts: season rebounds",
+      "name": "seeds.3",
+      "description": "Seeds: 3",
       "type": "number"
      },
      {
-      "name": "facts.record_last_window",
-      "description": "Supporting facts: record last window",
-      "type": "string"
-     },
-     {
-      "name": "facts.points_last3",
-      "description": "Supporting facts: points last 3",
+      "name": "seeds.4",
+      "description": "Seeds: 4",
       "type": "number"
      },
      {
-      "name": "facts.starts_last3",
-      "description": "Supporting facts: starts last 3",
-      "type": "integer"
-     },
-     {
-      "name": "facts.minutes_last3",
-      "description": "Supporting facts: minutes last 3",
+      "name": "seeds.5",
+      "description": "Seeds: 5",
       "type": "number"
      },
      {
-      "name": "facts.starts_previous10",
-      "description": "Supporting facts: starts previous 10",
-      "type": "integer"
-     },
-     {
-      "name": "facts.points_last5",
-      "description": "Supporting facts: points last 5",
+      "name": "seeds.6",
+      "description": "Seeds: 6",
       "type": "number"
      },
      {
-      "name": "facts.minutes_last5",
-      "description": "Supporting facts: minutes last 5",
+      "name": "seeds.7",
+      "description": "Seeds: 7",
       "type": "number"
      },
      {
-      "name": "facts.games_20plus_last5",
-      "description": "Supporting facts: games 20plus last 5",
-      "type": "integer"
-     },
-     {
-      "name": "facts.close_wins",
-      "description": "Supporting facts: close wins",
-      "type": "integer"
-     },
-     {
-      "name": "facts.close_losses",
-      "description": "Supporting facts: close losses",
-      "type": "integer"
-     },
-     {
-      "name": "facts.close_games_last10",
-      "description": "Supporting facts: close games last 10",
-      "type": "integer"
-     },
-     {
-      "name": "facts.games",
-      "description": "Supporting facts: games",
-      "type": "integer"
-     },
-     {
-      "name": "facts.avg_points",
-      "description": "Supporting facts: average points",
+      "name": "seeds.8",
+      "description": "Seeds: 8",
       "type": "number"
      },
      {
-      "name": "facts.avg_assists",
-      "description": "Supporting facts: average assists",
+      "name": "seeds.9",
+      "description": "Seeds: 9",
       "type": "number"
      },
      {
-      "name": "facts.avg_rebounds",
-      "description": "Supporting facts: average rebounds",
+      "name": "seeds.10",
+      "description": "Seeds: 10",
       "type": "number"
      },
      {
-      "name": "facts.count_last10",
-      "description": "Supporting facts: count last 10",
+      "name": "seeds.11",
+      "description": "Seeds: 11",
+      "type": "number"
+     },
+     {
+      "name": "seeds.12",
+      "description": "Seeds: 12",
+      "type": "number"
+     },
+     {
+      "name": "seeds.13",
+      "description": "Seeds: 13",
+      "type": "number"
+     },
+     {
+      "name": "seeds.14",
+      "description": "Seeds: 14",
+      "type": "number"
+     },
+     {
+      "name": "seeds.15",
+      "description": "Seeds: 15",
+      "type": "number"
+     },
+     {
+      "name": "sims",
+      "description": "Simulations",
       "type": "integer"
      },
      {
-      "name": "facts.threshold",
-      "description": "Supporting facts: threshold",
-      "type": "integer"
-     },
-     {
-      "name": "facts.to",
-      "description": "Supporting facts: to",
+      "name": "computed_at",
+      "description": "Computed at",
       "type": "string"
      },
      {
-      "name": "facts.from",
-      "description": "Supporting facts: from",
+      "name": "playoffs_pct",
+      "description": "Playoffs percentage",
       "type": "string"
      },
      {
-      "name": "facts.kind",
-      "description": "Supporting facts: kind",
+      "name": "semis_pct",
+      "description": "Semis percentage",
       "type": "string"
      },
      {
-      "name": "facts.opponent_win_pct",
-      "description": "Supporting facts: opponent win percentage",
-      "type": "number"
-     },
-     {
-      "name": "facts.lineup",
-      "description": "Supporting facts: lineup",
+      "name": "conf_finals_pct",
+      "description": "Conference finals percentage",
       "type": "string"
      },
      {
-      "name": "facts.minutes",
-      "description": "Supporting facts: minutes",
-      "type": "integer"
-     },
-     {
-      "name": "facts.def_rating",
-      "description": "Supporting facts: def rating",
-      "type": "number"
-     },
-     {
-      "name": "facts.net_rating",
-      "description": "Supporting facts: net rating",
-      "type": "number"
-     },
-     {
-      "name": "facts.off_rating",
-      "description": "Supporting facts: off rating",
-      "type": "number"
-     },
-     {
-      "name": "facts.opponent",
-      "description": "Supporting facts: opponent",
+      "name": "finals_pct",
+      "description": "Finals percentage",
       "type": "string"
      },
      {
-      "name": "facts.previous_date",
-      "description": "Supporting facts: previous date",
-      "type": "string"
-     },
-     {
-      "name": "facts.previous_high",
-      "description": "Supporting facts: previous high",
-      "type": "integer"
-     },
-     {
-      "name": "facts.assists",
-      "description": "Supporting facts: assists",
-      "type": "integer"
-     },
-     {
-      "name": "facts.season_assists",
-      "description": "Supporting facts: season assists",
-      "type": "number"
-     },
-     {
-      "name": "facts.home_games",
-      "description": "Supporting facts: home games",
-      "type": "integer"
-     },
-     {
-      "name": "facts.road_games",
-      "description": "Supporting facts: road games",
-      "type": "integer"
-     },
-     {
-      "name": "facts.home_margin",
-      "description": "Supporting facts: home margin",
-      "type": "number"
-     },
-     {
-      "name": "facts.road_margin",
-      "description": "Supporting facts: road margin",
-      "type": "number"
-     },
-     {
-      "name": "facts.record",
-      "description": "Supporting facts: record",
-      "type": "string"
-     },
-     {
-      "name": "facts.avg_margin",
-      "description": "Supporting facts: average margin",
-      "type": "number"
-     }
-    ]
-   }
-  },
-  {
-   "name": "ledger-claims",
-   "path": "data/ledger-claims.csv",
-   "format": "csv",
-   "mediatype": "text/csv",
-   "encoding": "utf-8",
-   "description": "Ledger: graded NBA reporting claims (our verdict only).",
-   "schema": {
-    "fields": [
-     {
-      "name": "team.slug",
-      "description": "Team: url slug on the source site",
-      "type": "string"
-     },
-     {
-      "name": "team.tricode",
-      "description": "Team: tricode",
-      "type": "string"
-     },
-     {
-      "name": "team.name",
-      "description": "Team: name",
-      "type": "string"
-     },
-     {
-      "name": "team.city",
-      "description": "Team: city",
-      "type": "string"
-     },
-     {
-      "name": "jersey",
-      "description": "Jersey",
-      "type": "string"
-     },
-     {
-      "name": "id",
-      "description": "Identifier",
-      "type": "integer"
-     },
-     {
-      "name": "url",
-      "description": "Page with more detail on the source site",
-      "type": "string"
-     },
-     {
-      "name": "reporter",
-      "description": "Reporter",
-      "type": "string"
-     },
-     {
-      "name": "player",
-      "description": "Player",
+      "name": "title_pct",
+      "description": "Title percentage",
       "type": "string"
      },
      {
@@ -1835,61 +1867,24 @@
       "type": "string"
      },
      {
-      "name": "kind",
-      "description": "Kind",
-      "type": "string"
-     },
-     {
-      "name": "status",
-      "description": "Status",
-      "type": "string"
-     },
-     {
-      "name": "published",
-      "description": "Published",
-      "type": "string"
-     },
-     {
-      "name": "deadline",
-      "description": "Deadline",
-      "type": "string"
-     },
-     {
-      "name": "resolved",
-      "description": "Resolved",
-      "type": "string"
-     },
-     {
-      "name": "leadHours",
-      "description": "Lead hours",
-      "type": "number"
-     }
-    ]
-   }
-  },
-  {
-   "name": "ledger-tracked",
-   "path": "data/ledger-tracked.csv",
-   "format": "csv",
-   "mediatype": "text/csv",
-   "encoding": "utf-8",
-   "description": "Ledger: graded NBA reporting claims (our verdict only).",
-   "schema": {
-    "fields": [
-     {
       "name": "name",
       "description": "Name",
       "type": "string"
      },
      {
-      "name": "graded",
-      "description": "Graded",
-      "type": "integer"
+      "name": "city",
+      "description": "City",
+      "type": "string"
      },
      {
-      "name": "pending",
-      "description": "Pending",
-      "type": "integer"
+      "name": "tricode",
+      "description": "Tricode",
+      "type": "string"
+     },
+     {
+      "name": "conference",
+      "description": "Conference",
+      "type": "string"
      }
     ]
    }
@@ -2434,6 +2429,2157 @@
       "name": "played",
       "description": "Played",
       "type": "boolean"
+     }
+    ]
+   }
+  },
+  {
+   "name": "coaches-coaches",
+   "path": "data/coaches-coaches.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "One row per head coach (30) this season: timeout and ATO play results, challenges, rotation depth and closing lineups, clutch record and net rating, wins above talent-and-schedule expectation and the 0-100 hot seat estimate (our estimate, not odds); column glossary at /methodology#coaches.",
+   "schema": {
+    "fields": [
+     {
+      "name": "team",
+      "description": "Team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "l",
+      "description": "Losses",
+      "type": "integer"
+     },
+     {
+      "name": "w",
+      "description": "Wins",
+      "type": "integer"
+     },
+     {
+      "name": "pa",
+      "description": "Points against",
+      "type": "integer"
+     },
+     {
+      "name": "pf",
+      "description": "Points for",
+      "type": "integer"
+     },
+     {
+      "name": "mov",
+      "description": "Mov",
+      "type": "number"
+     },
+     {
+      "name": "wat",
+      "description": "Wat",
+      "type": "number"
+     },
+     {
+      "name": "ch_n",
+      "description": "Ch count",
+      "type": "integer"
+     },
+     {
+      "name": "cl_l",
+      "description": "Cl losses",
+      "type": "integer"
+     },
+     {
+      "name": "cl_w",
+      "description": "Cl wins",
+      "type": "integer"
+     },
+     {
+      "name": "luck",
+      "description": "Luck",
+      "type": "number"
+     },
+     {
+      "name": "star",
+      "description": "Star",
+      "type": "string"
+     },
+     {
+      "name": "to_n",
+      "description": "To count",
+      "type": "integer"
+     },
+     {
+      "name": "ato_n",
+      "description": "Ato count",
+      "type": "integer"
+     },
+     {
+      "name": "coach",
+      "description": "Coach",
+      "type": "string"
+     },
+     {
+      "name": "exp_w",
+      "description": "Expected wins",
+      "type": "number"
+     },
+     {
+      "name": "games",
+      "description": "Games",
+      "type": "integer"
+     },
+     {
+      "name": "wat82",
+      "description": "Wat 82",
+      "type": "number"
+     },
+     {
+      "name": "cl_net",
+      "description": "Cl net",
+      "type": "number"
+     },
+     {
+      "name": "pyth_w",
+      "description": "Pyth wins",
+      "type": "number"
+     },
+     {
+      "name": "to_pre",
+      "description": "To before the game",
+      "type": "number"
+     },
+     {
+      "name": "ato_est",
+      "description": "Ato (US Eastern time)",
+      "type": "number"
+     },
+     {
+      "name": "ato_ppp",
+      "description": "Ato ppp",
+      "type": "number"
+     },
+     {
+      "name": "ch_late",
+      "description": "Ch late",
+      "type": "integer"
+     },
+     {
+      "name": "cl_poss",
+      "description": "Cl poss",
+      "type": "number"
+     },
+     {
+      "name": "interim",
+      "description": "Interim",
+      "type": "boolean"
+     },
+     {
+      "name": "prior_l",
+      "description": "Prior losses",
+      "type": "integer"
+     },
+     {
+      "name": "prior_w",
+      "description": "Prior wins",
+      "type": "integer"
+     },
+     {
+      "name": "star_id",
+      "description": "Star identifier",
+      "type": "integer"
+     },
+     {
+      "name": "to_post",
+      "description": "To post",
+      "type": "number"
+     },
+     {
+      "name": "used_pg",
+      "description": "Used per game",
+      "type": "number"
+     },
+     {
+      "name": "ch_close",
+      "description": "Ch close",
+      "type": "integer"
+     },
+     {
+      "name": "ch_prior",
+      "description": "Ch prior",
+      "type": "integer"
+     },
+     {
+      "name": "close5_n",
+      "description": "Close 5 count",
+      "type": "integer"
+     },
+     {
+      "name": "coach_id",
+      "description": "Coach identifier",
+      "type": "integer"
+     },
+     {
+      "name": "hot_seat",
+      "description": "Hot seat",
+      "type": "integer"
+     },
+     {
+      "name": "ingame_z",
+      "description": "Ingame z-score",
+      "type": "number"
+     },
+     {
+      "name": "rot10_pg",
+      "description": "Rot 10 per game",
+      "type": "number"
+     },
+     {
+      "name": "star_mpg",
+      "description": "Star mpg",
+      "type": "number"
+     },
+     {
+      "name": "start5_n",
+      "description": "Start 5 count",
+      "type": "integer"
+     },
+     {
+      "name": "to_prior",
+      "description": "To prior",
+      "type": "number"
+     },
+     {
+      "name": "to_run_n",
+      "description": "To run count",
+      "type": "integer"
+     },
+     {
+      "name": "top3_mpg",
+      "description": "Top 3 mpg",
+      "type": "number"
+     },
+     {
+      "name": "ato_prior",
+      "description": "Ato prior",
+      "type": "number"
+     },
+     {
+      "name": "ch_second",
+      "description": "Ch second",
+      "type": "integer"
+     },
+     {
+      "name": "hot_parts.grace",
+      "description": "Hot parts: grace",
+      "type": "number"
+     },
+     {
+      "name": "hot_parts.prior",
+      "description": "Hot parts: prior",
+      "type": "number"
+     },
+     {
+      "name": "hot_parts.trend",
+      "description": "Hot parts: trend",
+      "type": "number"
+     },
+     {
+      "name": "hot_parts.record",
+      "description": "Hot parts: record",
+      "type": "number"
+     },
+     {
+      "name": "hot_parts.vs_expect",
+      "description": "Hot parts: vs expect",
+      "type": "number"
+     },
+     {
+      "name": "pbp_games",
+      "description": "Pbp games",
+      "type": "integer"
+     },
+     {
+      "name": "ato_late_n",
+      "description": "Ato late count",
+      "type": "integer"
+     },
+     {
+      "name": "cl_net_est",
+      "description": "Cl net (US Eastern time)",
+      "type": "number"
+     },
+     {
+      "name": "cl_prior_l",
+      "description": "Cl prior losses",
+      "type": "integer"
+     },
+     {
+      "name": "cl_prior_w",
+      "description": "Cl prior wins",
+      "type": "integer"
+     },
+     {
+      "name": "close5_top",
+      "description": "Close 5 top",
+      "type": "string"
+     },
+     {
+      "name": "last10_mov",
+      "description": "Last 10 mov",
+      "type": "number"
+     },
+     {
+      "name": "talent_mov",
+      "description": "Talent mov",
+      "type": "number"
+     },
+     {
+      "name": "talent_pie",
+      "description": "Talent pie",
+      "type": "number"
+     },
+     {
+      "name": "team_start",
+      "description": "Team start",
+      "type": "string"
+     },
+     {
+      "name": "to_prior_n",
+      "description": "To prior count",
+      "type": "integer"
+     },
+     {
+      "name": "to_run_avg",
+      "description": "To run average",
+      "type": "number"
+     },
+     {
+      "name": "ato_prior_n",
+      "description": "Ato prior count",
+      "type": "integer"
+     },
+     {
+      "name": "close_games",
+      "description": "Close games",
+      "type": "integer"
+     },
+     {
+      "name": "to_per_game",
+      "description": "To per game",
+      "type": "number"
+     },
+     {
+      "name": "to_post_est",
+      "description": "To post (US Eastern time)",
+      "type": "number"
+     },
+     {
+      "name": "to_run_post",
+      "description": "To run post",
+      "type": "number"
+     },
+     {
+      "name": "ato_late_ppp",
+      "description": "Ato late ppp",
+      "type": "number"
+     },
+     {
+      "name": "career_start",
+      "description": "Career start",
+      "type": "string"
+     },
+     {
+      "name": "cl_prior_net",
+      "description": "Cl prior net",
+      "type": "number"
+     },
+     {
+      "name": "close5_top_n",
+      "description": "Close 5 top count",
+      "type": "integer"
+     },
+     {
+      "name": "ato_scored_pct",
+      "description": "Ato scored percentage",
+      "type": "number"
+     },
+     {
+      "name": "tenure_seasons",
+      "description": "Tenure seasons",
+      "type": "integer"
+     },
+     {
+      "name": "to_run_answered",
+      "description": "To run answered",
+      "type": "integer"
+     },
+     {
+      "name": "same_coach_prior",
+      "description": "Same coach prior",
+      "type": "boolean"
+     },
+     {
+      "name": "start5_top_share",
+      "description": "Start 5 top share",
+      "type": "number"
+     },
+     {
+      "name": "starters_closing",
+      "description": "Starters closing",
+      "type": "number"
+     },
+     {
+      "name": "top_lineup_share",
+      "description": "Top lineup share",
+      "type": "number"
+     },
+     {
+      "name": "hot_seat_note",
+      "description": "Hot seat note",
+      "type": "string"
+     },
+     {
+      "name": "since",
+      "description": "Since",
+      "type": "string"
+     },
+     {
+      "name": "change.n",
+      "description": "Change: count",
+      "type": "integer"
+     },
+     {
+      "name": "change.old",
+      "description": "Change: old",
+      "type": "string"
+     },
+     {
+      "name": "change.date",
+      "description": "Change: date",
+      "type": "string"
+     },
+     {
+      "name": "change.kind",
+      "description": "Change: kind",
+      "type": "string"
+     },
+     {
+      "name": "change.old_l",
+      "description": "Change: old losses",
+      "type": "integer"
+     },
+     {
+      "name": "change.old_w",
+      "description": "Change: old wins",
+      "type": "integer"
+     },
+     {
+      "name": "change.old_id",
+      "description": "Change: old identifier",
+      "type": "integer"
+     },
+     {
+      "name": "change.source",
+      "description": "Change: source",
+      "type": "string"
+     },
+     {
+      "name": "since_l",
+      "description": "Since losses",
+      "type": "integer"
+     },
+     {
+      "name": "since_w",
+      "description": "Since wins",
+      "type": "integer"
+     },
+     {
+      "name": "since_games",
+      "description": "Since games",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "power-rankings-history",
+   "path": "data/power-rankings-history.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "One row per team per day since September 2026: our power ranking (rank and score), with the record and last-ten form it was built on.",
+   "schema": {
+    "fields": [
+     {
+      "name": "date",
+      "description": "Date",
+      "type": "string"
+     },
+     {
+      "name": "team",
+      "description": "Team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "tricode",
+      "description": "Tricode",
+      "type": "string"
+     },
+     {
+      "name": "rank",
+      "description": "Rank",
+      "type": "integer"
+     },
+     {
+      "name": "score",
+      "description": "Score",
+      "type": "number"
+     },
+     {
+      "name": "record",
+      "description": "Record",
+      "type": "string"
+     },
+     {
+      "name": "last10",
+      "description": "Last 10",
+      "type": "string"
+     },
+     {
+      "name": "in_season",
+      "description": "In season",
+      "type": "boolean"
+     }
+    ]
+   }
+  },
+  {
+   "name": "simulator-history",
+   "path": "data/simulator-history.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Every morning's run of our 2026-27 season simulator, one row per team per day: our team rating, expected wins, 10th-90th percentile wins and the chance of each playoff outcome.",
+   "schema": {
+    "fields": [
+     {
+      "name": "date",
+      "description": "Date",
+      "type": "string"
+     },
+     {
+      "name": "team",
+      "description": "Team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "tricode",
+      "description": "Tricode",
+      "type": "string"
+     },
+     {
+      "name": "conference",
+      "description": "Conference",
+      "type": "string"
+     },
+     {
+      "name": "rating",
+      "description": "Rating",
+      "type": "number"
+     },
+     {
+      "name": "prior_rating",
+      "description": "Prior rating",
+      "type": "number"
+     },
+     {
+      "name": "wins",
+      "description": "Wins",
+      "type": "integer"
+     },
+     {
+      "name": "losses",
+      "description": "Losses",
+      "type": "integer"
+     },
+     {
+      "name": "expected_wins",
+      "description": "Expected wins",
+      "type": "number"
+     },
+     {
+      "name": "wins_p10",
+      "description": "Wins probability 10",
+      "type": "integer"
+     },
+     {
+      "name": "wins_p90",
+      "description": "Wins probability 90",
+      "type": "integer"
+     },
+     {
+      "name": "top1_seed_pct",
+      "description": "Top 1 playoff seed percentage",
+      "type": "number"
+     },
+     {
+      "name": "top6_pct",
+      "description": "Top 6 percentage",
+      "type": "number"
+     },
+     {
+      "name": "playin_pct",
+      "description": "Playin percentage",
+      "type": "number"
+     },
+     {
+      "name": "miss_pct",
+      "description": "Miss percentage",
+      "type": "number"
+     },
+     {
+      "name": "playoffs_pct",
+      "description": "Playoffs percentage",
+      "type": "string"
+     },
+     {
+      "name": "conf_semis_pct",
+      "description": "Conference semis percentage",
+      "type": "string"
+     },
+     {
+      "name": "conf_finals_pct",
+      "description": "Conference finals percentage",
+      "type": "string"
+     },
+     {
+      "name": "finals_pct",
+      "description": "Finals percentage",
+      "type": "string"
+     },
+     {
+      "name": "title_pct",
+      "description": "Title percentage",
+      "type": "string"
+     },
+     {
+      "name": "sims",
+      "description": "Simulations",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "injury-impact-history",
+   "path": "data/injury-impact-history.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Every morning's Injury Impact run, one row per rotation player per day: share of minutes, on/off strength, injury status and his team's expected wins and top-6 odds with and without him.",
+   "schema": {
+    "fields": [
+     {
+      "name": "date",
+      "description": "Date",
+      "type": "string"
+     },
+     {
+      "name": "team",
+      "description": "Team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "player_id",
+      "description": "Player identifier",
+      "type": "integer"
+     },
+     {
+      "name": "player",
+      "description": "Player",
+      "type": "string"
+     },
+     {
+      "name": "player_slug",
+      "description": "Player URL slug",
+      "type": "string"
+     },
+     {
+      "name": "injured",
+      "description": "Injured",
+      "type": "boolean"
+     },
+     {
+      "name": "status",
+      "description": "Status",
+      "type": "string"
+     },
+     {
+      "name": "min_share",
+      "description": "Minutes share",
+      "type": "number"
+     },
+     {
+      "name": "on_net",
+      "description": "On net",
+      "type": "number"
+     },
+     {
+      "name": "off_net",
+      "description": "Off net",
+      "type": "number"
+     },
+     {
+      "name": "strength_delta",
+      "description": "Strength delta",
+      "type": "number"
+     },
+     {
+      "name": "exp_wins_without",
+      "description": "Expected wins without",
+      "type": "number"
+     },
+     {
+      "name": "exp_wins_with",
+      "description": "Expected wins with",
+      "type": "number"
+     },
+     {
+      "name": "top6_pct_without",
+      "description": "Top 6 percentage without",
+      "type": "number"
+     },
+     {
+      "name": "top6_pct_with",
+      "description": "Top 6 percentage with",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "awards-ladder-history",
+   "path": "data/awards-ladder-history.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Our weekly awards ladder: the top candidates for MVP, Rookie, Defensive Player, Sixth Man, Most Improved and Coach of the Year, with our index score, every week since November 2026.",
+   "schema": {
+    "fields": [
+     {
+      "name": "week",
+      "description": "Week of the season",
+      "type": "string"
+     },
+     {
+      "name": "award",
+      "description": "Award",
+      "type": "string"
+     },
+     {
+      "name": "rank",
+      "description": "Rank",
+      "type": "integer"
+     },
+     {
+      "name": "entity",
+      "description": "Entity",
+      "type": "string"
+     },
+     {
+      "name": "entity_id",
+      "description": "Entity identifier",
+      "type": "string"
+     },
+     {
+      "name": "name",
+      "description": "Name",
+      "type": "string"
+     },
+     {
+      "name": "team",
+      "description": "Team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "score",
+      "description": "Score",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "game-flow",
+   "path": "data/game-flow.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "One row per game since October 2025 (regular season, NBA Cup final and playoffs): biggest leads, lead changes, ties, best run, the winner's lowest win probability and the home margin at the end of every minute, rebuilt from the play-by-play.",
+   "schema": {
+    "fields": [
+     {
+      "name": "game_id",
+      "description": "Game identifier",
+      "type": "string"
+     },
+     {
+      "name": "season",
+      "description": "Season (year the season starts or is played)",
+      "type": "string"
+     },
+     {
+      "name": "game_type",
+      "description": "Game type",
+      "type": "string"
+     },
+     {
+      "name": "date",
+      "description": "Date",
+      "type": "string"
+     },
+     {
+      "name": "home",
+      "description": "Home team",
+      "type": "string"
+     },
+     {
+      "name": "away",
+      "description": "Away team",
+      "type": "string"
+     },
+     {
+      "name": "home_pts",
+      "description": "Home pts",
+      "type": "integer"
+     },
+     {
+      "name": "away_pts",
+      "description": "Away pts",
+      "type": "integer"
+     },
+     {
+      "name": "max_lead_home",
+      "description": "Max lead home",
+      "type": "integer"
+     },
+     {
+      "name": "max_lead_away",
+      "description": "Max lead away",
+      "type": "integer"
+     },
+     {
+      "name": "lead_changes",
+      "description": "Lead changes",
+      "type": "integer"
+     },
+     {
+      "name": "ties",
+      "description": "Ties",
+      "type": "integer"
+     },
+     {
+      "name": "best_run_team",
+      "description": "Best run team",
+      "type": "string"
+     },
+     {
+      "name": "best_run_pts",
+      "description": "Best run pts",
+      "type": "integer"
+     },
+     {
+      "name": "winner_lowest_win_prob",
+      "description": "Winner lowest win probability",
+      "type": "number"
+     },
+     {
+      "name": "home_margin_5_min_left",
+      "description": "Home margin 5 minutes left",
+      "type": "integer"
+     },
+     {
+      "name": "clutch",
+      "description": "Clutch",
+      "type": "boolean"
+     },
+     {
+      "name": "overtimes",
+      "description": "Overtimes",
+      "type": "integer"
+     },
+     {
+      "name": "home_margin_by_minute",
+      "description": "Home margin by minute",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "team-game-ratings",
+   "path": "data/team-game-ratings.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "One row per team per 2026-27 game: possessions counted from our play-by-play, pace, offensive, defensive and net rating, and net rating without garbage time.",
+   "schema": {
+    "fields": [
+     {
+      "name": "game_id",
+      "description": "Game identifier",
+      "type": "string"
+     },
+     {
+      "name": "date",
+      "description": "Date",
+      "type": "string"
+     },
+     {
+      "name": "game_type",
+      "description": "Game type",
+      "type": "string"
+     },
+     {
+      "name": "team",
+      "description": "Team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "opponent",
+      "description": "Opponent",
+      "type": "string"
+     },
+     {
+      "name": "home",
+      "description": "Home team",
+      "type": "boolean"
+     },
+     {
+      "name": "minutes",
+      "description": "Minutes",
+      "type": "number"
+     },
+     {
+      "name": "possessions",
+      "description": "Possessions",
+      "type": "number"
+     },
+     {
+      "name": "pace_per_48",
+      "description": "Pace per 48",
+      "type": "number"
+     },
+     {
+      "name": "points_for",
+      "description": "Points for",
+      "type": "integer"
+     },
+     {
+      "name": "points_against",
+      "description": "Points against",
+      "type": "integer"
+     },
+     {
+      "name": "off_rating",
+      "description": "Off rating",
+      "type": "number"
+     },
+     {
+      "name": "def_rating",
+      "description": "Def rating",
+      "type": "number"
+     },
+     {
+      "name": "net_rating",
+      "description": "Net rating",
+      "type": "number"
+     },
+     {
+      "name": "garbage_possessions",
+      "description": "Garbage possessions",
+      "type": "number"
+     },
+     {
+      "name": "net_rating_no_garbage",
+      "description": "Net rating no garbage",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "team-quarter-ratings",
+   "path": "data/team-quarter-ratings.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "How every team plays in the first, second, third and fourth quarter and in overtime this 2026-27 regular season: possessions, offensive, defensive and net rating, garbage time excluded.",
+   "schema": {
+    "fields": [
+     {
+      "name": "season",
+      "description": "Season (year the season starts or is played)",
+      "type": "string"
+     },
+     {
+      "name": "team",
+      "description": "Team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "quarter",
+      "description": "Quarter",
+      "type": "string"
+     },
+     {
+      "name": "games",
+      "description": "Games",
+      "type": "integer"
+     },
+     {
+      "name": "minutes",
+      "description": "Minutes",
+      "type": "number"
+     },
+     {
+      "name": "possessions",
+      "description": "Possessions",
+      "type": "number"
+     },
+     {
+      "name": "off_rating",
+      "description": "Off rating",
+      "type": "number"
+     },
+     {
+      "name": "def_rating",
+      "description": "Def rating",
+      "type": "number"
+     },
+     {
+      "name": "net_rating",
+      "description": "Net rating",
+      "type": "number"
+     },
+     {
+      "name": "margin_per_game",
+      "description": "Margin per game",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "comeback-teams",
+   "path": "data/comeback-teams.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "For all 30 teams, current and previous regular season: games after trailing by 10 and how many they won, games after leading by 10 and how many they lost, and their record and last-five-minute margin in close games.",
+   "schema": {
+    "fields": [
+     {
+      "name": "team",
+      "description": "Team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "seasons",
+      "description": "Seasons",
+      "type": "string"
+     },
+     {
+      "name": "games",
+      "description": "Games",
+      "type": "integer"
+     },
+     {
+      "name": "trailed_by_10",
+      "description": "Trailed by 10",
+      "type": "integer"
+     },
+     {
+      "name": "won_after_trailing_10",
+      "description": "Won after trailing 10",
+      "type": "integer"
+     },
+     {
+      "name": "comeback_pct",
+      "description": "Comeback percentage",
+      "type": "number"
+     },
+     {
+      "name": "led_by_10",
+      "description": "Led by 10",
+      "type": "integer"
+     },
+     {
+      "name": "lost_after_leading_10",
+      "description": "Lost after leading 10",
+      "type": "integer"
+     },
+     {
+      "name": "blown_lead_pct",
+      "description": "Blown lead percentage",
+      "type": "number"
+     },
+     {
+      "name": "close_games",
+      "description": "Close games",
+      "type": "integer"
+     },
+     {
+      "name": "close_wins",
+      "description": "Close wins",
+      "type": "integer"
+     },
+     {
+      "name": "close_losses",
+      "description": "Close losses",
+      "type": "integer"
+     },
+     {
+      "name": "last_5_min_margin_per_close_game",
+      "description": "Last 5 minutes margin per close game",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "lead-safety",
+   "path": "data/lead-safety.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "How often a team ahead by at least 5, 10, 15, 20 or 25 points at the end of the first quarter, at halftime, after three quarters, with 6 and with 2 minutes left went on to win, from every regular-season game we have.",
+   "schema": {
+    "fields": [
+     {
+      "name": "seasons",
+      "description": "Seasons",
+      "type": "string"
+     },
+     {
+      "name": "lead_at_least",
+      "description": "Lead at least",
+      "type": "integer"
+     },
+     {
+      "name": "minutes_left",
+      "description": "Minutes left",
+      "type": "integer"
+     },
+     {
+      "name": "games",
+      "description": "Games",
+      "type": "integer"
+     },
+     {
+      "name": "leader_won",
+      "description": "Leader won",
+      "type": "integer"
+     },
+     {
+      "name": "leader_won_pct",
+      "description": "Leader won percentage",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "back-to-back-teams",
+   "path": "data/back-to-back-teams.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Every team's record on the second night of a back-to-back against its record with rest, over the current and previous regular season, with this season's back-to-backs apart.",
+   "schema": {
+    "fields": [
+     {
+      "name": "team",
+      "description": "Team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "seasons",
+      "description": "Seasons",
+      "type": "string"
+     },
+     {
+      "name": "b2b_games",
+      "description": "B 2b games",
+      "type": "integer"
+     },
+     {
+      "name": "b2b_wins",
+      "description": "B 2b wins",
+      "type": "integer"
+     },
+     {
+      "name": "b2b_win_pct",
+      "description": "B 2b win percentage",
+      "type": "number"
+     },
+     {
+      "name": "rested_games",
+      "description": "Rested games",
+      "type": "integer"
+     },
+     {
+      "name": "rested_wins",
+      "description": "Rested wins",
+      "type": "integer"
+     },
+     {
+      "name": "rested_win_pct",
+      "description": "Rested win percentage",
+      "type": "number"
+     },
+     {
+      "name": "b2b_games_this_season",
+      "description": "B 2b games this season",
+      "type": "integer"
+     },
+     {
+      "name": "b2b_wins_this_season",
+      "description": "B 2b wins this season",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "back-to-back-players",
+   "path": "data/back-to-back-players.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Every rotation player with 10 or more back-to-backs: how often he missed the second night against other games, and for regular shooters his true shooting on the second night against with rest.",
+   "schema": {
+    "fields": [
+     {
+      "name": "player_id",
+      "description": "Player identifier",
+      "type": "integer"
+     },
+     {
+      "name": "player",
+      "description": "Player",
+      "type": "string"
+     },
+     {
+      "name": "player_slug",
+      "description": "Player URL slug",
+      "type": "string"
+     },
+     {
+      "name": "team",
+      "description": "Team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "seasons",
+      "description": "Seasons",
+      "type": "string"
+     },
+     {
+      "name": "b2b_games",
+      "description": "B 2b games",
+      "type": "integer"
+     },
+     {
+      "name": "b2b_missed",
+      "description": "B 2b missed",
+      "type": "integer"
+     },
+     {
+      "name": "b2b_missed_pct",
+      "description": "B 2b missed percentage",
+      "type": "number"
+     },
+     {
+      "name": "rested_games",
+      "description": "Rested games",
+      "type": "integer"
+     },
+     {
+      "name": "rested_missed",
+      "description": "Rested missed",
+      "type": "integer"
+     },
+     {
+      "name": "rested_missed_pct",
+      "description": "Rested missed percentage",
+      "type": "number"
+     },
+     {
+      "name": "b2b_games_played_shooting",
+      "description": "B 2b games played shooting",
+      "type": "integer"
+     },
+     {
+      "name": "b2b_true_shooting",
+      "description": "B 2b true shooting",
+      "type": "number"
+     },
+     {
+      "name": "rested_true_shooting",
+      "description": "Rested true shooting",
+      "type": "number"
+     },
+     {
+      "name": "b2b_fga",
+      "description": "B 2b fga",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "wins-lost",
+   "path": "data/wins-lost.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Every player absence of the 2026-27 season with what it has already cost his team: games missed, his value per game in wins and the wins lost so far.",
+   "schema": {
+    "fields": [
+     {
+      "name": "season",
+      "description": "Season (year the season starts or is played)",
+      "type": "string"
+     },
+     {
+      "name": "team",
+      "description": "Team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "player_id",
+      "description": "Player identifier",
+      "type": "integer"
+     },
+     {
+      "name": "player",
+      "description": "Player",
+      "type": "string"
+     },
+     {
+      "name": "player_slug",
+      "description": "Player URL slug",
+      "type": "string"
+     },
+     {
+      "name": "games_missed",
+      "description": "Games missed",
+      "type": "integer"
+     },
+     {
+      "name": "wins_per_game",
+      "description": "Wins per game",
+      "type": "number"
+     },
+     {
+      "name": "wins_lost",
+      "description": "Wins lost",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "injury-notice-teams",
+   "path": "data/injury-notice-teams.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Every team's injury-report grade: of its rotation players' absences, how many were listed out a day ahead, on game day or never, with a 0-100 notice score and a letter grade.",
+   "schema": {
+    "fields": [
+     {
+      "name": "season",
+      "description": "Season (year the season starts or is played)",
+      "type": "string"
+     },
+     {
+      "name": "team",
+      "description": "Team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "absences",
+      "description": "Absences",
+      "type": "integer"
+     },
+     {
+      "name": "listed_day_ahead",
+      "description": "Listed day ahead",
+      "type": "integer"
+     },
+     {
+      "name": "listed_game_day",
+      "description": "Listed game day",
+      "type": "integer"
+     },
+     {
+      "name": "never_listed",
+      "description": "Never listed",
+      "type": "integer"
+     },
+     {
+      "name": "listed_under_2h",
+      "description": "Listed under 2h",
+      "type": "integer"
+     },
+     {
+      "name": "notice_score",
+      "description": "Notice score",
+      "type": "integer"
+     },
+     {
+      "name": "grade",
+      "description": "Grade",
+      "type": "string"
+     },
+     {
+      "name": "median_game_day_notice_hours",
+      "description": "Median game day notice hours",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "injury-notice-absences",
+   "path": "data/injury-notice-absences.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Every game a rotation player missed this season, with how long before tip-off our injury log saw him ruled out: a day ahead, on game day (with the hours) or never.",
+   "schema": {
+    "fields": [
+     {
+      "name": "game_id",
+      "description": "Game identifier",
+      "type": "string"
+     },
+     {
+      "name": "date",
+      "description": "Date",
+      "type": "string"
+     },
+     {
+      "name": "tip_off_utc",
+      "description": "Tip off (UTC)",
+      "type": "string"
+     },
+     {
+      "name": "team",
+      "description": "Team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "opponent",
+      "description": "Opponent",
+      "type": "string"
+     },
+     {
+      "name": "player_id",
+      "description": "Player identifier",
+      "type": "integer"
+     },
+     {
+      "name": "player",
+      "description": "Player",
+      "type": "string"
+     },
+     {
+      "name": "player_slug",
+      "description": "Player URL slug",
+      "type": "string"
+     },
+     {
+      "name": "minutes_per_game",
+      "description": "Minutes per game",
+      "type": "number"
+     },
+     {
+      "name": "notice",
+      "description": "Notice",
+      "type": "string"
+     },
+     {
+      "name": "notice_hours",
+      "description": "Notice hours",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "five-man-units",
+   "path": "data/five-man-units.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Every five-man unit with 200 or more possessions this 2026-27 regular season, from our own play-by-play reconstruction: net rating, net rating without garbage time and in close games.",
+   "schema": {
+    "fields": [
+     {
+      "name": "season",
+      "description": "Season (year the season starts or is played)",
+      "type": "string"
+     },
+     {
+      "name": "team",
+      "description": "Team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "lineup_id",
+      "description": "Lineup identifier",
+      "type": "string"
+     },
+     {
+      "name": "player_1",
+      "description": "Player 1",
+      "type": "string"
+     },
+     {
+      "name": "player_2",
+      "description": "Player 2",
+      "type": "string"
+     },
+     {
+      "name": "player_3",
+      "description": "Player 3",
+      "type": "string"
+     },
+     {
+      "name": "player_4",
+      "description": "Player 4",
+      "type": "string"
+     },
+     {
+      "name": "player_5",
+      "description": "Player 5",
+      "type": "string"
+     },
+     {
+      "name": "games",
+      "description": "Games",
+      "type": "integer"
+     },
+     {
+      "name": "minutes",
+      "description": "Minutes",
+      "type": "number"
+     },
+     {
+      "name": "possessions",
+      "description": "Possessions",
+      "type": "integer"
+     },
+     {
+      "name": "net_rating",
+      "description": "Net rating",
+      "type": "number"
+     },
+     {
+      "name": "possessions_no_garbage",
+      "description": "Possessions no garbage",
+      "type": "integer"
+     },
+     {
+      "name": "net_rating_no_garbage",
+      "description": "Net rating no garbage",
+      "type": "number"
+     },
+     {
+      "name": "close_possessions",
+      "description": "Close possessions",
+      "type": "integer"
+     },
+     {
+      "name": "close_net_rating",
+      "description": "Close net rating",
+      "type": "number"
+     },
+     {
+      "name": "rank",
+      "description": "Rank",
+      "type": "integer"
+     },
+     {
+      "name": "rank_no_garbage",
+      "description": "Rank no garbage",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "real-net-teams",
+   "path": "data/real-net-teams.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "All 30 teams' net rating with and without garbage time, the share of their possessions played in garbage time and how they did in it.",
+   "schema": {
+    "fields": [
+     {
+      "name": "season",
+      "description": "Season (year the season starts or is played)",
+      "type": "string"
+     },
+     {
+      "name": "team",
+      "description": "Team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "possessions",
+      "description": "Possessions",
+      "type": "integer"
+     },
+     {
+      "name": "net_rating",
+      "description": "Net rating",
+      "type": "number"
+     },
+     {
+      "name": "net_rating_no_garbage",
+      "description": "Net rating no garbage",
+      "type": "number"
+     },
+     {
+      "name": "garbage_share",
+      "description": "Garbage share",
+      "type": "number"
+     },
+     {
+      "name": "garbage_net_rating",
+      "description": "Garbage net rating",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "duos",
+   "path": "data/duos.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Every pair of teammates with 100 or more minutes together this 2026-27 regular season, garbage time excluded: possessions, points, offensive, defensive and net rating, from our own play-by-play reconstruction.",
+   "schema": {
+    "fields": [
+     {
+      "name": "season",
+      "description": "Season (year the season starts or is played)",
+      "type": "string"
+     },
+     {
+      "name": "team",
+      "description": "Team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "player_a_id",
+      "description": "Player a identifier",
+      "type": "integer"
+     },
+     {
+      "name": "player_a",
+      "description": "Player a",
+      "type": "string"
+     },
+     {
+      "name": "player_b_id",
+      "description": "Player b identifier",
+      "type": "integer"
+     },
+     {
+      "name": "player_b",
+      "description": "Player b",
+      "type": "string"
+     },
+     {
+      "name": "games",
+      "description": "Games",
+      "type": "integer"
+     },
+     {
+      "name": "minutes",
+      "description": "Minutes",
+      "type": "number"
+     },
+     {
+      "name": "possessions",
+      "description": "Possessions",
+      "type": "number"
+     },
+     {
+      "name": "points_for",
+      "description": "Points for",
+      "type": "integer"
+     },
+     {
+      "name": "points_against",
+      "description": "Points against",
+      "type": "integer"
+     },
+     {
+      "name": "off_rating",
+      "description": "Off rating",
+      "type": "number"
+     },
+     {
+      "name": "def_rating",
+      "description": "Def rating",
+      "type": "number"
+     },
+     {
+      "name": "net_rating",
+      "description": "Net rating",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "starting-fives",
+   "path": "data/starting-fives.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Every starting five each team has used this 2026-27 regular season, with how many games it started and its record, plus each team's number of different fives and changes from one game to the next.",
+   "schema": {
+    "fields": [
+     {
+      "name": "season",
+      "description": "Season (year the season starts or is played)",
+      "type": "string"
+     },
+     {
+      "name": "team",
+      "description": "Team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "lineup_id",
+      "description": "Lineup identifier",
+      "type": "string"
+     },
+     {
+      "name": "use_rank",
+      "description": "Use rank",
+      "type": "integer"
+     },
+     {
+      "name": "player_1",
+      "description": "Player 1",
+      "type": "string"
+     },
+     {
+      "name": "player_2",
+      "description": "Player 2",
+      "type": "string"
+     },
+     {
+      "name": "player_3",
+      "description": "Player 3",
+      "type": "string"
+     },
+     {
+      "name": "player_4",
+      "description": "Player 4",
+      "type": "string"
+     },
+     {
+      "name": "player_5",
+      "description": "Player 5",
+      "type": "string"
+     },
+     {
+      "name": "games_started",
+      "description": "Games started",
+      "type": "integer"
+     },
+     {
+      "name": "wins",
+      "description": "Wins",
+      "type": "integer"
+     },
+     {
+      "name": "losses",
+      "description": "Losses",
+      "type": "integer"
+     },
+     {
+      "name": "team_games",
+      "description": "Team games",
+      "type": "integer"
+     },
+     {
+      "name": "team_distinct_fives",
+      "description": "Team distinct fives",
+      "type": "integer"
+     },
+     {
+      "name": "team_five_changes",
+      "description": "Team five changes",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "clutch-players",
+   "path": "data/clutch-players.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Every player with 40 or more clutch field-goal attempts over the current and previous regular season: makes, threes, free throws, turnovers, points and effective field-goal % in the clutch against the rest of the game.",
+   "schema": {
+    "fields": [
+     {
+      "name": "seasons",
+      "description": "Seasons",
+      "type": "string"
+     },
+     {
+      "name": "player_id",
+      "description": "Player identifier",
+      "type": "integer"
+     },
+     {
+      "name": "player",
+      "description": "Player",
+      "type": "string"
+     },
+     {
+      "name": "player_slug",
+      "description": "Player URL slug",
+      "type": "string"
+     },
+     {
+      "name": "team",
+      "description": "Team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "clutch_fga",
+      "description": "Clutch fga",
+      "type": "integer"
+     },
+     {
+      "name": "clutch_fgm",
+      "description": "Clutch fgm",
+      "type": "integer"
+     },
+     {
+      "name": "clutch_fg3a",
+      "description": "Clutch field goals 3a",
+      "type": "integer"
+     },
+     {
+      "name": "clutch_fg3m",
+      "description": "Clutch field goals 3m",
+      "type": "integer"
+     },
+     {
+      "name": "clutch_fta",
+      "description": "Clutch fta",
+      "type": "integer"
+     },
+     {
+      "name": "clutch_ftm",
+      "description": "Clutch ftm",
+      "type": "integer"
+     },
+     {
+      "name": "clutch_turnovers",
+      "description": "Clutch turnovers",
+      "type": "integer"
+     },
+     {
+      "name": "clutch_points",
+      "description": "Clutch points",
+      "type": "integer"
+     },
+     {
+      "name": "clutch_efg",
+      "description": "Clutch efg",
+      "type": "number"
+     },
+     {
+      "name": "other_fga",
+      "description": "Other fga",
+      "type": "integer"
+     },
+     {
+      "name": "other_efg",
+      "description": "Other efg",
+      "type": "number"
+     },
+     {
+      "name": "efg_gap",
+      "description": "Efg gap",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "clutch-go-ahead-shots",
+   "path": "data/clutch-go-ahead-shots.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Every player who has taken a shot to tie or take the lead in the last 24 seconds, over the current and previous regular season: attempts, makes and threes.",
+   "schema": {
+    "fields": [
+     {
+      "name": "seasons",
+      "description": "Seasons",
+      "type": "string"
+     },
+     {
+      "name": "player_id",
+      "description": "Player identifier",
+      "type": "integer"
+     },
+     {
+      "name": "player",
+      "description": "Player",
+      "type": "string"
+     },
+     {
+      "name": "player_slug",
+      "description": "Player URL slug",
+      "type": "string"
+     },
+     {
+      "name": "team",
+      "description": "Team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "games",
+      "description": "Games",
+      "type": "integer"
+     },
+     {
+      "name": "attempts",
+      "description": "Attempts",
+      "type": "integer"
+     },
+     {
+      "name": "made",
+      "description": "Made",
+      "type": "integer"
+     },
+     {
+      "name": "made_pct",
+      "description": "Made percentage",
+      "type": "number"
+     },
+     {
+      "name": "threes_attempted",
+      "description": "Threes attempted",
+      "type": "integer"
+     },
+     {
+      "name": "threes_made",
+      "description": "Threes made",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "shot-distance-curve",
+   "path": "data/shot-distance-curve.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "League field-goal percentage and share of attempts for every foot of distance from the basket (40 feet and beyond pooled), twos and threes apart, for the current and previous regular season.",
+   "schema": {
+    "fields": [
+     {
+      "name": "season",
+      "description": "Season (year the season starts or is played)",
+      "type": "string"
+     },
+     {
+      "name": "distance_ft",
+      "description": "Distance feet",
+      "type": "integer"
+     },
+     {
+      "name": "shot_type",
+      "description": "Shot type",
+      "type": "string"
+     },
+     {
+      "name": "attempts",
+      "description": "Attempts",
+      "type": "integer"
+     },
+     {
+      "name": "makes",
+      "description": "Makes",
+      "type": "integer"
+     },
+     {
+      "name": "fg_pct",
+      "description": "Field goals percentage",
+      "type": "number"
+     },
+     {
+      "name": "share_of_attempts",
+      "description": "Share of attempts",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "player-percentiles",
+   "path": "data/player-percentiles.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Every qualified player's percentile among guards, forwards or centers, and among all qualified players, in points, rebounds, assists, threes, steals, blocks, true shooting and usage, the same ranks the player pages cite.",
+   "schema": {
+    "fields": [
+     {
+      "name": "season",
+      "description": "Season (year the season starts or is played)",
+      "type": "string"
+     },
+     {
+      "name": "player_id",
+      "description": "Player identifier",
+      "type": "integer"
+     },
+     {
+      "name": "player",
+      "description": "Player",
+      "type": "string"
+     },
+     {
+      "name": "player_slug",
+      "description": "Player URL slug",
+      "type": "string"
+     },
+     {
+      "name": "team",
+      "description": "Team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "position",
+      "description": "Playing position",
+      "type": "string"
+     },
+     {
+      "name": "peer_group",
+      "description": "Peer group",
+      "type": "string"
+     },
+     {
+      "name": "peers",
+      "description": "Peers",
+      "type": "integer"
+     },
+     {
+      "name": "games",
+      "description": "Games",
+      "type": "integer"
+     },
+     {
+      "name": "pts_pct",
+      "description": "Pts percentage",
+      "type": "integer"
+     },
+     {
+      "name": "pts_pct_all",
+      "description": "Pts percentage all",
+      "type": "integer"
+     },
+     {
+      "name": "reb_pct",
+      "description": "Reb percentage",
+      "type": "integer"
+     },
+     {
+      "name": "reb_pct_all",
+      "description": "Reb percentage all",
+      "type": "integer"
+     },
+     {
+      "name": "ast_pct",
+      "description": "Ast percentage",
+      "type": "integer"
+     },
+     {
+      "name": "ast_pct_all",
+      "description": "Ast percentage all",
+      "type": "integer"
+     },
+     {
+      "name": "fg3_pct",
+      "description": "Field goals 3 percentage",
+      "type": "integer"
+     },
+     {
+      "name": "fg3_pct_all",
+      "description": "Field goals 3 percentage all",
+      "type": "integer"
+     },
+     {
+      "name": "ts_pct",
+      "description": "Ts percentage",
+      "type": "integer"
+     },
+     {
+      "name": "ts_pct_all",
+      "description": "Ts percentage all",
+      "type": "integer"
+     },
+     {
+      "name": "usg_pct",
+      "description": "Usg percentage",
+      "type": "integer"
+     },
+     {
+      "name": "usg_pct_all",
+      "description": "Usg percentage all",
+      "type": "integer"
+     },
+     {
+      "name": "stl_pct",
+      "description": "Stl percentage",
+      "type": "integer"
+     },
+     {
+      "name": "stl_pct_all",
+      "description": "Stl percentage all",
+      "type": "integer"
+     },
+     {
+      "name": "blk_pct",
+      "description": "Blk percentage",
+      "type": "integer"
+     },
+     {
+      "name": "blk_pct_all",
+      "description": "Blk percentage all",
+      "type": "integer"
      }
     ]
    }

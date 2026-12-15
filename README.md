@@ -3,7 +3,7 @@
 
 Weekly NBA on/off, injury impact, rest, travel and season simulation metrics. Updated every week from the live data on [hoopsnightly.com](https://hoopsnightly.com/data-license?utm_source=github).
 
-Last update: **2026-12-14** · 20 tables · License: **CC BY 4.0**
+Last update: **2026-12-15** · 43 tables · License: **CC BY 4.0**
 
 ## Quick start
 
@@ -12,14 +12,14 @@ Python with pandas, reading straight from GitHub:
 ```python
 import pandas as pd
 base = "https://raw.githubusercontent.com/nightlydata-official/nba-analytics-open-data/main/data/"
-df = pd.read_csv(base + "on-off-players.csv")
+df = pd.read_csv(base + "injury-wave-teams.csv")
 ```
 
 Hugging Face `datasets` (each table is a config):
 
 ```python
 from datasets import load_dataset
-ds = load_dataset("nightlydata/nba-analytics-open-data", "on-off-players")
+ds = load_dataset("nightlydata/nba-analytics-open-data", "injury-wave-teams")
 ```
 
 ## Where to get it
@@ -33,21 +33,6 @@ ds = load_dataset("nightlydata/nba-analytics-open-data", "on-off-players")
 
 ## Tables
 
-### on-off
-On/off: team net rating with each player on and off the floor this season.
-
-- `data/on-off-players.csv` (238 rows, 14 columns)
-
-Live JSON: https://hoopsnightly.com/api/open?part=on-off
-
-### injury-impact
-Injury impact: expected wins with and without each injured or key player.
-
-- `data/injury-impact-injured.csv` (73 rows, 21 columns)
-- `data/injury-impact-mostValuable.csv` (60 rows, 21 columns)
-
-Live JSON: https://hoopsnightly.com/api/open?part=injury-impact
-
 ### injury-wave
 Injury wave: players out per team per day over the last weeks.
 
@@ -59,9 +44,23 @@ Live JSON: https://hoopsnightly.com/api/open?part=injury-wave
 Defense vs position: what each team allows by position, and tonight's edges.
 
 - `data/defense-vs-position-teams.csv` (30 rows, 70 columns)
-- `data/defense-vs-position-tonight-edges.csv` (66 rows, 17 columns)
+- `data/defense-vs-position-tonight-edges.csv` (12 rows, 17 columns)
 
 Live JSON: https://hoopsnightly.com/api/open?part=defense-vs-position
+
+### on-off
+On/off: team net rating with each player on and off the floor this season.
+
+- `data/on-off-players.csv` (234 rows, 14 columns)
+
+Live JSON: https://hoopsnightly.com/api/open?part=on-off
+
+### margin
+Margin notes: the unusual statistical facts found each day.
+
+- `data/margin.csv` (300 rows, 67 columns)
+
+Live JSON: https://hoopsnightly.com/api/open?part=margin
 
 ### rest-and-travel
 Rest and travel: back-to-backs, 3-in-4, 5-in-7, miles and time-zone changes per team.
@@ -70,27 +69,13 @@ Rest and travel: back-to-backs, 3-in-4, 5-in-7, miles and time-zone changes per 
 
 Live JSON: https://hoopsnightly.com/api/open?part=rest-and-travel
 
-### simulator
-Season simulator: rating, expected wins, 10th-90th percentile and playoff odds per team.
+### injury-impact
+Injury impact: expected wins with and without each injured or key player.
 
-- `data/simulator-teams.csv` (30 rows, 40 columns)
+- `data/injury-impact-injured.csv` (79 rows, 21 columns)
+- `data/injury-impact-mostValuable.csv` (60 rows, 21 columns)
 
-Live JSON: https://hoopsnightly.com/api/open?part=simulator
-
-### milestones
-Milestones: career marks players are close to, and the ones reached.
-
-- `data/milestones-near.csv` (108 rows, 33 columns)
-- `data/milestones-reached.csv` (12 rows, 15 columns)
-
-Live JSON: https://hoopsnightly.com/api/open?part=milestones
-
-### margin
-Margin notes: the unusual statistical facts found each day.
-
-- `data/margin.csv` (300 rows, 68 columns)
-
-Live JSON: https://hoopsnightly.com/api/open?part=margin
+Live JSON: https://hoopsnightly.com/api/open?part=injury-impact
 
 ### ledger
 Ledger: graded NBA reporting claims (our verdict only).
@@ -100,12 +85,27 @@ Ledger: graded NBA reporting claims (our verdict only).
 
 Live JSON: https://hoopsnightly.com/api/open?part=ledger
 
+### milestones
+Milestones: career marks players are close to, and the ones reached.
+
+- `data/milestones-near.csv` (99 rows, 33 columns)
+- `data/milestones-reached.csv` (12 rows, 15 columns)
+
+Live JSON: https://hoopsnightly.com/api/open?part=milestones
+
+### simulator
+Season simulator: rating, expected wins, 10th-90th percentile and playoff odds per team.
+
+- `data/simulator-teams.csv` (30 rows, 40 columns)
+
+Live JSON: https://hoopsnightly.com/api/open?part=simulator
+
 ### shot-dna
 Shot DNA: field-goal attempts, FG% against the league average, share and league rank in five zones (restricted area, paint, mid-range, corner 3, above the break) per player and team, plus shot-diet twins.
 
 - `data/shot-dna-league.csv` (5 rows, 4 columns)
 - `data/shot-dna-teams.csv` (30 rows, 20 columns)
-- `data/shot-dna-players.csv` (313 rows, 30 columns)
+- `data/shot-dna-players.csv` (317 rows, 30 columns)
 - `data/shot-dna-twins.csv` (24 rows, 4 columns)
 
 Live JSON: https://hoopsnightly.com/api/open?part=shot-dna
@@ -118,6 +118,167 @@ Schedule Difficulty: every regular-season game scored 0-100 from back-to-backs, 
 - `data/schedule-difficulty-games.csv` (2460 rows, 13 columns)
 
 Live JSON: https://hoopsnightly.com/api/open?part=schedule-difficulty
+
+### coaches
+One row per head coach (30) this season: timeout and ATO play results, challenges, rotation depth and closing lineups, clutch record and net rating, wins above talent-and-schedule expectation and the 0-100 hot seat estimate (our estimate, not odds); column glossary at /methodology#coaches.
+
+- `data/coaches-coaches.csv` (30 rows, 91 columns)
+
+Live JSON: https://hoopsnightly.com/api/open?part=coaches
+
+### power-rankings-history
+One row per team per day since September 2026: our power ranking (rank and score), with the record and last-ten form it was built on.
+
+- `data/power-rankings-history.csv` (2790 rows, 8 columns)
+
+Live JSON: https://hoopsnightly.com/api/open?part=power-rankings-history
+
+### simulator-history
+Every morning's run of our 2026-27 season simulator, one row per team per day: our team rating, expected wins, 10th-90th percentile wins and the chance of each playoff outcome.
+
+- `data/simulator-history.csv` (2910 rows, 21 columns)
+
+Live JSON: https://hoopsnightly.com/api/open?part=simulator-history
+
+### injury-impact-history
+Every morning's Injury Impact run, one row per rotation player per day: share of minutes, on/off strength, injury status and his team's expected wins and top-6 odds with and without him.
+
+- `data/injury-impact-history.csv` (24216 rows, 15 columns)
+
+Live JSON: https://hoopsnightly.com/api/open?part=injury-impact-history
+
+### awards-ladder-history
+Our weekly awards ladder: the top candidates for MVP, Rookie, Defensive Player, Sixth Man, Most Improved and Coach of the Year, with our index score, every week since November 2026.
+
+- `data/awards-ladder-history.csv` (144 rows, 8 columns)
+
+Live JSON: https://hoopsnightly.com/api/open?part=awards-ladder-history
+
+### game-flow
+One row per game since October 2025 (regular season, NBA Cup final and playoffs): biggest leads, lead changes, ties, best run, the winner's lowest win probability and the home margin at the end of every minute, rebuilt from the play-by-play.
+
+- `data/game-flow.csv` (1695 rows, 19 columns)
+
+Live JSON: https://hoopsnightly.com/api/open?part=game-flow
+
+### team-game-ratings
+One row per team per 2026-27 game: possessions counted from our play-by-play, pace, offensive, defensive and net rating, and net rating without garbage time.
+
+- `data/team-game-ratings.csv` (740 rows, 16 columns)
+
+Live JSON: https://hoopsnightly.com/api/open?part=team-game-ratings
+
+### team-quarter-ratings
+How every team plays in the first, second, third and fourth quarter and in overtime this 2026-27 regular season: possessions, offensive, defensive and net rating, garbage time excluded.
+
+- `data/team-quarter-ratings.csv` (142 rows, 10 columns)
+
+Live JSON: https://hoopsnightly.com/api/open?part=team-quarter-ratings
+
+### comeback-teams
+For all 30 teams, current and previous regular season: games after trailing by 10 and how many they won, games after leading by 10 and how many they lost, and their record and last-five-minute margin in close games.
+
+- `data/comeback-teams.csv` (30 rows, 13 columns)
+
+Live JSON: https://hoopsnightly.com/api/open?part=comeback-teams
+
+### lead-safety
+How often a team ahead by at least 5, 10, 15, 20 or 25 points at the end of the first quarter, at halftime, after three quarters, with 6 and with 2 minutes left went on to win, from every regular-season game we have.
+
+- `data/lead-safety.csv` (25 rows, 6 columns)
+
+Live JSON: https://hoopsnightly.com/api/open?part=lead-safety
+
+### back-to-back-teams
+Every team's record on the second night of a back-to-back against its record with rest, over the current and previous regular season, with this season's back-to-backs apart.
+
+- `data/back-to-back-teams.csv` (30 rows, 10 columns)
+
+Live JSON: https://hoopsnightly.com/api/open?part=back-to-back-teams
+
+### back-to-back-players
+Every rotation player with 10 or more back-to-backs: how often he missed the second night against other games, and for regular shooters his true shooting on the second night against with rest.
+
+- `data/back-to-back-players.csv` (244 rows, 15 columns)
+
+Live JSON: https://hoopsnightly.com/api/open?part=back-to-back-players
+
+### wins-lost
+Every player absence of the 2026-27 season with what it has already cost his team: games missed, his value per game in wins and the wins lost so far.
+
+- `data/wins-lost.csv` (129 rows, 8 columns)
+
+Live JSON: https://hoopsnightly.com/api/open?part=wins-lost
+
+### injury-notice-teams
+Every team's injury-report grade: of its rotation players' absences, how many were listed out a day ahead, on game day or never, with a 0-100 notice score and a letter grade.
+
+- `data/injury-notice-teams.csv` (30 rows, 10 columns)
+
+Live JSON: https://hoopsnightly.com/api/open?part=injury-notice-teams
+
+### injury-notice-absences
+Every game a rotation player missed this season, with how long before tip-off our injury log saw him ruled out: a day ahead, on game day (with the hours) or never.
+
+- `data/injury-notice-absences.csv` (1258 rows, 11 columns)
+
+Live JSON: https://hoopsnightly.com/api/open?part=injury-notice-absences
+
+### five-man-units
+Every five-man unit with 200 or more possessions this 2026-27 regular season, from our own play-by-play reconstruction: net rating, net rating without garbage time and in close games.
+
+- `data/five-man-units.csv` (75 rows, 18 columns)
+
+Live JSON: https://hoopsnightly.com/api/open?part=five-man-units
+
+### real-net-teams
+All 30 teams' net rating with and without garbage time, the share of their possessions played in garbage time and how they did in it.
+
+- `data/real-net-teams.csv` (30 rows, 7 columns)
+
+Live JSON: https://hoopsnightly.com/api/open?part=real-net-teams
+
+### duos
+Every pair of teammates with 100 or more minutes together this 2026-27 regular season, garbage time excluded: possessions, points, offensive, defensive and net rating, from our own play-by-play reconstruction.
+
+- `data/duos.csv` (1130 rows, 14 columns)
+
+Live JSON: https://hoopsnightly.com/api/open?part=duos
+
+### starting-fives
+Every starting five each team has used this 2026-27 regular season, with how many games it started and its record, plus each team's number of different fives and changes from one game to the next.
+
+- `data/starting-fives.csv` (268 rows, 15 columns)
+
+Live JSON: https://hoopsnightly.com/api/open?part=starting-fives
+
+### clutch-players
+Every player with 40 or more clutch field-goal attempts over the current and previous regular season: makes, threes, free throws, turnovers, points and effective field-goal % in the clutch against the rest of the game.
+
+- `data/clutch-players.csv` (68 rows, 17 columns)
+
+Live JSON: https://hoopsnightly.com/api/open?part=clutch-players
+
+### clutch-go-ahead-shots
+Every player who has taken a shot to tie or take the lead in the last 24 seconds, over the current and previous regular season: attempts, makes and threes.
+
+- `data/clutch-go-ahead-shots.csv` (195 rows, 11 columns)
+
+Live JSON: https://hoopsnightly.com/api/open?part=clutch-go-ahead-shots
+
+### shot-distance-curve
+League field-goal percentage and share of attempts for every foot of distance from the basket (40 feet and beyond pooled), twos and threes apart, for the current and previous regular season.
+
+- `data/shot-distance-curve.csv` (90 rows, 7 columns)
+
+Live JSON: https://hoopsnightly.com/api/open?part=shot-distance-curve
+
+### player-percentiles
+Every qualified player's percentile among guards, forwards or centers, and among all qualified players, in points, rebounds, assists, threes, steals, blocks, true shooting and usage, the same ranks the player pages cite.
+
+- `data/player-percentiles.csv` (367 rows, 25 columns)
+
+Live JSON: https://hoopsnightly.com/api/open?part=player-percentiles
 
 ## How to cite
 DOI: [10.5281/zenodo.24786127](https://doi.org/10.5281/zenodo.24786127) (Zenodo, always resolves to the latest version)

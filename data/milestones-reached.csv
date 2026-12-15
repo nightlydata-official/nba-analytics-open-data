@@ -1,4 +1,7 @@
 id,slug,name,last,jersey,team.slug,team.tricode,team.name,stat,mark,date,line,slug_game,opp,is_home
+1630183,jaden-mcdaniels,Jaden McDaniels,McDaniels,3,timberwolves,MIN,Timberwolves,reb,2000,2026-12-14,13,2026-12-14-min-at-uta,UTA,false
+1626181,norman-powell,Norman Powell,Powell,24,bulls,CHI,Bulls,fg3m,1250,2026-12-14,5,2026-12-14-mia-at-chi,MIA,true
+203944,julius-randle,Julius Randle,Randle,30,nets,BKN,Nets,fg3m,1000,2026-12-14,3,2026-12-14-bkn-at-det,DET,false
 1641705,victor-wembanyama,Victor Wembanyama,Wembanyama,1,spurs,SAS,Spurs,pts,5000,2026-12-13,46,2026-12-13-lac-at-sas,LAC,true
 1629630,ja-morant,Ja Morant,Morant,1,trail-blazers,POR,Trail Blazers,pts,7500,2026-12-12,20,2026-12-12-atl-at-por,ATL,true
 1630178,tyrese-maxey,Tyrese Maxey,Maxey,0,76ers,PHI,76ers,ast,2000,2026-12-12,2,2026-12-12-orl-at-phi,ORL,true
@@ -8,6 +11,3 @@ id,slug,name,last,jersey,team.slug,team.tricode,team.name,stat,mark,date,line,sl
 1627739,kris-dunn,Kris Dunn,Dunn,8,clippers,LAC,Clippers,ast,2000,2026-12-10,4,2026-12-10-hou-at-lac,HOU,true
 1630692,jordan-goodwin,Jordan Goodwin,Goodwin,23,suns,PHX,Suns,reb,1000,2026-12-10,8,2026-12-10-okc-at-phx,OKC,true
 1630538,bones-hyland,Bones Hyland,Hyland,8,timberwolves,MIN,Timberwolves,fg3m,500,2026-12-10,6,2026-12-10-min-at-sac,SAC,false
-1629632,coby-white,Coby White,White,3,hornets,CHA,Hornets,pts,7500,2026-12-07,20,2026-12-07-cha-at-tor,TOR,false
-1629023,pj-washington,P.J. Washington,Washington,25,mavericks,DAL,Mavericks,ast,1000,2026-12-04,2,2026-12-04-sas-at-dal,SAS,true
-201935,james-harden,James Harden,Harden,1,cavaliers,CLE,Cavaliers,ast,9000,2026-12-03,9,2026-12-03-cle-at-chi,CHI,false

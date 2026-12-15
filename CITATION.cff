@@ -6,8 +6,8 @@ abstract: "Weekly NBA on/off, injury impact, rest, travel and season simulation 
 authors:
   - name: "Hoops Nightly"
     website: "https://hoopsnightly.com"
-version: "2026.12.14"
-date-released: "2026-12-14"
+version: "2026.12.15"
+date-released: "2026-12-15"
 doi: "10.5281/zenodo.24786127"
 license: CC-BY-4.0
 url: "https://hoopsnightly.com/data-license"
