@@ -1,13 +1,13 @@
 id,slug,name,last,jersey,team.slug,team.tricode,team.name,stat,mark,date,line,slug_game,opp,is_home
+203076,anthony-davis,Anthony Davis,Davis,23,wizards,WAS,Wizards,pts,20000,2026-12-20,23,2026-12-20-was-at-bkn,BKN,false
+1628389,bam-adebayo,Bam Adebayo,Adebayo,13,heat,MIA,Heat,reb,6000,2026-12-20,15,2026-12-20-sac-at-mia,SAC,true
+203994,jusuf-nurkic,Jusuf Nurkic,Nurkic,30,jazz,UTA,Jazz,pts,7500,2026-12-16,6,2026-12-16-uta-at-chi,CHI,false
+1629060,rui-hachimura,Rui Hachimura,Hachimura,28,nuggets,DEN,Nuggets,reb,2000,2026-12-16,6,2026-12-16-lac-at-cha,CHA,false
+201142,kevin-durant,Kevin Durant,Durant,7,rockets,HOU,Rockets,stl,1250,2026-12-16,1,2026-12-16-mil-at-hou,MIL,true
+1629012,collin-sexton,Collin Sexton,Sexton,10,lakers,LAL,Lakers,gp,500,2026-12-16,1,2026-12-16-lal-at-min,MIN,false
+1642264,stephon-castle,Stephon Castle,Castle,5,spurs,SAS,Spurs,ast,1000,2026-12-15,14,2026-12-15-sas-at-cle,CLE,false
 1630183,jaden-mcdaniels,Jaden McDaniels,McDaniels,3,timberwolves,MIN,Timberwolves,reb,2000,2026-12-14,13,2026-12-14-min-at-uta,UTA,false
 1626181,norman-powell,Norman Powell,Powell,24,bulls,CHI,Bulls,fg3m,1250,2026-12-14,5,2026-12-14-mia-at-chi,MIA,true
 203944,julius-randle,Julius Randle,Randle,30,nets,BKN,Nets,fg3m,1000,2026-12-14,3,2026-12-14-bkn-at-det,DET,false
 1641705,victor-wembanyama,Victor Wembanyama,Wembanyama,1,spurs,SAS,Spurs,pts,5000,2026-12-13,46,2026-12-13-lac-at-sas,LAC,true
 1629630,ja-morant,Ja Morant,Morant,1,trail-blazers,POR,Trail Blazers,pts,7500,2026-12-12,20,2026-12-12-atl-at-por,ATL,true
-1630178,tyrese-maxey,Tyrese Maxey,Maxey,0,76ers,PHI,76ers,ast,2000,2026-12-12,2,2026-12-12-orl-at-phi,ORL,true
-1630591,jalen-suggs,Jalen Suggs,Suggs,4,magic,ORL,Magic,reb,1000,2026-12-12,5,2026-12-12-orl-at-phi,PHI,false
-1630557,corey-kispert,Corey Kispert,Kispert,24,hawks,ATL,Hawks,reb,1000,2026-12-12,8,2026-12-12-atl-at-por,POR,false
-1630169,tyrese-haliburton,Tyrese Haliburton,Haliburton,0,pacers,IND,Pacers,ast,3000,2026-12-10,8,2026-12-10-ind-at-was,WAS,false
-1627739,kris-dunn,Kris Dunn,Dunn,8,clippers,LAC,Clippers,ast,2000,2026-12-10,4,2026-12-10-hou-at-lac,HOU,true
-1630692,jordan-goodwin,Jordan Goodwin,Goodwin,23,suns,PHX,Suns,reb,1000,2026-12-10,8,2026-12-10-okc-at-phx,OKC,true
-1630538,bones-hyland,Bones Hyland,Hyland,8,timberwolves,MIN,Timberwolves,fg3m,500,2026-12-10,6,2026-12-10-min-at-sac,SAC,false

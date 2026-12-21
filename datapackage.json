@@ -2,8 +2,8 @@
  "name": "nba-analytics-open-data",
  "title": "NBA Analytics Open Data (Hoops Nightly)",
  "description": "Weekly NBA on/off, injury impact, rest, travel and season simulation metrics. Updated weekly from https://hoopsnightly.com.",
- "version": "2026.12.15",
- "created": "2026-12-15T19:42:47.831Z",
+ "version": "2026.12.21",
+ "created": "2026-12-21T06:02:57.013Z",
  "homepage": "https://hoopsnightly.com/data-license",
  "licenses": [
   {
@@ -736,6 +736,11 @@
       "type": "string"
      },
      {
+      "name": "facts.last10",
+      "description": "Supporting facts: last 10",
+      "type": "string"
+     },
+     {
       "name": "facts.stat",
       "description": "Supporting facts: stat",
       "type": "string"
@@ -761,16 +766,6 @@
       "type": "string"
      },
      {
-      "name": "facts.last10",
-      "description": "Supporting facts: last 10",
-      "type": "string"
-     },
-     {
-      "name": "facts.record_last_window",
-      "description": "Supporting facts: record last window",
-      "type": "string"
-     },
-     {
       "name": "facts.minutes_last3",
       "description": "Supporting facts: minutes last 3",
       "type": "number"
@@ -779,6 +774,11 @@
       "name": "facts.starts_previous10",
       "description": "Supporting facts: starts previous 10",
       "type": "integer"
+     },
+     {
+      "name": "facts.record_last_window",
+      "description": "Supporting facts: record last window",
+      "type": "string"
      },
      {
       "name": "facts.points_last3",
@@ -791,14 +791,54 @@
       "type": "integer"
      },
      {
-      "name": "facts.games",
-      "description": "Supporting facts: games",
+      "name": "facts.date",
+      "description": "Supporting facts: date",
+      "type": "string"
+     },
+     {
+      "name": "facts.points",
+      "description": "Supporting facts: points",
       "type": "integer"
      },
      {
-      "name": "facts.avg_margin",
-      "description": "Supporting facts: average margin",
+      "name": "facts.rebounds",
+      "description": "Supporting facts: rebounds",
+      "type": "integer"
+     },
+     {
+      "name": "facts.season_rebounds",
+      "description": "Supporting facts: season rebounds",
       "type": "number"
+     },
+     {
+      "name": "facts.direction",
+      "description": "Supporting facts: direction",
+      "type": "string"
+     },
+     {
+      "name": "facts.last10_margin",
+      "description": "Supporting facts: last 10 margin",
+      "type": "number"
+     },
+     {
+      "name": "facts.season_margin",
+      "description": "Supporting facts: season margin",
+      "type": "number"
+     },
+     {
+      "name": "facts.points_last5",
+      "description": "Supporting facts: points last 5",
+      "type": "number"
+     },
+     {
+      "name": "facts.minutes_last5",
+      "description": "Supporting facts: minutes last 5",
+      "type": "number"
+     },
+     {
+      "name": "facts.games_20plus_last5",
+      "description": "Supporting facts: games 20plus last 5",
+      "type": "integer"
      },
      {
       "name": "facts.close_wins",
@@ -813,6 +853,11 @@
      {
       "name": "facts.close_games_last10",
       "description": "Supporting facts: close games last 10",
+      "type": "integer"
+     },
+     {
+      "name": "facts.games",
+      "description": "Supporting facts: games",
       "type": "integer"
      },
      {
@@ -831,13 +876,8 @@
       "type": "number"
      },
      {
-      "name": "facts.date",
-      "description": "Supporting facts: date",
-      "type": "string"
-     },
-     {
-      "name": "facts.points",
-      "description": "Supporting facts: points",
+      "name": "facts.threshold",
+      "description": "Supporting facts: threshold",
       "type": "integer"
      },
      {
@@ -856,11 +896,6 @@
       "type": "integer"
      },
      {
-      "name": "facts.threshold",
-      "description": "Supporting facts: threshold",
-      "type": "integer"
-     },
-     {
       "name": "facts.assists",
       "description": "Supporting facts: assists",
       "type": "integer"
@@ -868,6 +903,36 @@
      {
       "name": "facts.season_assists",
       "description": "Supporting facts: season assists",
+      "type": "number"
+     },
+     {
+      "name": "facts.count_last10",
+      "description": "Supporting facts: count last 10",
+      "type": "integer"
+     },
+     {
+      "name": "facts.home_games",
+      "description": "Supporting facts: home games",
+      "type": "integer"
+     },
+     {
+      "name": "facts.road_games",
+      "description": "Supporting facts: road games",
+      "type": "integer"
+     },
+     {
+      "name": "facts.home_margin",
+      "description": "Supporting facts: home margin",
+      "type": "number"
+     },
+     {
+      "name": "facts.road_margin",
+      "description": "Supporting facts: road margin",
+      "type": "number"
+     },
+     {
+      "name": "facts.avg_margin",
+      "description": "Supporting facts: average margin",
       "type": "number"
      },
      {
@@ -896,36 +961,6 @@
       "type": "number"
      },
      {
-      "name": "facts.count_last10",
-      "description": "Supporting facts: count last 10",
-      "type": "integer"
-     },
-     {
-      "name": "facts.rebounds",
-      "description": "Supporting facts: rebounds",
-      "type": "integer"
-     },
-     {
-      "name": "facts.season_rebounds",
-      "description": "Supporting facts: season rebounds",
-      "type": "number"
-     },
-     {
-      "name": "facts.points_last5",
-      "description": "Supporting facts: points last 5",
-      "type": "number"
-     },
-     {
-      "name": "facts.minutes_last5",
-      "description": "Supporting facts: minutes last 5",
-      "type": "number"
-     },
-     {
-      "name": "facts.games_20plus_last5",
-      "description": "Supporting facts: games 20plus last 5",
-      "type": "integer"
-     },
-     {
       "name": "facts.to",
       "description": "Supporting facts: to",
       "type": "string"
@@ -943,26 +978,6 @@
      {
       "name": "facts.opponent_win_pct",
       "description": "Supporting facts: opponent win percentage",
-      "type": "number"
-     },
-     {
-      "name": "facts.home_games",
-      "description": "Supporting facts: home games",
-      "type": "integer"
-     },
-     {
-      "name": "facts.road_games",
-      "description": "Supporting facts: road games",
-      "type": "integer"
-     },
-     {
-      "name": "facts.home_margin",
-      "description": "Supporting facts: home margin",
-      "type": "number"
-     },
-     {
-      "name": "facts.road_margin",
-      "description": "Supporting facts: road margin",
       "type": "number"
      }
     ]
