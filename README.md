@@ -3,7 +3,7 @@
 
 Weekly NBA on/off, injury impact, rest, travel and season simulation metrics. Updated every week from the live data on [hoopsnightly.com](https://hoopsnightly.com/data-license?utm_source=github).
 
-Last update: **2026-12-21** · 43 tables · License: **CC BY 4.0**
+Last update: **2026-12-21** · 44 tables · License: **CC BY 4.0**
 
 ## Quick start
 
@@ -72,7 +72,7 @@ Live JSON: https://hoopsnightly.com/api/open?part=rest-and-travel
 ### injury-impact
 Injury impact: expected wins with and without each injured or key player.
 
-- `data/injury-impact-injured.csv` (91 rows, 21 columns)
+- `data/injury-impact-injured.csv` (84 rows, 21 columns)
 - `data/injury-impact-mostValuable.csv` (60 rows, 21 columns)
 
 Live JSON: https://hoopsnightly.com/api/open?part=injury-impact
@@ -88,7 +88,7 @@ Live JSON: https://hoopsnightly.com/api/open?part=ledger
 ### milestones
 Milestones: career marks players are close to, and the ones reached.
 
-- `data/milestones-near.csv` (103 rows, 33 columns)
+- `data/milestones-near.csv` (101 rows, 33 columns)
 - `data/milestones-reached.csv` (12 rows, 15 columns)
 
 Live JSON: https://hoopsnightly.com/api/open?part=milestones
@@ -115,7 +115,7 @@ Schedule Difficulty: every regular-season game scored 0-100 from back-to-backs, 
 
 - `data/schedule-difficulty-tiers.csv` (5 rows, 3 columns)
 - `data/schedule-difficulty-teams.csv` (30 rows, 18 columns)
-- `data/schedule-difficulty-games.csv` (2460 rows, 13 columns)
+- `data/schedule-difficulty-games.csv` (2460 rows, 17 columns)
 
 Live JSON: https://hoopsnightly.com/api/open?part=schedule-difficulty
 
@@ -136,14 +136,14 @@ Live JSON: https://hoopsnightly.com/api/open?part=power-rankings-history
 ### simulator-history
 Every morning's run of our 2026-27 season simulator, one row per team per day: our team rating, expected wins, 10th-90th percentile wins and the chance of each playoff outcome.
 
-- `data/simulator-history.csv` (3060 rows, 21 columns)
+- `data/simulator-history.csv` (3090 rows, 21 columns)
 
 Live JSON: https://hoopsnightly.com/api/open?part=simulator-history
 
 ### injury-impact-history
 Every morning's Injury Impact run, one row per rotation player per day: share of minutes, on/off strength, injury status and his team's expected wins and top-6 odds with and without him.
 
-- `data/injury-impact-history.csv` (25603 rows, 15 columns)
+- `data/injury-impact-history.csv` (25876 rows, 15 columns)
 
 Live JSON: https://hoopsnightly.com/api/open?part=injury-impact-history
 
@@ -157,14 +157,14 @@ Live JSON: https://hoopsnightly.com/api/open?part=awards-ladder-history
 ### game-flow
 One row per game since October 2025 (regular season, NBA Cup final and playoffs): biggest leads, lead changes, ties, best run, the winner's lowest win probability and the home margin at the end of every minute, rebuilt from the play-by-play.
 
-- `data/game-flow.csv` (1739 rows, 19 columns)
+- `data/game-flow.csv` (1739 rows, 22 columns)
 
 Live JSON: https://hoopsnightly.com/api/open?part=game-flow
 
 ### team-game-ratings
 One row per team per 2026-27 game: possessions counted from our play-by-play, pace, offensive, defensive and net rating, and net rating without garbage time.
 
-- `data/team-game-ratings.csv` (818 rows, 16 columns)
+- `data/team-game-ratings.csv` (818 rows, 19 columns)
 
 Live JSON: https://hoopsnightly.com/api/open?part=team-game-ratings
 
@@ -206,7 +206,7 @@ Live JSON: https://hoopsnightly.com/api/open?part=back-to-back-players
 ### wins-lost
 Every player absence of the 2026-27 season with what it has already cost his team: games missed, his value per game in wins and the wins lost so far.
 
-- `data/wins-lost.csv` (136 rows, 8 columns)
+- `data/wins-lost.csv` (132 rows, 8 columns)
 
 Live JSON: https://hoopsnightly.com/api/open?part=wins-lost
 
@@ -220,7 +220,7 @@ Live JSON: https://hoopsnightly.com/api/open?part=injury-notice-teams
 ### injury-notice-absences
 Every game a rotation player missed this season, with how long before tip-off our injury log saw him ruled out: a day ahead, on game day (with the hours) or never.
 
-- `data/injury-notice-absences.csv` (1512 rows, 11 columns)
+- `data/injury-notice-absences.csv` (1512 rows, 14 columns)
 
 Live JSON: https://hoopsnightly.com/api/open?part=injury-notice-absences
 
@@ -276,9 +276,29 @@ Live JSON: https://hoopsnightly.com/api/open?part=shot-distance-curve
 ### player-percentiles
 Every qualified player's percentile among guards, forwards or centers, and among all qualified players, in points, rebounds, assists, threes, steals, blocks, true shooting and usage, the same ranks the player pages cite.
 
-- `data/player-percentiles.csv` (370 rows, 25 columns)
+- `data/player-percentiles.csv` (371 rows, 25 columns)
 
 Live JSON: https://hoopsnightly.com/api/open?part=player-percentiles
+
+### player-game-impact
+One row per player per game: possessions on the floor counted by us, his team's net rating with him on and off the floor that night, the on/off swing, the same without garbage time, and the A+ to F grade our desk gave him in the recap. Every number is a Hoops Nightly output under CC BY 4.0; official box-score statistics are deliberately not included.
+
+- `data/player-game-impact.csv` (9699 rows, 23 columns)
+
+Live JSON: https://hoopsnightly.com/api/open?part=player-game-impact
+
+## Point-in-time and versions
+
+- Data as of: **2026-12-21T09:58:35Z** (time of this export, UTC). Each table reflects Hoops Nightly's live data at that moment; the most recent data refresh behind these tables was 2026-12-21T09:22:14.245Z (per table: `datapackage.json`, field `data_as_of`).
+- Model version: `method versions per table, latest change 2026-12-21 (point_in_time.model_versions in datapackage.json); code a712e45` (model identifiers published by the site's open API and the short hash of the site code in production when the export ran). The same value is in `datapackage.json` (`model_version`).
+- This GitHub / Hugging Face / Kaggle copy is **overwritten every week** and current-season tables are recomputed, so figures can change between weeks (late corrections, model retraining). For point-in-time research (backtests, reproducible papers) use the **monthly Zenodo versions**: each one is frozen, never edited, and has its own DOI (all versions: https://doi.org/10.5281/zenodo.24786127).
+- Game, match and fight times: `start_utc` and `end_utc` are ISO 8601 UTC. `end_utc` is filled only from a recorded time (never estimated) and is empty when unknown or when the game has not finished.
+  - end_utc: end_utc available from 2026-06-08: 425 of 428 completed games since then (99.3%), preseason excluded from the count; 0 earlier games have it; otherwise null (unknown, never estimated). start_utc (scheduled tip-off) available from 2026-06-13. end_utc_source says which record gave the time: pbp_game_end (the game-end event of the play-by-play), pbp_final_period_end (the end of the last period played), final_status_seen (when our scoreboard log recorded the final status, typically about 10 minutes after the final buzzer).
+  - `schedule-difficulty-games`: end_utc filled in 842 of 2460 rows (earliest 2026-10-20)
+  - `game-flow`: end_utc filled in 424 of 1739 rows (earliest 2026-06-09)
+  - `team-game-ratings`: end_utc filled in 812 of 818 rows (earliest 2026-10-20)
+  - `injury-notice-absences`: end_utc filled in 1499 of 1512 rows (earliest 2026-10-21)
+  - `player-game-impact`: end_utc filled in 9614 of 9699 rows (earliest 2026-06-14)
 
 ## How to cite
 DOI: [10.5281/zenodo.24786127](https://doi.org/10.5281/zenodo.24786127) (Zenodo, always resolves to the latest version)

@@ -4,10 +4,10 @@ id,slug,name,last,jersey,team.slug,team.tricode,team.name,stat,mark,date,line,sl
 203994,jusuf-nurkic,Jusuf Nurkic,Nurkic,30,jazz,UTA,Jazz,pts,7500,2026-12-16,6,2026-12-16-uta-at-chi,CHI,false
 1629060,rui-hachimura,Rui Hachimura,Hachimura,28,nuggets,DEN,Nuggets,reb,2000,2026-12-16,6,2026-12-16-lac-at-cha,CHA,false
 201142,kevin-durant,Kevin Durant,Durant,7,rockets,HOU,Rockets,stl,1250,2026-12-16,1,2026-12-16-mil-at-hou,MIL,true
-1629012,collin-sexton,Collin Sexton,Sexton,10,lakers,LAL,Lakers,gp,500,2026-12-16,1,2026-12-16-lal-at-min,MIN,false
 1642264,stephon-castle,Stephon Castle,Castle,5,spurs,SAS,Spurs,ast,1000,2026-12-15,14,2026-12-15-sas-at-cle,CLE,false
 1630183,jaden-mcdaniels,Jaden McDaniels,McDaniels,3,timberwolves,MIN,Timberwolves,reb,2000,2026-12-14,13,2026-12-14-min-at-uta,UTA,false
 1626181,norman-powell,Norman Powell,Powell,24,bulls,CHI,Bulls,fg3m,1250,2026-12-14,5,2026-12-14-mia-at-chi,MIA,true
 203944,julius-randle,Julius Randle,Randle,30,nets,BKN,Nets,fg3m,1000,2026-12-14,3,2026-12-14-bkn-at-det,DET,false
 1641705,victor-wembanyama,Victor Wembanyama,Wembanyama,1,spurs,SAS,Spurs,pts,5000,2026-12-13,46,2026-12-13-lac-at-sas,LAC,true
 1629630,ja-morant,Ja Morant,Morant,1,trail-blazers,POR,Trail Blazers,pts,7500,2026-12-12,20,2026-12-12-atl-at-por,ATL,true
+1630178,tyrese-maxey,Tyrese Maxey,Maxey,0,76ers,PHI,76ers,ast,2000,2026-12-12,2,2026-12-12-orl-at-phi,ORL,true

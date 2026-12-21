@@ -31,6 +31,7 @@ season,team,player_id,player,player_slug,games_missed,wins_per_game,wins_lost
 2026-27,grizzlies,1641713,GG Jackson,gg-jackson,18,0.0185,0.3334
 2026-27,spurs,1641705,Victor Wembanyama,victor-wembanyama,2,0.1664,0.3327
 2026-27,pelicans,1642274,Yves Missi,yves-missi,12,0.0273,0.328
+2026-27,76ers,203954,Joel Embiid,joel-embiid,7,0.0467,0.327
 2026-27,thunder,1627936,Alex Caruso,alex-caruso,8,0.0397,0.3179
 2026-27,hawks,1630552,Jalen Johnson,jalen-johnson,7,0.0453,0.3172
 2026-27,hornets,1631217,Moussa Diabate,moussa-diabate,3,0.1027,0.308
@@ -46,7 +47,6 @@ season,team,player_id,player,player_slug,games_missed,wins_per_game,wins_lost
 2026-27,76ers,1629731,Dean Wade,dean-wade,12,0.02,0.2404
 2026-27,suns,1631221,Collin Gillespie,collin-gillespie,3,0.0781,0.2342
 2026-27,bulls,1630188,Jalen Smith,jalen-smith,4,0.0568,0.2272
-2026-27,pacers,1642277,Johnny Furphy,johnny-furphy,27,0.0084,0.2262
 2026-27,cavaliers,1630241,Sam Merrill,sam-merrill,6,0.0372,0.2232
 2026-27,rockets,203991,Clint Capela,clint-capela,16,0.0133,0.2128
 2026-27,jazz,1642271,Kyle Filipowski,kyle-filipowski,10,0.0201,0.2011
@@ -108,9 +108,7 @@ season,team,player_id,player,player_slug,games_missed,wins_per_game,wins_lost
 2026-27,mavericks,1630230,Naji Marshall,naji-marshall,3,0.0149,0.0447
 2026-27,warriors,1630611,Gui Santos,gui-santos,3,0.0148,0.0443
 2026-27,magic,1628976,Wendell Carter Jr.,wendell-carter-jr,1,0.041,0.041
-2026-27,suns,1628379,Luke Kennard,luke-kennard,6,0.0068,0.0409
 2026-27,76ers,1641737,Adem Bona,adem-bona,8,0.0051,0.0407
-2026-27,pelicans,1631121,Bryce McGowens,bryce-mcgowens,14,0.0028,0.0388
 2026-27,trail-blazers,1630166,Deni Avdija,deni-avdija,2,0.0177,0.0353
 2026-27,nets,1642874,Danny Wolf,danny-wolf,5,0.0064,0.0322
 2026-27,spurs,1642264,Stephon Castle,stephon-castle,1,0.0307,0.0307
@@ -122,7 +120,6 @@ season,team,player_id,player,player_slug,games_missed,wins_per_game,wins_lost
 2026-27,pacers,1630174,Aaron Nesmith,aaron-nesmith,3,0.0051,0.0152
 2026-27,timberwolves,1630538,Bones Hyland,bones-hyland,1,0.0148,0.0148
 2026-27,lakers,1629680,Matisse Thybulle,matisse-thybulle,1,0.0137,0.0137
-2026-27,raptors,1642419,Jamison Battle,jamison-battle,2,0.0065,0.013
 2026-27,knicks,1629013,Landry Shamet,landry-shamet,1,0.0121,0.0121
 2026-27,bucks,1626167,Myles Turner,myles-turner,11,0.0011,0.0119
 2026-27,nuggets,1629060,Rui Hachimura,rui-hachimura,1,0.0106,0.0106
@@ -134,4 +131,3 @@ season,team,player_id,player,player_slug,games_missed,wins_per_game,wins_lost
 2026-27,bulls,1630581,Josh Giddey,josh-giddey,2,0.0019,0.0038
 2026-27,clippers,1630543,Isaiah Jackson,isaiah-jackson,1,0.0025,0.0025
 2026-27,jazz,1629006,Josh Okogie,josh-okogie,1,0.0019,0.0019
-2026-27,76ers,1631133,Jabari Walker,jabari-walker,5,0.0003,0.0014
