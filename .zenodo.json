@@ -10,8 +10,8 @@
  ],
  "license": "cc-by-4.0",
  "access_right": "open",
- "version": "2026.12.21",
- "notes": "Data as of 2026-12-21T09:58:35Z (UTC). Model version: method versions per table, latest change 2026-12-21 (point_in_time.model_versions in datapackage.json); code a712e45. This Zenodo version is frozen: use it for point-in-time research.",
+ "version": "2026.12.28",
+ "notes": "Data as of 2026-12-28T06:02:45Z (UTC). Model version: method versions per table, latest change 2026-12-21 (point_in_time.model_versions in datapackage.json); code 75d13aa. This Zenodo version is frozen: use it for point-in-time research.",
  "keywords": [
   "basketball",
   "sports",

@@ -1,61 +1,25 @@
 gameSlug,tip,pos,pct,rank,allowed,games,offense.slug,offense.tricode,offense.name,defense.slug,defense.tricode,defense.name,player.name,player.slug,player.jersey,player.fp
-2026-12-21-mem-at-nop,2026-12-22T01:00:00.000Z,C,17.6914,1,57.4833,30,grizzlies,MEM,Grizzlies,pelicans,NOP,Pelicans,Zach Edey,zach-edey,14,21.1979
-2026-12-21-nyk-at-cle,2026-12-22T00:00:00.000Z,C,17.5138,2,57.3966,29,knicks,NYK,Knicks,cavaliers,CLE,Cavaliers,Karl-Anthony Towns,karl-anthony-towns,32,46.5673
-2026-12-21-den-at-lac,2026-12-22T03:30:00.000Z,F,16.5588,2,86.5481,26,clippers,LAC,Clippers,nuggets,DEN,Nuggets,Brandon Ingram,brandon-ingram,7,32.2045
-2026-12-21-chi-at-mia,2026-12-22T00:30:00.000Z,G,14.477,1,124.7679,28,bulls,CHI,Bulls,heat,MIA,Heat,Josh Giddey,josh-giddey,3,32.6635
-2026-12-21-chi-at-mia,2026-12-22T00:30:00.000Z,C,13.3931,4,55.3839,28,heat,MIA,Heat,bulls,CHI,Bulls,Bam Adebayo,bam-adebayo,13,40.4286
-2026-12-21-sac-at-orl,2026-12-22T00:00:00.000Z,F,10.6457,3,82.1574,27,magic,ORL,Magic,kings,SAC,Kings,Tristan da Silva,tristan-da-silva,23,23.39
-2026-12-21-den-at-lac,2026-12-22T03:30:00.000Z,F,9.486,4,81.2963,27,nuggets,DEN,Nuggets,clippers,LAC,Clippers,Cameron Johnson,cameron-johnson,23,23.3261
-2026-12-21-mil-at-sas,2026-12-22T01:00:00.000Z,G,8.7185,2,118.4917,30,spurs,SAS,Spurs,bucks,MIL,Bucks,Stephon Castle,stephon-castle,5,38.0259
-2026-12-21-nyk-at-cle,2026-12-22T00:00:00.000Z,F,8.0648,6,80.2411,28,cavaliers,CLE,Cavaliers,knicks,NYK,Knicks,Mario Hezonja,mario-hezonja,33,17.125
-2026-12-21-mil-at-sas,2026-12-22T01:00:00.000Z,F,8.0544,7,80.2333,30,spurs,SAS,Spurs,bucks,MIL,Bucks,Tobias Harris,tobias-harris,23,23.5
-2026-12-21-phx-at-min,2026-12-22T01:00:00.000Z,C,7.9821,5,52.7411,28,timberwolves,MIN,Timberwolves,suns,PHX,Suns,Rudy Gobert,rudy-gobert,27,27.1759
-2026-12-21-nyk-at-cle,2026-12-22T00:00:00.000Z,G,7.7216,3,117.4052,29,knicks,NYK,Knicks,cavaliers,CLE,Cavaliers,Josh Hart,josh-hart,3,26.1522
-2026-12-21-mil-at-sas,2026-12-22T01:00:00.000Z,C,7.5909,6,52.55,30,spurs,SAS,Spurs,bucks,MIL,Bucks,Victor Wembanyama,victor-wembanyama,1,62.2589
-2026-12-21-ind-at-lal,2026-12-22T03:00:00.000Z,G,7.145,4,116.7768,28,pacers,IND,Pacers,lakers,LAL,Lakers,Andrew Nembhard,andrew-nembhard,2,29.5417
-2026-12-21-por-at-bkn,2026-12-22T00:30:00.000Z,C,6.3186,9,51.9286,28,nets,BKN,Nets,trail-blazers,POR,Trail Blazers,Julius Randle,julius-randle,30,38.5625
-2026-12-21-chi-at-mia,2026-12-22T00:30:00.000Z,G,5.0888,5,114.5357,28,heat,MIA,Heat,bulls,CHI,Bulls,Davion Mitchell,davion-mitchell,2,35.0833
-2026-12-21-ind-at-lal,2026-12-22T03:00:00.000Z,G,4.712,7,114.125,28,lakers,LAL,Lakers,pacers,IND,Pacers,Austin Reaves,austin-reaves,15,41.2386
-2026-12-21-mem-at-nop,2026-12-22T01:00:00.000Z,G,3.7486,8,113.075,30,grizzlies,MEM,Grizzlies,pelicans,NOP,Pelicans,Cedric Coward,cedric-coward,23,36.2241
-2026-12-21-por-at-bkn,2026-12-22T00:30:00.000Z,F,3.748,9,77.0357,28,trail-blazers,POR,Trail Blazers,nets,BKN,Nets,Deni Avdija,deni-avdija,8,44.7596
-2026-12-21-ind-at-lal,2026-12-22T03:00:00.000Z,C,3.4486,10,50.5268,28,lakers,LAL,Lakers,pacers,IND,Pacers,Walker Kessler,walker-kessler,14,35.2222
-2026-12-21-por-at-bkn,2026-12-22T00:30:00.000Z,G,2.0249,11,111.1964,28,trail-blazers,POR,Trail Blazers,nets,BKN,Nets,Ja Morant,ja-morant,1,32.6154
-2026-12-21-phi-at-cha,2026-12-22T00:00:00.000Z,G,2.0167,12,111.1875,28,hornets,CHA,Hornets,76ers,PHI,76ers,Coby White,coby-white,3,30.6711
-2026-12-21-phi-at-cha,2026-12-22T00:00:00.000Z,C,1.8582,12,49.75,28,hornets,CHA,Hornets,76ers,PHI,76ers,Naz Reid,naz-reid,0,33.8796
-2026-12-21-sac-at-orl,2026-12-22T00:00:00.000Z,G,1.7088,13,110.8519,27,magic,ORL,Magic,kings,SAC,Kings,Desmond Bane,desmond-bane,3,32.0673
-2026-12-21-den-at-lac,2026-12-22T03:30:00.000Z,G,1.6408,14,110.7778,27,nuggets,DEN,Nuggets,clippers,LAC,Clippers,Jamal Murray,jamal-murray,27,45
-2026-12-21-mem-at-nop,2026-12-22T01:00:00.000Z,F,1.4666,13,75.3417,30,grizzlies,MEM,Grizzlies,pelicans,NOP,Pelicans,Jaylen Wells,jaylen-wells,0,18.575
-2026-12-21-mem-at-nop,2026-12-22T01:00:00.000Z,C,0.8004,14,49.2333,30,pelicans,NOP,Pelicans,grizzlies,MEM,Grizzlies,Derik Queen,derik-queen,22,26.475
-2026-12-21-phx-at-min,2026-12-22T01:00:00.000Z,G,-0.2771,16,108.6875,28,timberwolves,MIN,Timberwolves,suns,PHX,Suns,LaMelo Ball,lamelo-ball,1,36.8977
-2026-12-21-chi-at-mia,2026-12-22T00:30:00.000Z,F,-0.5447,15,73.8482,28,heat,MIA,Heat,bulls,CHI,Bulls,Giannis Antetokounmpo,giannis-antetokounmpo,7,55.2404
-2026-12-21-phi-at-cha,2026-12-22T00:00:00.000Z,G,-1.1882,17,107.6944,27,76ers,PHI,76ers,hornets,CHA,Hornets,Tyrese Maxey,tyrese-maxey,0,39.9907
-2026-12-21-phx-at-min,2026-12-22T01:00:00.000Z,C,-1.1953,15,48.2586,29,suns,PHX,Suns,timberwolves,MIN,Timberwolves,Khaman Maluach,khaman-maluach,10,19.4018
-2026-12-21-phx-at-min,2026-12-22T01:00:00.000Z,G,-1.2242,18,107.6552,29,suns,PHX,Suns,timberwolves,MIN,Timberwolves,Devin Booker,devin-booker,15,39.7232
-2026-12-21-sac-at-orl,2026-12-22T00:00:00.000Z,C,-1.4973,16,48.1111,27,magic,ORL,Magic,kings,SAC,Kings,Wendell Carter Jr.,wendell-carter-jr,34,28.0481
-2026-12-21-den-at-lac,2026-12-22T03:30:00.000Z,G,-1.8518,19,106.9712,26,clippers,LAC,Clippers,nuggets,DEN,Nuggets,Darius Garland,darius-garland,10,33.6389
-2026-12-21-sac-at-orl,2026-12-22T00:00:00.000Z,G,-2.0123,20,106.7963,27,kings,SAC,Kings,magic,ORL,Magic,Darius Acuff Jr.,darius-acuff-jr,5,42.037
-2026-12-21-mem-at-nop,2026-12-22T01:00:00.000Z,F,-2.6523,16,72.2833,30,pelicans,NOP,Pelicans,grizzlies,MEM,Grizzlies,Zion Williamson,zion-williamson,1,38.5185
-2026-12-21-sac-at-orl,2026-12-22T00:00:00.000Z,C,-2.9001,18,47.4259,27,kings,SAC,Kings,magic,ORL,Magic,Domantas Sabonis,domantas-sabonis,11,37.6538
-2026-12-21-sac-at-orl,2026-12-22T00:00:00.000Z,F,-3.2583,17,71.8333,27,kings,SAC,Kings,magic,ORL,Magic,De'Andre Hunter,deandre-hunter,15,25.96
-2026-12-21-mil-at-sas,2026-12-22T01:00:00.000Z,G,-4.1268,23,104.4917,30,bucks,MIL,Bucks,spurs,SAS,Spurs,Ryan Rollins,ryan-rollins,13,26.8839
-2026-12-21-phi-at-cha,2026-12-22T00:00:00.000Z,F,-4.2363,19,71.1071,28,hornets,CHA,Hornets,76ers,PHI,76ers,Brandon Miller,brandon-miller,24,32.79
-2026-12-21-por-at-bkn,2026-12-22T00:30:00.000Z,F,-4.2483,20,71.0982,28,nets,BKN,Nets,trail-blazers,POR,Trail Blazers,Trey Murphy III,trey-murphy-iii,7,28.375
-2026-12-21-mil-at-sas,2026-12-22T01:00:00.000Z,C,-4.6252,20,46.5833,30,bucks,MIL,Bucks,spurs,SAS,Spurs,Kel'el Ware,kelel-ware,9,26.6583
-2026-12-21-phx-at-min,2026-12-22T01:00:00.000Z,F,-4.7533,21,70.7232,28,timberwolves,MIN,Timberwolves,suns,PHX,Suns,Jaden McDaniels,jaden-mcdaniels,3,36.0179
-2026-12-21-mem-at-nop,2026-12-22T01:00:00.000Z,G,-4.8379,24,103.7167,30,pelicans,NOP,Pelicans,grizzlies,MEM,Grizzlies,Jeremiah Fears,jeremiah-fears,0,30.9
-2026-12-21-por-at-bkn,2026-12-22T00:30:00.000Z,G,-5.094,25,103.4375,28,nets,BKN,Nets,trail-blazers,POR,Trail Blazers,Mikel Brown Jr.,mikel-brown-jr,0,25.6563
-2026-12-21-phi-at-cha,2026-12-22T00:00:00.000Z,C,-5.0992,22,46.3519,27,76ers,PHI,76ers,hornets,CHA,Hornets,Dean Wade,dean-wade,45,16.2344
-2026-12-21-den-at-lac,2026-12-22T03:30:00.000Z,C,-5.3865,23,46.2115,26,clippers,LAC,Clippers,nuggets,DEN,Nuggets,Brook Lopez,brook-lopez,11,25.0093
-2026-12-21-ind-at-lal,2026-12-22T03:00:00.000Z,F,-5.9678,23,69.8214,28,lakers,LAL,Lakers,pacers,IND,Pacers,Luka Doncic,luka-doncic,77,61.0217
-2026-12-21-den-at-lac,2026-12-22T03:30:00.000Z,C,-6.3314,24,45.75,27,nuggets,DEN,Nuggets,clippers,LAC,Clippers,Nikola Jokic,nikola-jokic,15,53.1635
-2026-12-21-ind-at-lal,2026-12-22T03:00:00.000Z,C,-6.7153,25,45.5625,28,pacers,IND,Pacers,lakers,LAL,Lakers,Ivica Zubac,ivica-zubac,40,28.2935
-2026-12-21-ind-at-lal,2026-12-22T03:00:00.000Z,F,-7.519,24,68.6696,28,pacers,IND,Pacers,lakers,LAL,Lakers,Pascal Siakam,pascal-siakam,43,36.1204
-2026-12-21-por-at-bkn,2026-12-22T00:30:00.000Z,C,-7.5196,26,45.1696,28,trail-blazers,POR,Trail Blazers,nets,BKN,Nets,Donovan Clingan,donovan-clingan,23,32.8482
-2026-12-21-mil-at-sas,2026-12-22T01:00:00.000Z,F,-7.725,25,68.5167,30,bucks,MIL,Bucks,spurs,SAS,Spurs,Kyle Kuzma,kyle-kuzma,18,24.89
-2026-12-21-phi-at-cha,2026-12-22T00:00:00.000Z,F,-7.7973,26,68.463,27,76ers,PHI,76ers,hornets,CHA,Hornets,LeBron James,lebron-james,23,38.25
-2026-12-21-chi-at-mia,2026-12-22T00:30:00.000Z,F,-7.8918,27,68.3929,28,bulls,CHI,Bulls,heat,MIA,Heat,Matas Buzelis,matas-buzelis,14,27.5536
-2026-12-21-phx-at-min,2026-12-22T01:00:00.000Z,F,-8.3744,28,68.0345,29,suns,PHX,Suns,timberwolves,MIN,Timberwolves,Miles Bridges,miles-bridges,22,30.9464
-2026-12-21-nyk-at-cle,2026-12-22T00:00:00.000Z,G,-8.4692,29,99.7589,28,cavaliers,CLE,Cavaliers,knicks,NYK,Knicks,Donovan Mitchell,donovan-mitchell,45,42.3839
-2026-12-21-chi-at-mia,2026-12-22T00:30:00.000Z,C,-11.4133,27,43.2679,28,bulls,CHI,Bulls,heat,MIA,Heat,Nic Claxton,nic-claxton,9,17.6806
-2026-12-21-nyk-at-cle,2026-12-22T00:00:00.000Z,F,-12.9139,29,64.6638,29,knicks,NYK,Knicks,cavaliers,CLE,Cavaliers,OG Anunoby,og-anunoby,8,31.0682
-2026-12-21-nyk-at-cle,2026-12-22T00:00:00.000Z,C,-14.5027,29,41.7589,28,cavaliers,CLE,Cavaliers,knicks,NYK,Knicks,Evan Mobley,evan-mobley,4,33.6528
+2026-12-28-gsw-at-phx,2026-12-29T02:00:00.000Z,F,23.1907,1,90.9297,32,suns,PHX,Suns,warriors,GSW,Warriors,Miles Bridges,miles-bridges,22,30.5242
+2026-12-28-nop-at-tor,2026-12-29T00:30:00.000Z,C,20.2091,1,58.9318,33,raptors,TOR,Raptors,pelicans,NOP,Pelicans,Jakob Poeltl,jakob-poeltl,19,25.1154
+2026-12-28-min-at-den,2026-12-29T03:30:00.000Z,F,16.433,2,85.9417,30,timberwolves,MIN,Timberwolves,nuggets,DEN,Nuggets,Jaden McDaniels,jaden-mcdaniels,3,35
+2026-12-28-cle-at-bos,2026-12-29T01:00:00.000Z,C,15.8861,2,56.8125,32,celtics,BOS,Celtics,cavaliers,CLE,Cavaliers,Neemias Queta,neemias-queta,88,26.3304
+2026-12-28-cle-at-bos,2026-12-29T01:00:00.000Z,G,6.5234,5,116.0859,32,celtics,BOS,Celtics,cavaliers,CLE,Cavaliers,Derrick White,derrick-white,9,29.9397
+2026-12-28-gsw-at-phx,2026-12-29T02:00:00.000Z,C,5.2142,9,51.5806,31,warriors,GSW,Warriors,suns,PHX,Suns,Charles Bassey,charles-bassey,28,20.7417
+2026-12-28-nop-at-tor,2026-12-29T00:30:00.000Z,C,4.0298,10,51,31,pelicans,NOP,Pelicans,raptors,TOR,Raptors,Derik Queen,derik-queen,22,25.9394
+2026-12-28-nop-at-tor,2026-12-29T00:30:00.000Z,G,2.6558,11,111.8712,33,raptors,TOR,Raptors,pelicans,NOP,Pelicans,Immanuel Quickley,immanuel-quickley,5,35.2857
+2026-12-28-cle-at-bos,2026-12-29T01:00:00.000Z,F,2.4834,12,75.6452,31,cavaliers,CLE,Cavaliers,celtics,BOS,Celtics,Mario Hezonja,mario-hezonja,33,17.125
+2026-12-28-min-at-den,2026-12-29T03:30:00.000Z,G,1.8077,13,110.947,33,nuggets,DEN,Nuggets,timberwolves,MIN,Timberwolves,Jamal Murray,jamal-murray,27,45.4052
+2026-12-28-nop-at-tor,2026-12-29T00:30:00.000Z,G,0.5836,16,109.6129,31,pelicans,NOP,Pelicans,raptors,TOR,Raptors,Jeremiah Fears,jeremiah-fears,0,31.3864
+2026-12-28-nop-at-tor,2026-12-29T00:30:00.000Z,F,0.193,14,73.9545,33,raptors,TOR,Raptors,pelicans,NOP,Pelicans,RJ Barrett,rj-barrett,9,34.7159
+2026-12-28-gsw-at-phx,2026-12-29T02:00:00.000Z,F,-0.4338,15,73.4919,31,warriors,GSW,Warriors,suns,PHX,Suns,Yaxel Lendeborg,yaxel-lendeborg,1,36.9219
+2026-12-28-cle-at-bos,2026-12-29T01:00:00.000Z,C,-0.6091,14,48.7258,31,cavaliers,CLE,Cavaliers,celtics,BOS,Celtics,Evan Mobley,evan-mobley,4,34.25
+2026-12-28-min-at-den,2026-12-29T03:30:00.000Z,C,-2.2287,18,47.9318,33,nuggets,DEN,Nuggets,timberwolves,MIN,Timberwolves,Nikola Jokic,nikola-jokic,15,52.9667
+2026-12-28-gsw-at-phx,2026-12-29T02:00:00.000Z,G,-2.6725,19,106.0645,31,warriors,GSW,Warriors,suns,PHX,Suns,Brandin Podziemski,brandin-podziemski,2,32.4
+2026-12-28-min-at-den,2026-12-29T03:30:00.000Z,G,-4.697,22,103.8583,30,timberwolves,MIN,Timberwolves,nuggets,DEN,Nuggets,LaMelo Ball,lamelo-ball,1,37.2019
+2026-12-28-gsw-at-phx,2026-12-29T02:00:00.000Z,G,-5.8646,27,102.5859,32,suns,PHX,Suns,warriors,GSW,Warriors,Devin Booker,devin-booker,15,40.2903
+2026-12-28-min-at-den,2026-12-29T03:30:00.000Z,C,-6.5432,24,45.8167,30,timberwolves,MIN,Timberwolves,nuggets,DEN,Nuggets,Rudy Gobert,rudy-gobert,27,28.8871
+2026-12-28-min-at-den,2026-12-29T03:30:00.000Z,F,-9.619,26,66.7121,33,nuggets,DEN,Nuggets,timberwolves,MIN,Timberwolves,Derrick Jones Jr.,derrick-jones-jr,5,24
+2026-12-28-gsw-at-phx,2026-12-29T02:00:00.000Z,C,-10.5675,28,43.8438,32,suns,PHX,Suns,warriors,GSW,Warriors,Khaman Maluach,khaman-maluach,10,19.2742
+2026-12-28-nop-at-tor,2026-12-29T00:30:00.000Z,F,-11.2393,29,65.5161,31,pelicans,NOP,Pelicans,raptors,TOR,Raptors,Zion Williamson,zion-williamson,1,38.0776
+2026-12-28-cle-at-bos,2026-12-29T01:00:00.000Z,F,-12.0973,30,64.8828,32,celtics,BOS,Celtics,cavaliers,CLE,Cavaliers,Jayson Tatum,jayson-tatum,0,50.2589
+2026-12-28-cle-at-bos,2026-12-29T01:00:00.000Z,G,-15.8745,30,91.6774,31,cavaliers,CLE,Cavaliers,celtics,BOS,Celtics,Donovan Mitchell,donovan-mitchell,45,42.2339

@@ -1,14 +1,15 @@
 seasons,player_id,player,player_slug,team,games,attempts,made,made_pct,threes_attempted,threes_made
 "2025-26,2026-27",1630578,Alperen Sengun,alperen-sengun,rockets,7,13,5,0.3846,1,0
+"2025-26,2026-27",1641718,Keyonte George,keyonte-george,jazz,11,13,4,0.3077,8,3
 "2025-26,2026-27",201142,Kevin Durant,kevin-durant,rockets,11,13,3,0.2308,6,2
 "2025-26,2026-27",1631094,Paolo Banchero,paolo-banchero,magic,10,13,3,0.2308,5,1
 "2025-26,2026-27",203999,Nikola Jokic,nikola-jokic,nuggets,11,13,2,0.1538,4,0
-"2025-26,2026-27",1641718,Keyonte George,keyonte-george,jazz,10,12,4,0.3333,7,3
 "2025-26,2026-27",1630178,Tyrese Maxey,tyrese-maxey,76ers,9,10,3,0.3,4,1
 "2025-26,2026-27",1630162,Anthony Edwards,anthony-edwards,timberwolves,7,9,3,0.3333,4,1
 "2025-26,2026-27",203944,Julius Randle,julius-randle,timberwolves,6,8,4,0.5,2,0
 "2025-26,2026-27",201935,James Harden,james-harden,clippers,7,8,1,0.125,5,0
 "2025-26,2026-27",1628378,Donovan Mitchell,donovan-mitchell,cavaliers,5,8,1,0.125,6,1
+"2025-26,2026-27",1630163,LaMelo Ball,lamelo-ball,timberwolves,6,8,1,0.125,4,0
 "2025-26,2026-27",1627783,Pascal Siakam,pascal-siakam,pacers,6,7,5,0.7143,2,1
 "2025-26,2026-27",1628983,Shai Gilgeous-Alexander,shai-gilgeous-alexander,thunder,5,7,3,0.4286,2,1
 "2025-26,2026-27",203507,Giannis Antetokounmpo,giannis-antetokounmpo,bucks,5,7,2,0.2857,0,0
@@ -16,17 +17,16 @@ seasons,player_id,player,player_slug,team,games,attempts,made,made_pct,threes_at
 "2025-26,2026-27",1629627,Zion Williamson,zion-williamson,pelicans,6,7,1,0.1429,3,0
 "2025-26,2026-27",202696,Nikola Vucevic,nikola-vucevic,bulls,6,6,3,0.5,4,2
 "2025-26,2026-27",1627742,Brandon Ingram,brandon-ingram,raptors,6,6,2,0.3333,2,0
+"2025-26,2026-27",1629638,Nickeil Alexander-Walker,nickeil-alexander-walker,hawks,6,6,2,0.3333,4,0
 "2025-26,2026-27",1630174,Aaron Nesmith,aaron-nesmith,pacers,6,6,2,0.3333,3,0
 "2025-26,2026-27",1642843,Cooper Flagg,cooper-flagg,mavericks,6,6,2,0.3333,0,0
 "2025-26,2026-27",1626164,Devin Booker,devin-booker,suns,6,6,1,0.1667,5,1
 "2025-26,2026-27",1629008,Michael Porter Jr.,michael-porter-jr,nets,4,6,1,0.1667,5,0
-"2025-26,2026-27",1630163,LaMelo Ball,lamelo-ball,timberwolves,5,6,1,0.1667,4,0
 "2025-26,2026-27",1630595,Cade Cunningham,cade-cunningham,pistons,6,6,1,0.1667,5,1
 "2025-26,2026-27",202695,Kawhi Leonard,kawhi-leonard,clippers,5,5,4,0.8,1,0
 "2025-26,2026-27",1628976,Wendell Carter Jr.,wendell-carter-jr,magic,4,5,3,0.6,0,0
 "2025-26,2026-27",201942,DeMar DeRozan,demar-derozan,kings,4,5,2,0.4,2,1
 "2025-26,2026-27",1629027,Trae Young,trae-young,wizards,3,5,2,0.4,1,1
-"2025-26,2026-27",1629638,Nickeil Alexander-Walker,nickeil-alexander-walker,hawks,5,5,2,0.4,3,0
 "2025-26,2026-27",1629656,Quentin Grimes,quentin-grimes,76ers,4,5,2,0.4,5,2
 "2025-26,2026-27",1630559,Austin Reaves,austin-reaves,lakers,4,5,2,0.4,2,0
 "2025-26,2026-27",1641705,Victor Wembanyama,victor-wembanyama,spurs,5,5,2,0.4,0,0
@@ -40,6 +40,7 @@ seasons,player_id,player,player_slug,team,games,attempts,made,made_pct,threes_at
 "2025-26,2026-27",1626181,Norman Powell,norman-powell,bulls,5,5,0,0,1,0
 "2025-26,2026-27",1628368,De'Aaron Fox,deaaron-fox,spurs,5,5,0,0,2,0
 "2025-26,2026-27",1630530,Trey Murphy III,trey-murphy-iii,pelicans,4,5,0,0,4,0
+"2025-26,2026-27",1628369,Jayson Tatum,jayson-tatum,celtics,4,4,3,0.75,1,1
 "2025-26,2026-27",1630567,Scottie Barnes,scottie-barnes,raptors,3,4,3,0.75,2,1
 "2025-26,2026-27",1641708,Amen Thompson,amen-thompson,rockets,4,4,3,0.75,0,0
 "2025-26,2026-27",1627759,Jaylen Brown,jaylen-brown,celtics,4,4,2,0.5,1,0
@@ -52,6 +53,8 @@ seasons,player_id,player,player_slug,team,games,attempts,made,made_pct,threes_at
 "2025-26,2026-27",1628374,Lauri Markkanen,lauri-markkanen,jazz,4,4,1,0.25,0,0
 "2025-26,2026-27",1628415,Dillon Brooks,dillon-brooks,suns,4,4,1,0.25,4,1
 "2025-26,2026-27",1628989,Kevin Huerter,kevin-huerter,bulls,4,4,1,0.25,3,1
+"2025-26,2026-27",1630166,Deni Avdija,deni-avdija,trail-blazers,4,4,1,0.25,3,0
+"2025-26,2026-27",1630180,Saddiq Bey,saddiq-bey,pelicans,4,4,1,0.25,3,0
 "2025-26,2026-27",1631097,Bennedict Mathurin,bennedict-mathurin,pacers,4,4,1,0.25,3,0
 "2025-26,2026-27",1631221,Collin Gillespie,collin-gillespie,suns,4,4,1,0.25,3,0
 "2025-26,2026-27",1631105,Jalen Duren,jalen-duren,pistons,3,4,0,0,0,0
@@ -59,7 +62,6 @@ seasons,player_id,player,player_slug,team,games,attempts,made,made_pct,threes_at
 "2025-26,2026-27",1642273,Kyshawn George,kyshawn-george,wizards,4,4,0,0,2,0
 "2025-26,2026-27",1642845,VJ Edgecombe,vj-edgecombe,76ers,3,3,3,1,2,2
 "2025-26,2026-27",203924,Jerami Grant,jerami-grant,trail-blazers,3,3,2,0.6667,2,1
-"2025-26,2026-27",1628369,Jayson Tatum,jayson-tatum,celtics,3,3,2,0.6667,1,1
 "2025-26,2026-27",1630200,Tre Jones,tre-jones,bulls,3,3,2,0.6667,0,0
 "2025-26,2026-27",1630217,Desmond Bane,desmond-bane,magic,3,3,2,0.6667,1,1
 "2025-26,2026-27",1630611,Gui Santos,gui-santos,warriors,3,3,2,0.6667,1,0
@@ -71,8 +73,6 @@ seasons,player_id,player,player_slug,team,games,attempts,made,made_pct,threes_at
 "2025-26,2026-27",1627750,Jamal Murray,jamal-murray,nuggets,2,3,1,0.3333,1,0
 "2025-26,2026-27",1629029,Luka Doncic,luka-doncic,lakers,2,3,1,0.3333,1,0
 "2025-26,2026-27",1629130,Duncan Robinson,duncan-robinson,pistons,3,3,1,0.3333,2,0
-"2025-26,2026-27",1630166,Deni Avdija,deni-avdija,trail-blazers,3,3,1,0.3333,2,0
-"2025-26,2026-27",1630180,Saddiq Bey,saddiq-bey,pelicans,3,3,1,0.3333,2,0
 "2025-26,2026-27",1630183,Jaden McDaniels,jaden-mcdaniels,timberwolves,3,3,1,0.3333,1,0
 "2025-26,2026-27",1630224,Jalen Green,jalen-green,suns,3,3,1,0.3333,2,1
 "2025-26,2026-27",1630581,Josh Giddey,josh-giddey,bulls,2,3,1,0.3333,0,0
@@ -83,6 +83,7 @@ seasons,player_id,player,player_slug,team,games,attempts,made,made_pct,threes_at
 "2025-26,2026-27",1627936,Alex Caruso,alex-caruso,thunder,3,3,0,0,2,0
 "2025-26,2026-27",1628960,Grayson Allen,grayson-allen,suns,3,3,0,0,2,0
 "2025-26,2026-27",1630241,Sam Merrill,sam-merrill,cavaliers,2,3,0,0,3,0
+"2025-26,2026-27",1630245,Ayo Dosunmu,ayo-dosunmu,timberwolves,3,3,0,0,0,0
 "2025-26,2026-27",1642263,Reed Sheppard,reed-sheppard,rockets,2,3,0,0,3,0
 "2025-26,2026-27",1642852,Derik Queen,derik-queen,pelicans,3,3,0,0,1,0
 "2025-26,2026-27",201572,Brook Lopez,brook-lopez,clippers,2,2,1,0.5,2,1
@@ -115,7 +116,6 @@ seasons,player_id,player,player_slug,team,games,attempts,made,made_pct,threes_at
 "2025-26,2026-27",1630168,Onyeka Okongwu,onyeka-okongwu,hawks,2,2,0,0,2,0
 "2025-26,2026-27",1630198,Isaiah Joe,isaiah-joe,thunder,2,2,0,0,2,0
 "2025-26,2026-27",1630230,Naji Marshall,naji-marshall,mavericks,2,2,0,0,2,0
-"2025-26,2026-27",1630245,Ayo Dosunmu,ayo-dosunmu,timberwolves,2,2,0,0,0,0
 "2025-26,2026-27",1630540,Miles McBride,miles-mcbride,knicks,1,2,0,0,0,0
 "2025-26,2026-27",1630552,Jalen Johnson,jalen-johnson,hawks,2,2,0,0,0,0
 "2025-26,2026-27",1630558,Davion Mitchell,davion-mitchell,heat,2,2,0,0,1,0
