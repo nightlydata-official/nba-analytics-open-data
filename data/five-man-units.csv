@@ -1,95 +1,98 @@
 season,team,lineup_id,player_1,player_2,player_3,player_4,player_5,games,minutes,possessions,net_rating,possessions_no_garbage,net_rating_no_garbage,close_possessions,close_net_rating,rank,rank_no_garbage
 2026-27,trail-blazers,201950-203081-1630166-1641739-1642270,Jrue Holiday,Damian Lillard,Deni Avdija,Toumani Camara,Donovan Clingan,14,57.4,226,49.56,196,57.14,102,76.47,1,1
 2026-27,spurs,1628368-1630170-1641705-1642264-1642844,De'Aaron Fox,Devin Vassell,Victor Wembanyama,Stephon Castle,Dylan Harper,15,139.31,595,41.34,580,40.69,309,48.54,2,2
-2026-27,cavaliers,201935-1628378-1628386-1630241-1630596,James Harden,Donovan Mitchell,Jarrett Allen,Sam Merrill,Evan Mobley,9,105.05,423,36.41,387,40.31,195,31.79,3,3
-2026-27,nuggets,203932-203999-1627750-1631128-1642350,Aaron Gordon,Nikola Jokic,Jamal Murray,Christian Braun,Trevon Brazile,9,49.75,215,36.28,215,36.28,78,51.28,4,4
-2026-27,grizzlies,203924-1631200-1641744-1642285-1642907,Jerami Grant,Kris Murray,Zach Edey,Cam Spencer,Cedric Coward,7,48.58,202,33.66,177,36.16,55,,6,5
-2026-27,lakers,1629656-1629680-1630559-1631117-1631222,Quentin Grimes,Matisse Thybulle,Austin Reaves,Walker Kessler,Jake LaRavia,12,103.58,411,31.14,374,35.83,232,54.31,7,6
-2026-27,lakers,1629029-1629656-1630559-1631117-1631222,Luka Doncic,Quentin Grimes,Austin Reaves,Walker Kessler,Jake LaRavia,15,51.28,202,33.66,172,33.72,44,,5,7
-2026-27,cavaliers,201935-1628378-1628386-1630241-1631212,James Harden,Donovan Mitchell,Jarrett Allen,Sam Merrill,Peyton Watson,10,60.02,242,15.7,185,31.35,80,10,22,8
+2026-27,cavaliers,201935-1628378-1628386-1630241-1631212,James Harden,Donovan Mitchell,Jarrett Allen,Sam Merrill,Peyton Watson,11,61.55,247,20.24,188,37.23,80,10,17,3
+2026-27,nuggets,203932-203999-1627750-1631128-1642350,Aaron Gordon,Nikola Jokic,Jamal Murray,Christian Braun,Trevon Brazile,9,49.75,215,36.28,215,36.28,78,51.28,3,4
+2026-27,grizzlies,203924-1631200-1641744-1642285-1642907,Jerami Grant,Kris Murray,Zach Edey,Cam Spencer,Cedric Coward,7,48.58,202,33.66,177,36.16,55,,5,5
+2026-27,lakers,1629656-1629680-1630559-1631117-1631222,Quentin Grimes,Matisse Thybulle,Austin Reaves,Walker Kessler,Jake LaRavia,12,103.58,411,31.14,374,35.83,232,54.31,6,6
+2026-27,cavaliers,201935-1628378-1628386-1630241-1630596,James Harden,Donovan Mitchell,Jarrett Allen,Sam Merrill,Evan Mobley,10,116.3,472,30.93,436,33.94,229,13.97,7,7
+2026-27,lakers,1629029-1629656-1630559-1631117-1631222,Luka Doncic,Quentin Grimes,Austin Reaves,Walker Kessler,Jake LaRavia,15,51.28,202,33.66,172,33.72,44,,4,8
 2026-27,pistons,1628381-1628989-1630198-1641709-1642450,John Collins,Kevin Huerter,Isaiah Joe,Ausar Thompson,Daniss Jenkins,12,61.07,242,21.49,201,29.85,58,,14,9
-2026-27,kings,1627734-1629631-1631099-1643411-1643567,Domantas Sabonis,De'Andre Hunter,Keegan Murray,Darius Acuff Jr.,Emanuel Sharp,7,48.74,206,19.42,179,25.7,96,10.42,18,10
-2026-27,celtics,202331-1628369-1628401-1629011-1641775,Paul George,Jayson Tatum,Derrick White,Mitchell Robinson,Jordan Walsh,13,68.99,275,25.45,275,25.45,166,10.84,9,11
+2026-27,celtics,202331-1628369-1628401-1629011-1641775,Paul George,Jayson Tatum,Derrick White,Mitchell Robinson,Jordan Walsh,14,72.46,291,27.49,291,27.49,173,17.34,8,10
+2026-27,kings,1627734-1629631-1631099-1643411-1643567,Domantas Sabonis,De'Andre Hunter,Keegan Murray,Darius Acuff Jr.,Emanuel Sharp,7,48.74,206,19.42,179,25.7,96,10.42,19,11
 2026-27,hawks,1629652-1630557-1630598-1630700-1643544,Luguentz Dort,Corey Kispert,Aaron Wiggins,Dyson Daniels,Zuby Ejiofor,9,66.98,278,21.58,269,25.28,113,24.78,13,12
-2026-27,celtics,202331-1628369-1628401-1629674-1641775,Paul George,Jayson Tatum,Derrick White,Neemias Queta,Jordan Walsh,14,100.23,415,24.58,415,24.58,194,48.45,10,13
-2026-27,magic,202696-1628976-1630217-1630591-1641783,Nikola Vucevic,Wendell Carter Jr.,Desmond Bane,Jalen Suggs,Tristan da Silva,11,58.87,234,23.93,234,23.93,133,6.02,11,14
+2026-27,magic,202696-1628976-1630217-1630591-1641783,Nikola Vucevic,Wendell Carter Jr.,Desmond Bane,Jalen Suggs,Tristan da Silva,11,58.87,234,23.93,234,23.93,133,6.02,10,13
+2026-27,celtics,202331-1628369-1628401-1629674-1641775,Paul George,Jayson Tatum,Derrick White,Neemias Queta,Jordan Walsh,15,105.93,440,23.18,440,23.18,216,49.07,11,14
 2026-27,knicks,1626157-1628384-1628969-1628973-1629013,Karl-Anthony Towns,OG Anunoby,Mikal Bridges,Jalen Brunson,Landry Shamet,14,97.32,390,22.05,381,23.1,174,34.48,12,15
-2026-27,timberwolves,203497-1630162-1630163-1630183-1630228,Rudy Gobert,Anthony Edwards,LaMelo Ball,Jaden McDaniels,Jonathan Kuminga,4,55.9,241,25.73,227,22.03,110,36.36,8,16
-2026-27,lakers,1629029-1629680-1630533-1630559-1631117,Luka Doncic,Matisse Thybulle,Ziaire Williams,Austin Reaves,Walker Kessler,7,64,268,20.15,264,21.21,175,43.43,17,17
+2026-27,timberwolves,203497-1630162-1630163-1630183-1630228,Rudy Gobert,Anthony Edwards,LaMelo Ball,Jaden McDaniels,Jonathan Kuminga,4,55.9,241,25.73,227,22.03,110,36.36,9,16
+2026-27,lakers,1629029-1629680-1630533-1630559-1631117,Luka Doncic,Matisse Thybulle,Ziaire Williams,Austin Reaves,Walker Kessler,7,64,268,20.15,264,21.21,175,43.43,18,17
 2026-27,warriors,201939-203110-1630611-1641764-1642865,Stephen Curry,Draymond Green,Gui Santos,Brandin Podziemski,Yaxel Lendeborg,10,74.18,318,20.75,318,20.75,205,42.93,15,18
 2026-27,mavericks,202681-1628997-1629023-1629655-1642843,Kyrie Irving,Caleb Martin,P.J. Washington,Daniel Gafford,Cooper Flagg,8,72.02,304,20.39,304,20.39,171,17.54,16,19
-2026-27,lakers,1629029-1629680-1630559-1631117-1631222,Luka Doncic,Matisse Thybulle,Austin Reaves,Walker Kessler,Jake LaRavia,15,155.33,623,16.69,623,16.69,356,18.54,19,20
-2026-27,grizzlies,1629660-1641744-1642377-1642907-1643409,Ty Jerome,Zach Edey,Jaylen Wells,Cedric Coward,Cameron Boozer,8,97.78,410,16.59,390,16.41,273,2.2,20,21
-2026-27,magic,1628976-1630217-1630532-1641710-1641783,Wendell Carter Jr.,Desmond Bane,Franz Wagner,Anthony Black,Tristan da Silva,14,62.79,260,15.38,209,16.27,96,39.58,24,22
-2026-27,thunder,1628392-1628983-1629026-1642272-1642349,Isaiah Hartenstein,Shai Gilgeous-Alexander,Kenrich Williams,Jared McCain,Ajay Mitchell,12,69.53,283,16.25,283,16.25,153,-2.61,21,23
-2026-27,suns,1626164-1628415-1628970-1631221-1642863,Devin Booker,Dillon Brooks,Miles Bridges,Collin Gillespie,Khaman Maluach,10,79.49,315,15.24,297,15.49,145,2.76,25,24
-2026-27,76ers,2544-203954-1630178-1631230-1642845,LeBron James,Joel Embiid,Tyrese Maxey,Dominick Barlow,VJ Edgecombe,5,66.79,272,14.71,272,14.71,112,28.57,26,25
-2026-27,nuggets,203932-203999-1627750-1629661-1631128,Aaron Gordon,Nikola Jokic,Jamal Murray,Cameron Johnson,Christian Braun,20,376.3,1571,12.86,1479,14.6,841,21.88,30,26
-2026-27,rockets,201142-1627832-1630578-1631095-1641708,Kevin Durant,Fred VanVleet,Alperen Sengun,Jabari Smith Jr.,Amen Thompson,21,282.1,1125,15.47,1084,13.84,699,23.46,23,27
-2026-27,suns,1626164-1630692-1631221-1642346-1642863,Devin Booker,Jordan Goodwin,Collin Gillespie,Ryan Dunn,Khaman Maluach,11,51.19,208,13.46,208,13.46,99,64.65,27,28
-2026-27,jazz,1628964-1630182-1641718-1642846-1643408,Mo Bamba,Josh Green,Keyonte George,Ace Bailey,Darryn Peterson,8,63.59,244,13.11,244,13.11,172,9.3,28,29
-2026-27,lakers,1629020-1629029-1629656-1630533-1630572,Jarred Vanderbilt,Luka Doncic,Quentin Grimes,Ziaire Williams,Sandro Mamukelashvili,12,53.42,214,13.08,214,13.08,83,19.28,29,30
-2026-27,knicks,1626157-1628404-1628969-1628973-1629013,Karl-Anthony Towns,Josh Hart,Mikal Bridges,Jalen Brunson,Landry Shamet,9,72.36,287,11.85,285,11.23,148,-27.03,31,31
-2026-27,nets,203944-1629008-1630549-1642874-1643414,Julius Randle,Michael Porter Jr.,Day'Ron Sharpe,Danny Wolf,Mikel Brown Jr.,10,115.48,467,10.28,449,10.69,262,10.69,34,32
-2026-27,raptors,1627751-1630193-1630567-1642266-1643512,Jakob Poeltl,Immanuel Quickley,Scottie Barnes,Ja'Kobe Walter,Allen Graves,12,93.51,366,10.38,366,10.38,246,34.96,33,33
-2026-27,wizards,203076-1629027-1642259-1642273-1643407,Anthony Davis,Trae Young,Alex Sarr,Kyshawn George,AJ Dybantsa,19,234.06,945,9.31,922,9.98,541,19.96,36,34
-2026-27,hawks,1629638-1630168-1630552-1630598-1630700,Nickeil Alexander-Walker,Onyeka Okongwu,Jalen Johnson,Aaron Wiggins,Dyson Daniels,11,87.31,363,11.57,303,9.24,142,12.68,32,35
-2026-27,hawks,1629111-1629638-1629652-1630598-1643412,Jock Landale,Nickeil Alexander-Walker,Luguentz Dort,Aaron Wiggins,Kingston Flemings,8,61.9,277,7.94,265,9.06,95,-8.42,41,36
-2026-27,nuggets,203999-1627750-1629060-1629661-1631128,Nikola Jokic,Jamal Murray,Rui Hachimura,Cameron Johnson,Christian Braun,3,49.34,205,8.78,205,8.78,97,-18.56,38,37
-2026-27,heat,202691-203507-1628389-1630558-1641796,Klay Thompson,Giannis Antetokounmpo,Bam Adebayo,Davion Mitchell,Pelle Larsson,20,270.88,1115,9.15,1073,8.76,572,22.73,37,38
-2026-27,pacers,1626162-1627783-1627826-1629614-1630174,Kelly Oubre Jr.,Pascal Siakam,Ivica Zubac,Andrew Nembhard,Aaron Nesmith,14,147.15,611,7.86,577,8.32,289,4.84,42,39
-2026-27,hawks,203468-1629638-1630168-1630552-1630700,CJ McCollum,Nickeil Alexander-Walker,Onyeka Okongwu,Jalen Johnson,Dyson Daniels,11,144.41,604,8.28,577,7.97,270,5.19,39,40
-2026-27,grizzlies,1631200-1641744-1642285-1642377-1642907,Kris Murray,Zach Edey,Cam Spencer,Jaylen Wells,Cedric Coward,9,80.88,317,8.2,309,7.77,179,33.52,40,41
-2026-27,jazz,1629637-1630182-1641718-1642846-1643408,Jaxson Hayes,Josh Green,Keyonte George,Ace Bailey,Darryn Peterson,9,67.18,271,6.64,271,6.64,221,-1.81,43,42
-2026-27,magic,1628976-1629048-1630217-1630532-1630591,Wendell Carter Jr.,Goga Bitadze,Desmond Bane,Franz Wagner,Jalen Suggs,6,52.18,212,9.43,203,5.91,142,4.23,35,43
-2026-27,wizards,203076-1629027-1641731-1642259-1642273,Anthony Davis,Trae Young,Bilal Coulibaly,Alex Sarr,Kyshawn George,6,49.91,224,0,204,4.9,132,-31.82,58,44
-2026-27,trail-blazers,1629630-1630166-1631321-1641739-1642270,Ja Morant,Deni Avdija,Sidy Cissoko,Toumani Camara,Donovan Clingan,7,52.4,211,3.79,208,4.81,129,-9.3,47,45
-2026-27,timberwolves,203497-1630183-1630228-1630245-1630545,Rudy Gobert,Jaden McDaniels,Jonathan Kuminga,Ayo Dosunmu,Terrence Shannon Jr,8,54.43,217,-2.76,212,4.72,148,4.05,67,46
-2026-27,clippers,201572-1627742-1627884-1629060-1629636,Brook Lopez,Brandon Ingram,Derrick Jones Jr.,Rui Hachimura,Darius Garland,9,130.28,523,3.82,523,3.82,252,-1.59,46,47
-2026-27,timberwolves,203497-1630163-1630183-1630228-1630245,Rudy Gobert,LaMelo Ball,Jaden McDaniels,Jonathan Kuminga,Ayo Dosunmu,22,279.36,1157,0.69,1114,3.59,645,1.55,55,48
-2026-27,nets,203944-1630530-1630549-1642874-1643414,Julius Randle,Trey Murphy III,Day'Ron Sharpe,Danny Wolf,Mikel Brown Jr.,6,77.32,293,5.46,287,3.48,191,15.71,45,49
-2026-27,spurs,1628436-1630170-1630577-1642264-1642844,Luke Kornet,Devin Vassell,Julian Champagnie,Stephon Castle,Dylan Harper,17,54.23,221,2.71,212,2.83,87,2.3,50,50
-2026-27,spurs,1628368-1630170-1630577-1641705-1642264,De'Aaron Fox,Devin Vassell,Julian Champagnie,Victor Wembanyama,Stephon Castle,9,55.66,229,6.11,217,2.76,117,-18.8,44,51
-2026-27,bucks,1626167-1628398-1629639-1631170-1643415,Myles Turner,Kyle Kuzma,Tyler Herro,Jaime Jaquez Jr.,Brayden Burries,9,59.6,248,2.42,248,2.42,92,-4.35,52,52
-2026-27,pelicans,1629627-1630180-1630529-1642274-1642847,Zion Williamson,Saddiq Bey,Herbert Jones,Yves Missi,Jeremiah Fears,5,55.84,223,3.59,213,1.88,102,3.92,48,53
-2026-27,spurs,1630170-1630577-1641705-1642264-1642844,Devin Vassell,Julian Champagnie,Victor Wembanyama,Stephon Castle,Dylan Harper,21,108.64,425,2.35,416,1.44,243,-4.12,53,54
-2026-27,bulls,1626181-1629651-1630171-1630581-1641824,Norman Powell,Nic Claxton,Isaac Okoro,Josh Giddey,Matas Buzelis,9,88.83,376,1.06,376,1.06,192,-16.67,54,55
-2026-27,bulls,1626181-1630171-1630188-1630581-1641824,Norman Powell,Isaac Okoro,Jalen Smith,Josh Giddey,Matas Buzelis,9,106.42,443,2.71,429,0.93,268,2.99,51,56
-2026-27,76ers,2544-203954-1627759-1630178-1642845,LeBron James,Joel Embiid,Jaylen Brown,Tyrese Maxey,VJ Edgecombe,8,119.89,536,-2.61,513,0.39,306,-5.88,64,57
-2026-27,magic,1628976-1630217-1630532-1630591-1641710,Wendell Carter Jr.,Desmond Bane,Franz Wagner,Jalen Suggs,Anthony Black,8,60.73,247,3.24,239,0,120,16.67,49,58
-2026-27,76ers,2544-203484-203954-1630178-1642845,LeBron James,Kentavious Caldwell-Pope,Joel Embiid,Tyrese Maxey,VJ Edgecombe,10,60.9,263,-8.37,245,0,87,-25.29,73,59
-2026-27,raptors,1629628-1630193-1630567-1642266-1642867,RJ Barrett,Immanuel Quickley,Scottie Barnes,Ja'Kobe Walter,Collin Murray-Boyles,9,79.18,315,-0.63,312,0,191,-4.19,60,60
-2026-27,hornets,1628960-1629632-1629675-1631217-1641706,Grayson Allen,Coby White,Naz Reid,Moussa Diabate,Brandon Miller,9,106.08,409,-1.96,406,-0.49,251,-10.36,63,61
-2026-27,suns,1626164-1628415-1628970-1630224-1642863,Devin Booker,Dillon Brooks,Miles Bridges,Jalen Green,Khaman Maluach,13,84.4,335,-1.79,335,-1.79,143,15.38,62,62
-2026-27,hawks,1629638-1629652-1630168-1630700-1643412,Nickeil Alexander-Walker,Luguentz Dort,Onyeka Okongwu,Dyson Daniels,Kingston Flemings,11,142.28,571,0,558,-2.15,278,4.32,56,63
-2026-27,trail-blazers,1629630-1630166-1641739-1642270-1643257,Ja Morant,Deni Avdija,Toumani Camara,Donovan Clingan,Jayson Kent,8,74.72,294,-2.72,294,-2.72,148,-12.16,66,64
-2026-27,knicks,1626157-1628384-1628404-1628969-1628973,Karl-Anthony Towns,OG Anunoby,Josh Hart,Mikal Bridges,Jalen Brunson,19,226.64,915,-2.62,878,-3.19,539,-8.91,65,65
-2026-27,pelicans,1629008-1629627-1630224-1642274-1642847,Michael Porter Jr.,Zion Williamson,Jalen Green,Yves Missi,Jeremiah Fears,7,85.92,359,-3.34,359,-3.34,219,-21.92,68,66
-2026-27,clippers,1627739-1627884-1629060-1629636-1630543,Kris Dunn,Derrick Jones Jr.,Rui Hachimura,Darius Garland,Isaiah Jackson,9,83.74,356,-0.56,348,-3.45,245,1.63,59,67
-2026-27,bucks,1626167-1628398-1629639-1631157-1631170,Myles Turner,Kyle Kuzma,Tyler Herro,Ryan Rollins,Jaime Jaquez Jr.,11,124.43,540,-0.74,524,-4.2,375,0,61,68
-2026-27,rockets,201142-1627832-1630578-1631106-1641708,Kevin Durant,Fred VanVleet,Alperen Sengun,Tari Eason,Amen Thompson,15,52.23,206,-9.71,186,-4.3,94,-27.66,74,69
-2026-27,kings,203897-1627734-1629631-1631099-1643411,Zach LaVine,Domantas Sabonis,De'Andre Hunter,Keegan Murray,Darius Acuff Jr.,9,142.79,572,-7.69,538,-5.2,285,-23.86,71,70
-2026-27,heat,203952-1626171-1628389-1630558-1643553,Andrew Wiggins,Bobby Portis Jr.,Bam Adebayo,Davion Mitchell,Ryan Conwell,14,75.15,302,-6.62,301,-5.32,138,23.19,70,71
-2026-27,trail-blazers,203081-1630166-1631321-1641739-1642270,Damian Lillard,Deni Avdija,Sidy Cissoko,Toumani Camara,Donovan Clingan,8,71.16,292,-5.48,292,-5.48,196,-16.33,69,72
-2026-27,nets,203944-1629008-1630549-1631165-1642856,Julius Randle,Michael Porter Jr.,Day'Ron Sharpe,Keon Ellis,Egor Demin,6,52.12,229,0,218,-6.42,116,0,57,73
-2026-27,heat,202691-203507-203952-1628389-1630558,Klay Thompson,Giannis Antetokounmpo,Andrew Wiggins,Bam Adebayo,Davion Mitchell,15,120.82,510,-8.24,504,-9.92,247,-11.34,72,74
-2026-27,pelicans,1629627-1630529-1630530-1642274-1642847,Zion Williamson,Herbert Jones,Trey Murphy III,Yves Missi,Jeremiah Fears,5,51.83,213,-10.33,213,-10.33,168,-13.1,75,75
-2026-27,hornets,1629632-1629675-1631217-1641706-1642883,Coby White,Naz Reid,Moussa Diabate,Brandon Miller,Sion James,9,65.85,270,-11.11,253,-11.86,187,-13.9,76,76
-2026-27,cavaliers,201935-1628378-1628386-1630596-1631212,James Harden,Donovan Mitchell,Jarrett Allen,Evan Mobley,Peyton Watson,10,108.49,448,-14.29,431,-12.06,199,-16.08,80,77
-2026-27,trail-blazers,203081-1630166-1630703-1641739-1642270,Damian Lillard,Deni Avdija,Scoot Henderson,Toumani Camara,Donovan Clingan,7,57.27,240,-12.5,232,-12.07,126,-14.29,78,78
-2026-27,wizards,1629027-1641731-1642259-1642273-1643407,Trae Young,Bilal Coulibaly,Alex Sarr,Kyshawn George,AJ Dybantsa,9,53.21,211,-16.11,208,-12.5,90,-20,83,79
-2026-27,cavaliers,201935-1628378-1628386-1631212-1642281,James Harden,Donovan Mitchell,Jarrett Allen,Peyton Watson,Jaylon Tyson,5,49.05,209,-18.18,193,-13.47,156,-21.79,85,80
-2026-27,clippers,201572-1627739-1627884-1629060-1629636,Brook Lopez,Kris Dunn,Derrick Jones Jr.,Rui Hachimura,Darius Garland,10,115.79,479,-11.69,468,-13.68,266,-9.77,77,81
-2026-27,pistons,1628381-1629130-1630198-1641709-1642450,John Collins,Duncan Robinson,Isaiah Joe,Ausar Thompson,Daniss Jenkins,10,101.1,398,-15.08,386,-15.03,227,-0.88,81,82
-2026-27,bulls,1627741-1630171-1630188-1630581-1641824,Buddy Hield,Isaac Okoro,Jalen Smith,Josh Giddey,Matas Buzelis,9,81.72,331,-15.11,331,-15.11,177,-19.21,82,83
-2026-27,hawks,1629638-1630168-1630552-1630700-1643412,Nickeil Alexander-Walker,Onyeka Okongwu,Jalen Johnson,Dyson Daniels,Kingston Flemings,13,136.19,570,-16.49,558,-17.92,282,-21.28,84,84
-2026-27,bulls,1626181-1630188-1630581-1641824-1643410,Norman Powell,Jalen Smith,Josh Giddey,Matas Buzelis,Caleb Wilson,7,84.3,377,-13.26,367,-17.98,196,-42.86,79,85
-2026-27,hornets,203471-1629675-1631217-1641706-1642883,Dennis Schroder,Naz Reid,Moussa Diabate,Brandon Miller,Sion James,9,66.05,259,-21.62,246,-19.51,143,-9.79,90,86
-2026-27,pistons,1628381-1629130-1630194-1630595-1641709,John Collins,Duncan Robinson,Paul Reed,Cade Cunningham,Ausar Thompson,9,72.54,289,-20.07,289,-20.07,122,-40.98,87,87
-2026-27,suns,1626164-1628415-1628970-1630224-1642345,Devin Booker,Dillon Brooks,Miles Bridges,Jalen Green,Oso Ighodaro,16,167.32,692,-19.65,677,-20.09,415,-24.58,86,88
-2026-27,warriors,203110-1629001-1629646-1641764-1642865,Draymond Green,De'Anthony Melton,Charles Bassey,Brandin Podziemski,Yaxel Lendeborg,6,54.97,224,-20.54,224,-20.54,100,-34,88,89
-2026-27,pacers,1627783-1627826-1629614-1630174-1643552,Pascal Siakam,Ivica Zubac,Andrew Nembhard,Aaron Nesmith,Braden Smith,7,51.79,220,-25.45,220,-25.45,155,-18.06,92,90
-2026-27,kings,203897-1627734-1629631-1630173-1643411,Zach LaVine,Domantas Sabonis,De'Andre Hunter,Precious Achiuwa,Darius Acuff Jr.,14,160.17,675,-20.74,621,-25.76,343,-36.15,89,91
-2026-27,raptors,1627751-1629628-1630193-1630567-1642266,Jakob Poeltl,RJ Barrett,Immanuel Quickley,Scottie Barnes,Ja'Kobe Walter,9,57.43,219,-22.83,215,-26.05,125,-62.4,91,92
-2026-27,clippers,201572-1627884-1629060-1629622-1629636,Brook Lopez,Derrick Jones Jr.,Rui Hachimura,Max Strus,Darius Garland,9,60.31,251,-25.5,236,-26.27,161,-11.18,93,93
-2026-27,jazz,1628374-1629637-1641718-1642846-1643408,Lauri Markkanen,Jaxson Hayes,Keyonte George,Ace Bailey,Darryn Peterson,6,51.13,228,-30.7,228,-30.7,160,-38.75,94,94
+2026-27,pelicans,1630180-1630529-1630570-1631097-1642852,Saddiq Bey,Herbert Jones,Trendon Watford,Bennedict Mathurin,Derik Queen,5,46.81,200,17,200,17,66,75.76,20,20
+2026-27,lakers,1629029-1629680-1630559-1631117-1631222,Luka Doncic,Matisse Thybulle,Austin Reaves,Walker Kessler,Jake LaRavia,15,155.33,623,16.69,623,16.69,356,18.54,21,21
+2026-27,grizzlies,1629660-1641744-1642377-1642907-1643409,Ty Jerome,Zach Edey,Jaylen Wells,Cedric Coward,Cameron Boozer,8,97.78,410,16.59,390,16.41,273,2.2,22,22
+2026-27,magic,1628976-1630217-1630532-1641710-1641783,Wendell Carter Jr.,Desmond Bane,Franz Wagner,Anthony Black,Tristan da Silva,14,62.79,260,15.38,209,16.27,96,39.58,25,23
+2026-27,thunder,1628392-1628983-1629026-1642272-1642349,Isaiah Hartenstein,Shai Gilgeous-Alexander,Kenrich Williams,Jared McCain,Ajay Mitchell,12,69.53,283,16.25,283,16.25,153,-2.61,23,24
+2026-27,suns,1626164-1628415-1628970-1631221-1642863,Devin Booker,Dillon Brooks,Miles Bridges,Collin Gillespie,Khaman Maluach,10,79.49,315,15.24,297,15.49,145,2.76,26,25
+2026-27,76ers,2544-203954-1630178-1631230-1642845,LeBron James,Joel Embiid,Tyrese Maxey,Dominick Barlow,VJ Edgecombe,5,66.79,272,14.71,272,14.71,112,28.57,27,26
+2026-27,nuggets,203932-203999-1627750-1629661-1631128,Aaron Gordon,Nikola Jokic,Jamal Murray,Cameron Johnson,Christian Braun,20,376.3,1571,12.86,1479,14.6,841,21.88,31,27
+2026-27,rockets,201142-1627832-1630578-1631095-1641708,Kevin Durant,Fred VanVleet,Alperen Sengun,Jabari Smith Jr.,Amen Thompson,21,282.1,1125,15.47,1084,13.84,699,23.46,24,28
+2026-27,suns,1626164-1630692-1631221-1642346-1642863,Devin Booker,Jordan Goodwin,Collin Gillespie,Ryan Dunn,Khaman Maluach,11,51.19,208,13.46,208,13.46,99,64.65,28,29
+2026-27,jazz,1628964-1630182-1641718-1642846-1643408,Mo Bamba,Josh Green,Keyonte George,Ace Bailey,Darryn Peterson,8,63.59,244,13.11,244,13.11,172,9.3,29,30
+2026-27,lakers,1629020-1629029-1629656-1630533-1630572,Jarred Vanderbilt,Luka Doncic,Quentin Grimes,Ziaire Williams,Sandro Mamukelashvili,12,53.42,214,13.08,214,13.08,83,19.28,30,31
+2026-27,knicks,1626157-1628404-1628969-1628973-1629013,Karl-Anthony Towns,Josh Hart,Mikal Bridges,Jalen Brunson,Landry Shamet,9,72.36,287,11.85,285,11.23,148,-27.03,32,32
+2026-27,nets,203944-1629008-1630549-1642874-1643414,Julius Randle,Michael Porter Jr.,Day'Ron Sharpe,Danny Wolf,Mikel Brown Jr.,10,115.48,467,10.28,449,10.69,262,10.69,35,33
+2026-27,raptors,1627751-1630193-1630567-1642266-1643512,Jakob Poeltl,Immanuel Quickley,Scottie Barnes,Ja'Kobe Walter,Allen Graves,12,93.51,366,10.38,366,10.38,246,34.96,34,34
+2026-27,celtics,1628369-1629674-1630202-1630573-1631248,Jayson Tatum,Neemias Queta,Payton Pritchard,Sam Hauser,Baylor Scheierman,14,51.03,208,4.81,200,10,102,13.73,48,35
+2026-27,wizards,203076-1629027-1642259-1642273-1643407,Anthony Davis,Trae Young,Alex Sarr,Kyshawn George,AJ Dybantsa,19,234.06,945,9.31,922,9.98,541,19.96,37,36
+2026-27,hawks,1629638-1630168-1630552-1630598-1630700,Nickeil Alexander-Walker,Onyeka Okongwu,Jalen Johnson,Aaron Wiggins,Dyson Daniels,11,87.31,363,11.57,303,9.24,142,12.68,33,37
+2026-27,hawks,1629111-1629638-1629652-1630598-1643412,Jock Landale,Nickeil Alexander-Walker,Luguentz Dort,Aaron Wiggins,Kingston Flemings,8,61.9,277,7.94,265,9.06,95,-8.42,42,38
+2026-27,nuggets,203999-1627750-1629060-1629661-1631128,Nikola Jokic,Jamal Murray,Rui Hachimura,Cameron Johnson,Christian Braun,3,49.34,205,8.78,205,8.78,97,-18.56,39,39
+2026-27,heat,202691-203507-1628389-1630558-1641796,Klay Thompson,Giannis Antetokounmpo,Bam Adebayo,Davion Mitchell,Pelle Larsson,20,270.88,1115,9.15,1073,8.76,572,22.73,38,40
+2026-27,pacers,1626162-1627783-1627826-1629614-1630174,Kelly Oubre Jr.,Pascal Siakam,Ivica Zubac,Andrew Nembhard,Aaron Nesmith,14,147.15,611,7.86,577,8.32,289,4.84,43,41
+2026-27,hawks,203468-1629638-1630168-1630552-1630700,CJ McCollum,Nickeil Alexander-Walker,Onyeka Okongwu,Jalen Johnson,Dyson Daniels,11,144.41,604,8.28,577,7.97,270,5.19,40,42
+2026-27,grizzlies,1631200-1641744-1642285-1642377-1642907,Kris Murray,Zach Edey,Cam Spencer,Jaylen Wells,Cedric Coward,9,80.88,317,8.2,309,7.77,179,33.52,41,43
+2026-27,jazz,1629637-1630182-1641718-1642846-1643408,Jaxson Hayes,Josh Green,Keyonte George,Ace Bailey,Darryn Peterson,9,67.18,271,6.64,271,6.64,221,-1.81,44,44
+2026-27,suns,1626164-1627749-1628970-1642346-1642863,Devin Booker,Dejounte Murray,Miles Bridges,Ryan Dunn,Khaman Maluach,7,71.46,271,0.74,254,6.3,133,9.02,57,45
+2026-27,magic,1628976-1629048-1630217-1630532-1630591,Wendell Carter Jr.,Goga Bitadze,Desmond Bane,Franz Wagner,Jalen Suggs,6,52.18,212,9.43,203,5.91,142,4.23,36,46
+2026-27,wizards,203076-1629027-1641731-1642259-1642273,Anthony Davis,Trae Young,Bilal Coulibaly,Alex Sarr,Kyshawn George,6,49.91,224,0,204,4.9,132,-31.82,61,47
+2026-27,trail-blazers,1629630-1630166-1631321-1641739-1642270,Ja Morant,Deni Avdija,Sidy Cissoko,Toumani Camara,Donovan Clingan,7,52.4,211,3.79,208,4.81,129,-9.3,50,48
+2026-27,timberwolves,203497-1630183-1630228-1630245-1630545,Rudy Gobert,Jaden McDaniels,Jonathan Kuminga,Ayo Dosunmu,Terrence Shannon Jr,8,54.43,217,-2.76,212,4.72,148,4.05,70,49
+2026-27,clippers,201572-1627742-1627884-1629060-1629636,Brook Lopez,Brandon Ingram,Derrick Jones Jr.,Rui Hachimura,Darius Garland,9,130.28,523,3.82,523,3.82,252,-1.59,49,50
+2026-27,pelicans,1629627-1630180-1630529-1642274-1642847,Zion Williamson,Saddiq Bey,Herbert Jones,Yves Missi,Jeremiah Fears,6,56.36,224,5.36,214,3.74,103,7.77,47,51
+2026-27,timberwolves,203497-1630163-1630183-1630228-1630245,Rudy Gobert,LaMelo Ball,Jaden McDaniels,Jonathan Kuminga,Ayo Dosunmu,22,279.36,1157,0.69,1114,3.59,645,1.55,58,52
+2026-27,nets,203944-1630530-1630549-1642874-1643414,Julius Randle,Trey Murphy III,Day'Ron Sharpe,Danny Wolf,Mikel Brown Jr.,6,77.32,293,5.46,287,3.48,191,15.71,46,53
+2026-27,spurs,1628436-1630170-1630577-1642264-1642844,Luke Kornet,Devin Vassell,Julian Champagnie,Stephon Castle,Dylan Harper,17,54.23,221,2.71,212,2.83,87,2.3,52,54
+2026-27,spurs,1628368-1630170-1630577-1641705-1642264,De'Aaron Fox,Devin Vassell,Julian Champagnie,Victor Wembanyama,Stephon Castle,9,55.66,229,6.11,217,2.76,117,-18.8,45,55
+2026-27,bucks,1626167-1628398-1629639-1631170-1643415,Myles Turner,Kyle Kuzma,Tyler Herro,Jaime Jaquez Jr.,Brayden Burries,9,59.6,248,2.42,248,2.42,92,-4.35,54,56
+2026-27,spurs,1630170-1630577-1641705-1642264-1642844,Devin Vassell,Julian Champagnie,Victor Wembanyama,Stephon Castle,Dylan Harper,21,108.64,425,2.35,416,1.44,243,-4.12,55,57
+2026-27,bulls,1626181-1629651-1630171-1630581-1641824,Norman Powell,Nic Claxton,Isaac Okoro,Josh Giddey,Matas Buzelis,9,88.83,376,1.06,376,1.06,192,-16.67,56,58
+2026-27,bulls,1626181-1630171-1630188-1630581-1641824,Norman Powell,Isaac Okoro,Jalen Smith,Josh Giddey,Matas Buzelis,9,106.42,443,2.71,429,0.93,268,2.99,53,59
+2026-27,76ers,2544-203954-1627759-1630178-1642845,LeBron James,Joel Embiid,Jaylen Brown,Tyrese Maxey,VJ Edgecombe,8,119.89,536,-2.61,513,0.39,306,-5.88,67,60
+2026-27,magic,1628976-1630217-1630532-1630591-1641710,Wendell Carter Jr.,Desmond Bane,Franz Wagner,Jalen Suggs,Anthony Black,8,60.73,247,3.24,239,0,120,16.67,51,61
+2026-27,76ers,2544-203484-203954-1630178-1642845,LeBron James,Kentavious Caldwell-Pope,Joel Embiid,Tyrese Maxey,VJ Edgecombe,10,60.9,263,-8.37,245,0,87,-25.29,76,62
+2026-27,raptors,1629628-1630193-1630567-1642266-1642867,RJ Barrett,Immanuel Quickley,Scottie Barnes,Ja'Kobe Walter,Collin Murray-Boyles,9,79.18,315,-0.63,312,0,191,-4.19,63,63
+2026-27,hornets,1628960-1629632-1629675-1631217-1641706,Grayson Allen,Coby White,Naz Reid,Moussa Diabate,Brandon Miller,9,106.08,409,-1.96,406,-0.49,251,-10.36,66,64
+2026-27,suns,1626164-1628415-1628970-1630224-1642863,Devin Booker,Dillon Brooks,Miles Bridges,Jalen Green,Khaman Maluach,13,84.4,335,-1.79,335,-1.79,143,15.38,65,65
+2026-27,hawks,1629638-1629652-1630168-1630700-1643412,Nickeil Alexander-Walker,Luguentz Dort,Onyeka Okongwu,Dyson Daniels,Kingston Flemings,11,142.28,571,0,558,-2.15,278,4.32,59,66
+2026-27,trail-blazers,1629630-1630166-1641739-1642270-1643257,Ja Morant,Deni Avdija,Toumani Camara,Donovan Clingan,Jayson Kent,8,74.72,294,-2.72,294,-2.72,148,-12.16,69,67
+2026-27,knicks,1626157-1628384-1628404-1628969-1628973,Karl-Anthony Towns,OG Anunoby,Josh Hart,Mikal Bridges,Jalen Brunson,19,226.64,915,-2.62,878,-3.19,539,-8.91,68,68
+2026-27,pelicans,1629008-1629627-1630224-1642274-1642847,Michael Porter Jr.,Zion Williamson,Jalen Green,Yves Missi,Jeremiah Fears,7,85.92,359,-3.34,359,-3.34,219,-21.92,71,69
+2026-27,clippers,1627739-1627884-1629060-1629636-1630543,Kris Dunn,Derrick Jones Jr.,Rui Hachimura,Darius Garland,Isaiah Jackson,9,83.74,356,-0.56,348,-3.45,245,1.63,62,70
+2026-27,bucks,1626167-1628398-1629639-1631157-1631170,Myles Turner,Kyle Kuzma,Tyler Herro,Ryan Rollins,Jaime Jaquez Jr.,11,124.43,540,-0.74,524,-4.2,375,0,64,71
+2026-27,rockets,201142-1627832-1630578-1631106-1641708,Kevin Durant,Fred VanVleet,Alperen Sengun,Tari Eason,Amen Thompson,15,52.23,206,-9.71,186,-4.3,94,-27.66,77,72
+2026-27,kings,203897-1627734-1629631-1631099-1643411,Zach LaVine,Domantas Sabonis,De'Andre Hunter,Keegan Murray,Darius Acuff Jr.,9,142.79,572,-7.69,538,-5.2,285,-23.86,74,73
+2026-27,heat,203952-1626171-1628389-1630558-1643553,Andrew Wiggins,Bobby Portis Jr.,Bam Adebayo,Davion Mitchell,Ryan Conwell,14,75.15,302,-6.62,301,-5.32,138,23.19,73,74
+2026-27,trail-blazers,203081-1630166-1631321-1641739-1642270,Damian Lillard,Deni Avdija,Sidy Cissoko,Toumani Camara,Donovan Clingan,8,71.16,292,-5.48,292,-5.48,196,-16.33,72,75
+2026-27,nets,203944-1629008-1630549-1631165-1642856,Julius Randle,Michael Porter Jr.,Day'Ron Sharpe,Keon Ellis,Egor Demin,6,52.12,229,0,218,-6.42,116,0,60,76
+2026-27,heat,202691-203507-203952-1628389-1630558,Klay Thompson,Giannis Antetokounmpo,Andrew Wiggins,Bam Adebayo,Davion Mitchell,15,120.82,510,-8.24,504,-9.92,247,-11.34,75,77
+2026-27,pelicans,1629627-1630529-1630530-1642274-1642847,Zion Williamson,Herbert Jones,Trey Murphy III,Yves Missi,Jeremiah Fears,5,51.83,213,-10.33,213,-10.33,168,-13.1,78,78
+2026-27,cavaliers,201935-1628378-1628386-1630596-1631212,James Harden,Donovan Mitchell,Jarrett Allen,Evan Mobley,Peyton Watson,11,110.06,458,-13.54,441,-11.34,209,-14.35,83,79
+2026-27,hornets,1629632-1629675-1631217-1641706-1642883,Coby White,Naz Reid,Moussa Diabate,Brandon Miller,Sion James,9,65.85,270,-11.11,253,-11.86,187,-13.9,79,80
+2026-27,trail-blazers,203081-1630166-1630703-1641739-1642270,Damian Lillard,Deni Avdija,Scoot Henderson,Toumani Camara,Donovan Clingan,7,57.27,240,-12.5,232,-12.07,126,-14.29,81,81
+2026-27,wizards,1629027-1641731-1642259-1642273-1643407,Trae Young,Bilal Coulibaly,Alex Sarr,Kyshawn George,AJ Dybantsa,9,53.21,211,-16.11,208,-12.5,90,-20,86,82
+2026-27,cavaliers,201935-1628378-1628386-1631212-1642281,James Harden,Donovan Mitchell,Jarrett Allen,Peyton Watson,Jaylon Tyson,5,49.05,209,-18.18,193,-13.47,156,-21.79,88,83
+2026-27,clippers,201572-1627739-1627884-1629060-1629636,Brook Lopez,Kris Dunn,Derrick Jones Jr.,Rui Hachimura,Darius Garland,10,115.79,479,-11.69,468,-13.68,266,-9.77,80,84
+2026-27,pistons,1628381-1629130-1630198-1641709-1642450,John Collins,Duncan Robinson,Isaiah Joe,Ausar Thompson,Daniss Jenkins,10,101.1,398,-15.08,386,-15.03,227,-0.88,84,85
+2026-27,bulls,1627741-1630171-1630188-1630581-1641824,Buddy Hield,Isaac Okoro,Jalen Smith,Josh Giddey,Matas Buzelis,9,81.72,331,-15.11,331,-15.11,177,-19.21,85,86
+2026-27,hawks,1629638-1630168-1630552-1630700-1643412,Nickeil Alexander-Walker,Onyeka Okongwu,Jalen Johnson,Dyson Daniels,Kingston Flemings,13,136.19,570,-16.49,558,-17.92,282,-21.28,87,87
+2026-27,bulls,1626181-1630188-1630581-1641824-1643410,Norman Powell,Jalen Smith,Josh Giddey,Matas Buzelis,Caleb Wilson,7,84.3,377,-13.26,367,-17.98,196,-42.86,82,88
+2026-27,hornets,203471-1629675-1631217-1641706-1642883,Dennis Schroder,Naz Reid,Moussa Diabate,Brandon Miller,Sion James,9,66.05,259,-21.62,246,-19.51,143,-9.79,93,89
+2026-27,pistons,1628381-1629130-1630194-1630595-1641709,John Collins,Duncan Robinson,Paul Reed,Cade Cunningham,Ausar Thompson,9,72.54,289,-20.07,289,-20.07,122,-40.98,90,90
+2026-27,suns,1626164-1628415-1628970-1630224-1642345,Devin Booker,Dillon Brooks,Miles Bridges,Jalen Green,Oso Ighodaro,16,167.32,692,-19.65,677,-20.09,415,-24.58,89,91
+2026-27,warriors,203110-1629001-1629646-1641764-1642865,Draymond Green,De'Anthony Melton,Charles Bassey,Brandin Podziemski,Yaxel Lendeborg,6,54.97,224,-20.54,224,-20.54,100,-34,91,92
+2026-27,pacers,1627783-1627826-1629614-1630174-1643552,Pascal Siakam,Ivica Zubac,Andrew Nembhard,Aaron Nesmith,Braden Smith,7,51.79,220,-25.45,220,-25.45,155,-18.06,95,93
+2026-27,kings,203897-1627734-1629631-1630173-1643411,Zach LaVine,Domantas Sabonis,De'Andre Hunter,Precious Achiuwa,Darius Acuff Jr.,14,160.17,675,-20.74,621,-25.76,343,-36.15,92,94
+2026-27,raptors,1627751-1629628-1630193-1630567-1642266,Jakob Poeltl,RJ Barrett,Immanuel Quickley,Scottie Barnes,Ja'Kobe Walter,9,57.43,219,-22.83,215,-26.05,125,-62.4,94,95
+2026-27,clippers,201572-1627884-1629060-1629622-1629636,Brook Lopez,Derrick Jones Jr.,Rui Hachimura,Max Strus,Darius Garland,9,60.31,251,-25.5,236,-26.27,161,-11.18,96,96
+2026-27,jazz,1628374-1629637-1641718-1642846-1643408,Lauri Markkanen,Jaxson Hayes,Keyonte George,Ace Bailey,Darryn Peterson,6,51.13,228,-30.7,228,-30.7,160,-38.75,97,97

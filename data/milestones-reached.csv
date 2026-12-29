@@ -1,13 +1,13 @@
 id,slug,name,last,jersey,team.slug,team.tricode,team.name,stat,mark,date,line,slug_game,opp,is_home
+202331,paul-george,Paul George,George,13,celtics,BOS,Celtics,reb,6000,2026-12-28,8,2026-12-28-cle-at-bos,CLE,true
+1630529,herbert-jones,Herbert Jones,Jones,2,pelicans,NOP,Pelicans,stl,500,2026-12-28,5,2026-12-28-nop-at-tor,TOR,false
+1628978,donte-divincenzo,Donte DiVincenzo,DiVincenzo,0,timberwolves,MIN,Timberwolves,gp,500,2026-12-28,1,2026-12-28-min-at-den,DEN,false
 201572,brook-lopez,Brook Lopez,Lopez,11,clippers,LAC,Clippers,fg3m,1250,2026-12-27,6,2026-12-27-phi-at-lac,PHI,true
 1628976,wendell-carter-jr,Wendell Carter Jr.,Carter Jr.,34,magic,ORL,Magic,reb,4000,2026-12-26,12,2026-12-26-tor-at-orl,TOR,true
 1629130,duncan-robinson,Duncan Robinson,Robinson,55,pistons,DET,Pistons,fg3m,1500,2026-12-26,4,2026-12-26-det-at-chi,CHI,false
 1630245,ayo-dosunmu,Ayo Dosunmu,Dosunmu,13,timberwolves,MIN,Timberwolves,fg3m,500,2026-12-25,3,2026-12-25-okc-at-min,OKC,true
 1629029,luka-doncic,Luka Doncic,Doncic,77,lakers,LAL,Lakers,fg3m,1750,2026-12-23,4,2026-12-23-den-at-lal,DEN,true
 1629012,collin-sexton,Collin Sexton,Sexton,10,lakers,LAL,Lakers,fg3m,750,2026-12-23,2,2026-12-23-den-at-lal,DEN,true
-1641739,toumani-camara,Toumani Camara,Camara,33,trail-blazers,POR,Trail Blazers,fg3m,500,2026-12-23,6,2026-12-23-por-at-bos,BOS,false
 1629057,robert-williams-iii,Robert Williams III,Williams III,35,trail-blazers,POR,Trail Blazers,blk,500,2026-12-23,2,2026-12-23-por-at-bos,BOS,false
+1641739,toumani-camara,Toumani Camara,Camara,33,trail-blazers,POR,Trail Blazers,fg3m,500,2026-12-23,6,2026-12-23-por-at-bos,BOS,false
 202691,klay-thompson,Klay Thompson,Thompson,11,heat,MIA,Heat,fg3m,3000,2026-12-21,4,2026-12-21-chi-at-mia,CHI,true
-203076,anthony-davis,Anthony Davis,Davis,23,wizards,WAS,Wizards,pts,20000,2026-12-20,23,2026-12-20-was-at-bkn,BKN,false
-1628389,bam-adebayo,Bam Adebayo,Adebayo,13,heat,MIA,Heat,reb,6000,2026-12-20,15,2026-12-20-sac-at-mia,SAC,true
-203994,jusuf-nurkic,Jusuf Nurkic,Nurkic,30,jazz,UTA,Jazz,pts,7500,2026-12-16,6,2026-12-16-uta-at-chi,CHI,false
